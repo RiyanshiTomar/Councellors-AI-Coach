@@ -1,0 +1,879 @@
+2026-07-10 11:11:03 | INFO    | ======================================================================
+2026-07-10 11:11:03 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-10 11:11:03 | INFO    | ======================================================================
+2026-07-10 11:11:03 | INFO    | Loading converted-students ledger from ERP...
+2026-07-10 11:11:09 | INFO    | ERP ledger: 32236 converted phone numbers.
+2026-07-10 11:11:12 | INFO    |   Correcting row 8: 9026058384 'Not Converted' -> 'Converted (Yes)' (SURENDRA GUPTA)
+2026-07-10 11:11:12 | INFO    |   Correcting row 14: 8260995001 'Not Converted' -> 'Converted (Yes)' (Rabindra behera)
+2026-07-10 11:11:12 | INFO    |   Correcting row 15: 8908265747 'Not Converted' -> 'Converted (Yes)' (RAJ KISHORE ROUT)
+2026-07-10 11:11:12 | INFO    |   Correcting row 26: 7067930044 'Not Converted' -> 'Converted (Yes)' (Moh. Ayyub)
+2026-07-10 11:11:12 | INFO    |   Correcting row 32: 7631807664 'Not Converted' -> 'Converted (Yes)' (S.K bharti)
+2026-07-10 11:11:12 | INFO    |   Correcting row 37: 8409887949 'Not Converted' -> 'Converted (Yes)' (Ajay Kumar)
+2026-07-10 11:11:12 | INFO    |   Correcting row 38: 7091454962 'Not Converted' -> 'Converted (Yes)' (Shivshankar Sah)
+2026-07-10 11:11:12 | INFO    |   Correcting row 47: 6375896791 'Not Converted' -> 'Converted (Yes)' (Radheshyam Meena)
+2026-07-10 11:11:12 | INFO    |   Correcting row 63: 9048777323 'Not Converted' -> 'Converted (Yes)' (SHYAMOL ROY)
+2026-07-10 11:11:12 | INFO    |   Correcting row 67: 9048777323 'Not Converted' -> 'Converted (Yes)' (SHYAMOL ROY)
+2026-07-10 11:11:12 | INFO    |   Correcting row 88: 6398448561 'Not Converted' -> 'Converted (Yes)' (Vinod Kr. Gupta)
+2026-07-10 11:11:12 | INFO    |   Correcting row 93: 7705006292 'Not Converted' -> 'Converted (Yes)' (Vidya Sagar Pal)
+2026-07-10 11:11:12 | INFO    |   Correcting row 98: 8382014120 'Not Converted' -> 'Converted (Yes)' (MAHESH PRASAD GUPTA)
+2026-07-10 11:11:12 | INFO    |   Correcting row 101: 6394718852 'Not Converted' -> 'Converted (Yes)' (SHYAM SUNDER SINGH)
+2026-07-10 11:11:12 | INFO    |   Correcting row 116: 8468936468 'Not Converted' -> 'Converted (Yes)' (champhalal rahangdale)
+2026-07-10 11:11:12 | INFO    |   Correcting row 138: 9297667380 'Not Converted' -> 'Converted (Yes)' (Mr. Ashok Kumar Singh)
+2026-07-10 11:11:12 | INFO    |   Correcting row 139: 9297667380 'Not Converted' -> 'Converted (Yes)' (Mr. Ashok Kumar Singh)
+2026-07-10 11:11:12 | INFO    |   Correcting row 149: 9151581077 'Not Converted' -> 'Converted (Yes)' (Shiv kumar)
+2026-07-10 11:11:12 | INFO    |   Correcting row 154: 6394766855 'Not Converted' -> 'Converted (Yes)' (GOPAL SWARUP VERMA)
+2026-07-10 11:11:12 | INFO    |   Correcting row 156: 7275625955 'Not Converted' -> 'Converted (Yes)' (SANJAY KUMAR MISHRA)
+2026-07-10 11:11:12 | INFO    |   Correcting row 157: 9026903136 'Not Converted' -> 'Converted (Yes)' (RAVINDRA NATH)
+2026-07-10 11:11:12 | INFO    |   Correcting row 169: 8840715457 'Not Converted' -> 'Converted (Yes)' (KARAN SINGH)
+2026-07-10 11:11:12 | INFO    |   Correcting row 176: 8881636960 'Not Converted' -> 'Converted (Yes)' (NISHAKANT TRIPATHI)
+2026-07-10 11:11:12 | INFO    |   Correcting row 186: 9244830889 'Not Converted' -> 'Converted (Yes)' (SANTOSH SHUKLA)
+2026-07-10 11:11:12 | INFO    |   Correcting row 190: 7240821841 'Not Converted' -> 'Converted (Yes)' (pradeep mishra)
+2026-07-10 11:11:12 | INFO    |   Correcting row 194: 8881636960 'Not Converted' -> 'Converted (Yes)' (NISHAKANT TRIPATHI)
+2026-07-10 11:11:12 | INFO    |   Correcting row 215: 7205726080 'Not Converted' -> 'Converted (Yes)' (SANATAN MALLIK)
+2026-07-10 11:11:12 | INFO    |   Correcting row 227: 9827736687 'Not Converted' -> 'Converted (Yes)' (PRASANTA KUMAR DASH)
+2026-07-10 11:11:12 | INFO    |   Correcting row 253: 9044514788 'Not Converted' -> 'Converted (Yes)' (Shashi Mohan katiyar)
+2026-07-10 11:11:12 | INFO    |   Correcting row 262: 7310096608 'Not Converted' -> 'Converted (Yes)' (NEERENDRA YADAV)
+2026-07-10 11:11:12 | INFO    |   Correcting row 288: 6387814991 'Not Converted' -> 'Converted (Yes)' (mr amit kumar)
+2026-07-10 11:11:12 | INFO    |   Correcting row 289: 9569584931 'Not Converted' -> 'Converted (Yes)' (MR SANTOSH SINGH)
+2026-07-10 11:11:12 | INFO    |   Correcting row 299: 8542042332 'Not Converted' -> 'Converted (Yes)' (Sushil kumar rastogi)
+2026-07-10 11:11:12 | INFO    |   Correcting row 329: 8299743471 'Not Converted' -> 'Converted (Yes)' (Veerendra Sachan)
+2026-07-10 11:11:12 | INFO    |   Correcting row 362: 7870770440 'Not Converted' -> 'Converted (Yes)' (VINAY KUMAR)
+2026-07-10 11:11:12 | INFO    |   Correcting row 371: 9304336176 'Not Converted' -> 'Converted (Yes)' (PANKAJ KUMAR)
+2026-07-10 11:11:12 | INFO    |   Correcting row 375: 9129854340 'Not Converted' -> 'Converted (Yes)' (JAYNARAYAN PRASAD)
+2026-07-10 11:11:12 | INFO    |   Correcting row 380: 9263825180 'Not Converted' -> 'Converted (Yes)' (AMARNATH PASWAN)
+2026-07-10 11:11:12 | INFO    |   Correcting row 387: 9263825180 'Not Converted' -> 'Converted (Yes)' (AMARNATH PASWAN)
+2026-07-10 11:11:12 | INFO    |   Correcting row 391: 9060782592 'Not Converted' -> 'Converted (Yes)' (AJAY KR HATHI)
+2026-07-10 11:11:12 | INFO    |   Correcting row 394: 6204754560 'Not Converted' -> 'Converted (Yes)' (SHAMBHU CHAURASIA)
+2026-07-10 11:11:12 | INFO    |   Correcting row 399: 7859003735 'Not Converted' -> 'Converted (Yes)' (ASHOK KUMAR DAS)
+2026-07-10 11:11:12 | INFO    |   Correcting row 414: 7209764036 'Not Converted' -> 'Converted (Yes)' (SHRI MUKESH MAHTO)
+2026-07-10 11:11:12 | INFO    |   Correcting row 455: 9202583408 'Not Converted' -> 'Converted (Yes)' (MR.ASHISH GUPTA)
+2026-07-10 11:11:12 | INFO    |   Correcting row 469: 9568543804 'Not Converted' -> 'Converted (Yes)' (Ashok kumar)
+2026-07-10 11:11:12 | INFO    |   Correcting row 490: 7737051161 'Not Converted' -> 'Converted (Yes)' (kailash chand)
+2026-07-10 11:11:12 | INFO    |   Correcting row 494: 7454972589 'Not Converted' -> 'Converted (Yes)' (ARUN GAUTAM)
+2026-07-10 11:11:12 | INFO    |   Correcting row 495: 9068524382 'Not Converted' -> 'Converted (Yes)' (devendra kumar)
+2026-07-10 11:11:12 | INFO    |   Correcting row 512: 7225061208 'Not Converted' -> 'Converted (Yes)' (Shyam kumar Jangde)
+2026-07-10 11:11:12 | INFO    |   Correcting row 513: 7225061208 'Not Converted' -> 'Converted (Yes)' (Shyam kumar Jangde)
+2026-07-10 11:11:12 | INFO    |   Correcting row 524: 6370189844 'Not Converted' -> 'Converted (Yes)' (BALARAM PANDA)
+2026-07-10 11:11:12 | INFO    |   Correcting row 526: 7993843269 'Not Converted' -> 'Converted (Yes)' (GUJIRI DWARIKANATH)
+2026-07-10 11:11:12 | INFO    |   Correcting row 529: 7606886819 'Not Converted' -> 'Converted (Yes)' (SANJIB SAHU)
+2026-07-10 11:11:12 | INFO    |   Correcting row 545: 9303479448 'Not Converted' -> 'Converted (Yes)' (SUNIL PATEL)
+2026-07-10 11:11:12 | INFO    |   Correcting row 546: 8823863384 'Not Converted' -> 'Converted (Yes)' (Mr. Kishor Parte)
+2026-07-10 11:11:12 | INFO    |   Correcting row 552: 7906957155 'Not Converted' -> 'Converted (Yes)' (Akhlesh Yadav)
+2026-07-10 11:11:12 | INFO    |   Correcting row 561: 9931296050 'Not Converted' -> 'Converted (Yes)' (Birendra Kumar)
+2026-07-10 11:11:12 | INFO    |   Correcting row 637: 8757191127 'Not Converted' -> 'Converted (Yes)' (PRAMOD MISHRA)
+2026-07-10 11:11:12 | INFO    |   Correcting row 638: 9673503505 'Not Converted' -> 'Converted (Yes)' (nirmalsingh tarad)
+2026-07-10 11:11:12 | INFO    |   Correcting row 739: 8707089838 'Not Converted' -> 'Converted (Yes)' (Amar Singh)
+2026-07-10 11:11:12 | INFO    |   Correcting row 754: 7014349010 'Not Converted' -> 'Converted (Yes)' (Harish K. jha)
+2026-07-10 11:11:12 | INFO    |   Correcting row 776: 6006977267 'Not Converted' -> 'Converted (Yes)' (SHREE RAM PAL)
+2026-07-10 11:11:12 | INFO    | 62 Master row(s) corrected to 'Converted (Yes)'.
+2026-07-10 11:11:12 | INFO    | 2 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-07-10 11:11:12 | INFO    | ======================================================================
+2026-07-10 11:11:12 | INFO    | ERP RE-SYNC COMPLETE
+2026-07-10 11:11:12 | INFO    | ======================================================================
+2026-07-10 15:15:18 | INFO    | ======================================================================
+2026-07-10 15:15:18 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-10 15:15:18 | INFO    | ======================================================================
+2026-07-10 15:15:18 | INFO    | Loading converted-students ledger from ERP...
+2026-07-10 15:15:24 | INFO    | ERP ledger: 32236 converted phone numbers.
+2026-07-10 15:15:26 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-07-11 11:17:51 | INFO    | ======================================================================
+2026-07-11 11:17:51 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-11 11:17:51 | INFO    | ======================================================================
+2026-07-11 11:17:51 | INFO    | Loading converted-students ledger from ERP...
+2026-07-11 11:18:10 | INFO    | ERP ledger: 32236 converted phone numbers.
+2026-07-11 11:18:12 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-07-13 12:18:20 | INFO    | ======================================================================
+2026-07-13 12:18:20 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-13 12:18:20 | INFO    | ======================================================================
+2026-07-13 12:18:20 | INFO    | Loading converted-students ledger from ERP...
+2026-07-13 12:18:34 | INFO    | ERP ledger: 32645 converted phone numbers.
+2026-07-13 12:18:37 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-07-14 11:43:58 | INFO    | ======================================================================
+2026-07-14 11:43:58 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-14 11:43:58 | INFO    | ======================================================================
+2026-07-14 11:43:58 | INFO    | Loading converted-students ledger from ERP...
+2026-07-14 11:44:05 | INFO    | ERP ledger: 32645 converted phone numbers.
+2026-07-14 11:44:08 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-07-15 12:02:25 | INFO    | ======================================================================
+2026-07-15 12:02:25 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-15 12:02:25 | INFO    | ======================================================================
+2026-07-15 12:02:25 | INFO    | Loading converted-students ledger from ERP...
+2026-07-15 12:02:35 | INFO    | ERP ledger: 32997 converted phone numbers.
+2026-07-15 12:02:39 | INFO    |   Correcting row 634: 9113384734 'Not Converted' -> 'Converted (Yes)' (RANA RANJIT SINGH)
+2026-07-15 12:02:40 | INFO    | 1 Master row(s) corrected to 'Converted (Yes)'.
+2026-07-15 12:02:40 | INFO    | 0 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-07-15 12:02:40 | INFO    | ======================================================================
+2026-07-15 12:02:40 | INFO    | ERP RE-SYNC COMPLETE
+2026-07-15 12:02:40 | INFO    | ======================================================================
+2026-07-16 10:35:22 | INFO    | ======================================================================
+2026-07-16 10:35:22 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-16 10:35:22 | INFO    | ======================================================================
+2026-07-16 10:35:22 | INFO    | Loading converted-students ledger from ERP...
+2026-07-16 10:35:22 | ERROR   | ERP read failed: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-16 10:35:22 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-07-17 11:43:25 | INFO    | ======================================================================
+2026-07-17 11:43:25 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-17 11:43:25 | INFO    | ======================================================================
+2026-07-17 11:43:25 | INFO    | Loading converted-students ledger from ERP...
+2026-07-17 11:43:37 | INFO    | ERP ledger: 32997 converted phone numbers.
+2026-07-17 11:43:39 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-07-18 12:50:10 | INFO    | ======================================================================
+2026-07-18 12:50:10 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-18 12:50:10 | INFO    | ======================================================================
+2026-07-18 12:50:11 | INFO    | Loading converted-students ledger from ERP...
+2026-07-18 12:50:32 | INFO    | ERP ledger: 33671 converted phone numbers.
+2026-07-18 12:50:34 | INFO    |   Correcting row 115: 9372642381 'Not Converted' -> 'Converted (Yes)' (prashant nagdeve)
+2026-07-18 12:50:34 | INFO    |   Correcting row 265: 6306360866 'Not Converted' -> 'Converted (Yes)' (KAPTAN SINGH)
+2026-07-18 12:50:34 | INFO    |   Correcting row 353: 9682964841 'Not Converted' -> 'Converted (Yes)' (Krishna Pal)
+2026-07-18 12:50:34 | INFO    |   Correcting row 505: 8516805437 'Not Converted' -> 'Converted (Yes)' (MR. BHUPENDRA PAL)
+2026-07-18 12:50:34 | INFO    |   Correcting row 891: 9307799816 'Not Converted' -> 'Converted (Yes)' (ZANAKLAL GOUPALE)
+2026-07-18 12:50:34 | INFO    |   Correcting row 960: 8114331033 'Not Converted' -> 'Converted (Yes)' (BIBHUTI BHUSHAN PANI)
+2026-07-18 12:50:35 | INFO    | 6 Master row(s) corrected to 'Converted (Yes)'.
+2026-07-18 12:50:35 | INFO    | 1 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-07-18 12:50:35 | INFO    | ======================================================================
+2026-07-18 12:50:35 | INFO    | ERP RE-SYNC COMPLETE
+2026-07-18 12:50:35 | INFO    | ======================================================================
+2026-07-20 10:57:47 | INFO    | ======================================================================
+2026-07-20 10:57:47 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-20 10:57:47 | INFO    | ======================================================================
+2026-07-20 10:57:47 | INFO    | Loading converted-students ledger from ERP...
+2026-07-20 10:58:00 | INFO    | ERP ledger: 33671 converted phone numbers.
+2026-07-20 10:58:08 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-07-21 12:22:43 | INFO    | ======================================================================
+2026-07-21 12:22:43 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-21 12:22:43 | INFO    | ======================================================================
+2026-07-21 12:22:43 | INFO    | Loading converted-students ledger from ERP...
+2026-07-21 12:23:04 | INFO    | ERP ledger: 33671 converted phone numbers.
+2026-07-21 12:23:07 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-07-22 12:36:25 | INFO    | ======================================================================
+2026-07-22 12:36:25 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-22 12:36:25 | INFO    | ======================================================================
+2026-07-22 12:36:25 | INFO    | Loading converted-students ledger from ERP...
+2026-07-22 12:36:38 | INFO    | ERP ledger: 33671 converted phone numbers.
+2026-07-22 12:36:54 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-07-23 12:14:39 | INFO    | ======================================================================
+2026-07-23 12:14:39 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-23 12:14:39 | INFO    | ======================================================================
+2026-07-23 12:14:39 | INFO    | Loading converted-students ledger from ERP...
+2026-07-23 12:14:48 | INFO    | ERP ledger: 0 converted phone numbers.
+2026-07-23 12:14:48 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-07-24 12:21:08 | INFO    | ======================================================================
+2026-07-24 12:21:08 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-24 12:21:08 | INFO    | ======================================================================
+2026-07-24 12:21:08 | INFO    | Loading converted-students ledger from ERP...
+2026-07-24 12:21:24 | INFO    | ERP ledger: 0 converted phone numbers.
+2026-07-24 12:21:24 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-07-27 12:55:32 | INFO    | ======================================================================
+2026-07-27 12:55:32 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-27 12:55:32 | INFO    | ======================================================================
+2026-07-27 12:55:32 | INFO    | Loading converted-students ledger from ERP...
+2026-07-27 12:55:49 | INFO    | ERP ledger: 34700 converted phone numbers.
+2026-07-27 12:55:52 | INFO    |   Correcting row 550: 9149617363 'Not Converted' -> 'Converted (Yes)' (JAVAHIR PRASAD PAL)
+2026-07-27 12:55:52 | INFO    |   Correcting row 645: 7668698536 'Not Converted' -> 'Converted (Yes)' (RAMAN LAL SHARMA)
+2026-07-27 12:55:52 | INFO    |   Correcting row 785: 7620475846 'Not Converted' -> 'Converted (Yes)' (ishwardas rautkar)
+2026-07-27 12:55:52 | INFO    |   Correcting row 843: 9348662066 'Not Converted' -> 'Converted (Yes)' (ABHIMANYU PRADHAN)
+2026-07-27 12:55:52 | INFO    |   Correcting row 850: 9555182942 'Not Converted' -> 'Converted (Yes)' (Nepal Singh)
+2026-07-27 12:55:52 | INFO    |   Correcting row 968: 9264966164 'Not Converted' -> 'Converted (Yes)' (Raj Kumar)
+2026-07-27 12:55:52 | INFO    |   Correcting row 1010: 7903989008 'Not Converted' -> 'Converted (Yes)' (Vinod kumar)
+2026-07-27 12:55:52 | INFO    |   Correcting row 1039: 8400529664 'Not Converted' -> 'Converted (Yes)' (LAL BAHADUR YADAV)
+2026-07-27 12:55:52 | INFO    |   Correcting row 1044: 9569739089 'Not Converted' -> 'Converted (Yes)' (DEVESH KUMAR)
+2026-07-27 12:55:52 | INFO    |   Correcting row 1062: 7008236101 'Not Converted' -> 'Converted (Yes)' (SANTOSH KUMAR SEHTI)
+2026-07-27 12:55:52 | INFO    |   Correcting row 1063: 6371557361 'Not Converted' -> 'Converted (Yes)' (LAZARUS SAMUEL)
+2026-07-27 12:55:52 | INFO    |   Correcting row 1074: 7376266224 'Not Converted' -> 'Converted (Yes)' (MR. Manoj pandey)
+2026-07-27 12:55:52 | INFO    | 12 Master row(s) corrected to 'Converted (Yes)'.
+2026-07-27 12:55:52 | INFO    | 10 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-07-27 12:55:52 | INFO    | ======================================================================
+2026-07-27 12:55:52 | INFO    | ERP RE-SYNC COMPLETE
+2026-07-27 12:55:52 | INFO    | ======================================================================
+2026-07-28 12:00:13 | INFO    | ======================================================================
+2026-07-28 12:00:13 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-28 12:00:13 | INFO    | ======================================================================
+2026-07-28 12:00:13 | INFO    | Loading converted-students ledger from ERP...
+2026-07-28 12:00:36 | INFO    | ERP ledger: 34700 converted phone numbers.
+2026-07-28 12:00:39 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-07-29 11:43:49 | INFO    | ======================================================================
+2026-07-29 11:43:49 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-29 11:43:49 | INFO    | ======================================================================
+2026-07-29 11:43:49 | INFO    | Loading converted-students ledger from ERP...
+2026-07-29 11:43:57 | INFO    | ERP ledger: 35085 converted phone numbers.
+2026-07-29 11:44:00 | INFO    |   Correcting row 711: 6299965228 'Not Converted' -> 'Converted (Yes)' (Mithilesh Pandey)
+2026-07-29 11:44:00 | INFO    |   Correcting row 931: 6392782190 'Not Converted' -> 'Converted (Yes)' (Sanjeev Kumar)
+2026-07-29 11:44:00 | INFO    |   Correcting row 1088: 7985546070 'Not Converted' -> 'Converted (Yes)' (RAMBADAN RAM)
+2026-07-29 11:44:01 | INFO    | 3 Master row(s) corrected to 'Converted (Yes)'.
+2026-07-29 11:44:01 | INFO    | 2 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-07-29 11:44:01 | INFO    | ======================================================================
+2026-07-29 11:44:01 | INFO    | ERP RE-SYNC COMPLETE
+2026-07-29 11:44:01 | INFO    | ======================================================================
+2026-07-31 12:18:24 | INFO    | ======================================================================
+2026-07-31 12:18:24 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-07-31 12:18:24 | INFO    | ======================================================================
+2026-07-31 12:18:24 | INFO    | Loading converted-students ledger from ERP...
+2026-07-31 12:18:31 | INFO    | ERP ledger: 35085 converted phone numbers.
+2026-07-31 12:18:35 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-08-03 09:48:11 | INFO    | ======================================================================
+2026-08-03 09:48:11 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-03 09:48:11 | INFO    | ======================================================================
+2026-08-03 09:48:11 | INFO    | Loading converted-students ledger from ERP...
+2026-08-03 09:48:11 | ERROR   | ERP read failed: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+2026-08-03 09:48:11 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-08-04 12:41:31 | INFO    | ======================================================================
+2026-08-04 12:41:31 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-04 12:41:31 | INFO    | ======================================================================
+2026-08-04 12:41:31 | INFO    | Loading converted-students ledger from ERP...
+2026-08-04 12:41:36 | INFO    | ERP ledger: 1995 converted phone numbers.
+2026-08-04 12:41:38 | INFO    |   Correcting row 210: 8763923537 'Not Converted' -> 'Converted (Yes)' (Niranjan Tiadi)
+2026-08-04 12:41:38 | INFO    |   Correcting row 396: 9472480501 'Not Converted' -> 'Converted (Yes)' (DEOLAL RAM)
+2026-08-04 12:41:38 | INFO    |   Correcting row 921: 7796873129 'Not Converted' -> 'Converted (Yes)' (Harendra prasad)
+2026-08-04 12:41:38 | INFO    |   Correcting row 1007: 9027833506 'Not Converted' -> 'Converted (Yes)' (SATISH CHANDRA)
+2026-08-04 12:41:39 | INFO    | 4 Master row(s) corrected to 'Converted (Yes)'.
+2026-08-04 12:41:39 | INFO    | 2 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-08-04 12:41:39 | INFO    | ======================================================================
+2026-08-04 12:41:39 | INFO    | ERP RE-SYNC COMPLETE
+2026-08-04 12:41:39 | INFO    | ======================================================================
+2026-08-05 14:02:59 | INFO    | ======================================================================
+2026-08-05 14:02:59 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-05 14:02:59 | INFO    | ======================================================================
+2026-08-05 14:02:59 | INFO    | Loading converted-students ledger from ERP...
+2026-08-05 14:03:02 | INFO    | ERP ledger: 1995 converted phone numbers.
+2026-08-05 14:03:05 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-08-06 12:15:26 | INFO    | ======================================================================
+2026-08-06 12:15:26 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-06 12:15:26 | INFO    | ======================================================================
+2026-08-06 12:15:27 | INFO    | Loading converted-students ledger from ERP...
+2026-08-06 12:15:31 | INFO    | ERP ledger: 1995 converted phone numbers.
+2026-08-06 12:15:35 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-08-10 11:11:46 | INFO    | ======================================================================
+2026-08-10 11:11:46 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-10 11:11:46 | INFO    | ======================================================================
+2026-08-10 11:11:46 | INFO    | Loading converted-students ledger from ERP...
+2026-08-10 11:11:50 | ERROR   | ERP read failed: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+2026-08-10 11:11:50 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-08-11 11:59:03 | INFO    | ======================================================================
+2026-08-11 11:59:03 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-11 11:59:03 | INFO    | ======================================================================
+2026-08-11 11:59:03 | INFO    | Loading converted-students ledger from ERP...
+2026-08-11 11:59:06 | INFO    | ERP ledger: 1994 converted phone numbers.
+2026-08-11 11:59:09 | INFO    |   Correcting row 1202: 6299498584 'Not Converted' -> 'Converted (Yes)' (DHANANJAY KUMAR SINGH)
+2026-08-11 11:59:09 | INFO    |   Correcting row 1258: 6299498584 'Not Converted' -> 'Converted (Yes)' (DHANANJAY KUMAR SINGH)
+2026-08-11 11:59:09 | INFO    | 2 Master row(s) corrected to 'Converted (Yes)'.
+2026-08-11 11:59:09 | INFO    | 2 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-08-11 11:59:09 | INFO    | ======================================================================
+2026-08-11 11:59:09 | INFO    | ERP RE-SYNC COMPLETE
+2026-08-11 11:59:09 | INFO    | ======================================================================
+2026-08-12 12:17:32 | INFO    | ======================================================================
+2026-08-12 12:17:32 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-12 12:17:32 | INFO    | ======================================================================
+2026-08-12 12:17:32 | INFO    | Loading converted-students ledger from ERP...
+2026-08-12 12:17:35 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-08-12 12:17:39 | INFO    |   Correcting row 769: 6289628733 'Not Converted' -> 'Converted (Yes)' (MD ALI)
+2026-08-12 12:17:39 | INFO    |   Correcting row 1427: 8004950124 'Not Converted' -> 'Converted (Yes)' (SUSHIL KUMAR)
+2026-08-12 12:17:39 | INFO    | 2 Master row(s) corrected to 'Converted (Yes)'.
+2026-08-12 12:17:39 | INFO    | 2 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-08-12 12:17:39 | INFO    | ======================================================================
+2026-08-12 12:17:39 | INFO    | ERP RE-SYNC COMPLETE
+2026-08-12 12:17:39 | INFO    | ======================================================================
+2026-08-13 13:09:10 | INFO    | ======================================================================
+2026-08-13 13:09:10 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-13 13:09:10 | INFO    | ======================================================================
+2026-08-13 13:09:10 | INFO    | Loading converted-students ledger from ERP...
+2026-08-13 13:09:15 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-08-13 13:09:18 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-08-14 12:00:46 | INFO    | ======================================================================
+2026-08-14 12:00:47 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-14 12:00:47 | INFO    | ======================================================================
+2026-08-14 12:00:47 | INFO    | Loading converted-students ledger from ERP...
+2026-08-14 12:00:48 | ERROR   | ERP read failed: ERP_Admission
+2026-08-14 12:00:48 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-08-17 00:01:13 | INFO    | ======================================================================
+2026-08-17 00:01:13 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-17 00:01:13 | INFO    | ======================================================================
+2026-08-17 00:01:13 | INFO    | Loading converted-students ledger from ERP...
+2026-08-17 00:01:16 | INFO    | ERP ledger: 1998 converted phone numbers.
+2026-08-17 00:01:20 | INFO    |   Correcting row 793: 9118377234 'Not Converted' -> 'Converted (Yes)' (MR. RAMASHARAY)
+2026-08-17 00:01:20 | INFO    |   Correcting row 1033: 8740081610 'Not Converted' -> 'Converted (Yes)' (Mukesh Meena)
+2026-08-17 00:01:21 | INFO    | 2 Master row(s) corrected to 'Converted (Yes)'.
+2026-08-17 00:01:21 | INFO    | 2 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-08-17 00:01:21 | INFO    | ======================================================================
+2026-08-17 00:01:21 | INFO    | ERP RE-SYNC COMPLETE
+2026-08-17 00:01:21 | INFO    | ======================================================================
+2026-08-17 22:59:18 | INFO    | ======================================================================
+2026-08-17 22:59:18 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-17 22:59:18 | INFO    | ======================================================================
+2026-08-17 22:59:18 | INFO    | Loading converted-students ledger from ERP...
+2026-08-17 22:59:22 | INFO    | ERP ledger: 1998 converted phone numbers.
+2026-08-17 22:59:26 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-08-19 01:08:15 | INFO    | ======================================================================
+2026-08-19 01:08:15 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-19 01:08:15 | INFO    | ======================================================================
+2026-08-19 01:08:15 | INFO    | Loading converted-students ledger from ERP...
+2026-08-19 01:08:19 | INFO    | ERP ledger: 1998 converted phone numbers.
+2026-08-19 01:08:23 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-08-20 00:07:53 | INFO    | ======================================================================
+2026-08-20 00:07:53 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-20 00:07:53 | INFO    | ======================================================================
+2026-08-20 00:07:53 | INFO    | Loading converted-students ledger from ERP...
+2026-08-20 00:08:01 | INFO    | ERP ledger: 1998 converted phone numbers.
+2026-08-20 00:08:05 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-08-20 13:26:01 | INFO    | ======================================================================
+2026-08-20 13:26:01 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-20 13:26:01 | INFO    | ======================================================================
+2026-08-20 13:26:01 | INFO    | Loading converted-students ledger from ERP...
+2026-08-20 13:26:04 | INFO    | ERP ledger: 1998 converted phone numbers.
+2026-08-20 13:26:06 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-08-21 13:59:57 | INFO    | ======================================================================
+2026-08-21 13:59:57 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-21 13:59:57 | INFO    | ======================================================================
+2026-08-21 13:59:57 | INFO    | Loading converted-students ledger from ERP...
+2026-08-21 13:59:59 | INFO    | ERP ledger: 1995 converted phone numbers.
+2026-08-21 14:00:03 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-08-25 13:34:58 | INFO    | ======================================================================
+2026-08-25 13:34:58 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-25 13:34:58 | INFO    | ======================================================================
+2026-08-25 13:34:58 | INFO    | Loading converted-students ledger from ERP...
+2026-08-25 13:35:02 | INFO    | ERP ledger: 1995 converted phone numbers.
+2026-08-25 13:35:06 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-08-26 13:32:15 | INFO    | ======================================================================
+2026-08-26 13:32:15 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-26 13:32:15 | INFO    | ======================================================================
+2026-08-26 13:32:15 | INFO    | Loading converted-students ledger from ERP...
+2026-08-26 13:32:19 | INFO    | ERP ledger: 1995 converted phone numbers.
+2026-08-26 13:32:23 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-08-30 20:56:06 | INFO    | ======================================================================
+2026-08-30 20:56:06 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-30 20:56:06 | INFO    | ======================================================================
+2026-08-30 20:56:06 | INFO    | Loading converted-students ledger from ERP...
+2026-08-30 20:56:11 | INFO    | ERP ledger: 1995 converted phone numbers.
+2026-08-31 13:54:58 | INFO    | ======================================================================
+2026-08-31 13:54:58 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-08-31 13:54:58 | INFO    | ======================================================================
+2026-08-31 13:54:58 | INFO    | Loading converted-students ledger from ERP...
+2026-08-31 13:55:01 | INFO    | ERP ledger: 1995 converted phone numbers.
+2026-08-31 13:55:05 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-09-01 13:22:14 | INFO    | ======================================================================
+2026-09-01 13:22:14 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-01 13:22:14 | INFO    | ======================================================================
+2026-09-01 13:22:14 | INFO    | Loading converted-students ledger from ERP...
+2026-09-01 13:22:20 | INFO    | ERP ledger: 1996 converted phone numbers.
+2026-09-01 13:22:23 | INFO    |   Correcting row 2: 6393997478 'Not Converted' -> 'Converted (Yes)' (RAMAWADH PRASAD GUPTA)
+2026-09-01 13:22:23 | INFO    |   Correcting row 429: 8092885528 'Not Converted' -> 'Converted (Yes)' (RANJIT KUMAR SUMAN)
+2026-09-01 13:22:23 | INFO    |   Correcting row 761: 9027811582 'Not Converted' -> 'Converted (Yes)' (OMVEER)
+2026-09-01 13:22:23 | INFO    |   Correcting row 1201: 7849049403 'Not Converted' -> 'Converted (Yes)' (BIDYADHAR BEHERA)
+2026-09-01 13:22:23 | INFO    |   Correcting row 1950: 7974667368 'Not Converted' -> 'Converted (Yes)' (Rajesh Patel)
+2026-09-01 13:22:23 | INFO    |   Correcting row 1983: 8052729123 'Not Converted' -> 'Converted (Yes)' (Pawan Yadav)
+2026-09-01 13:22:23 | INFO    |   Correcting row 1994: 9918486494 'Not Converted' -> 'Converted (Yes)' (MR INDRAJEET NEERAJ)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2007: 8092934958 'Not Converted' -> 'Converted (Yes)' (SUSHIL YADAV)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2010: 8299549464 'Not Converted' -> 'Converted (Yes)' (MR.DEVIDEEN)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2027: 9956654225 'Not Converted' -> 'Converted (Yes)' (Vinod Kumar)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2094: 9541693716 'Not Converted' -> 'Converted (Yes)' (Vinod Kumar)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2097: 7739911375 'Not Converted' -> 'Converted (Yes)' (SHAILESH KUMAR)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2106: 9387695846 'Not Converted' -> 'Converted (Yes)' (Budhin Phukan)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2162: 7392867192 'Not Converted' -> 'Converted (Yes)' (Yogendra Thakur)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2170: 9415965755 'Not Converted' -> 'Converted (Yes)' (RAJKISHOR SINGH)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2187: 7889909809 'Not Converted' -> 'Converted (Yes)' (Rajinder Lal)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2188: 9622115015 'Not Converted' -> 'Converted (Yes)' (Yogesh kanotra)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2189: 9622115015 'Not Converted' -> 'Converted (Yes)' (Yogesh kanotra)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2190: 9622115015 'Not Converted' -> 'Converted (Yes)' (Yogesh kanotra)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2197: 8011627307 'Not Converted' -> 'Converted (Yes)' (Sekhar Paul)
+2026-09-01 13:22:23 | INFO    |   Correcting row 2206: 6371049969 'Not Converted' -> 'Converted (Yes)' (GIRIJA PRASAD DASH)
+2026-09-01 13:22:23 | INFO    | 21 Master row(s) corrected to 'Converted (Yes)'.
+2026-09-01 13:22:23 | INFO    | 12 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-09-01 13:22:23 | INFO    | ======================================================================
+2026-09-01 13:22:23 | INFO    | ERP RE-SYNC COMPLETE
+2026-09-01 13:22:23 | INFO    | ======================================================================
+2026-09-02 10:40:36 | INFO    | ======================================================================
+2026-09-02 10:40:36 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-02 10:40:36 | INFO    | ======================================================================
+2026-09-02 10:40:36 | INFO    | Loading converted-students ledger from ERP...
+2026-09-02 10:40:37 | ERROR   | ERP read failed: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+2026-09-02 10:40:37 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-09-02 14:02:03 | INFO    | ======================================================================
+2026-09-02 14:02:03 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-02 14:02:03 | INFO    | ======================================================================
+2026-09-02 14:02:03 | INFO    | Loading converted-students ledger from ERP...
+2026-09-02 14:02:04 | ERROR   | ERP read failed: <Response [404]>
+2026-09-02 14:02:04 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-09-03 13:52:03 | INFO    | ======================================================================
+2026-09-03 13:52:03 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-03 13:52:03 | INFO    | ======================================================================
+2026-09-03 13:52:03 | INFO    | Loading converted-students ledger from ERP...
+2026-09-03 13:52:04 | ERROR   | ERP read failed: <Response [404]>
+2026-09-03 13:52:04 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-09-03 17:53:05 | INFO    | ======================================================================
+2026-09-03 17:53:05 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-03 17:53:05 | INFO    | ======================================================================
+2026-09-03 17:53:05 | INFO    | Loading converted-students ledger from ERP...
+2026-09-03 17:53:06 | ERROR   | ERP read failed: <Response [404]>
+2026-09-03 17:53:06 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-09-04 13:56:11 | INFO    | ======================================================================
+2026-09-04 13:56:11 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-04 13:56:11 | INFO    | ======================================================================
+2026-09-04 13:56:11 | INFO    | Loading converted-students ledger from ERP...
+2026-09-04 13:56:12 | ERROR   | ERP read failed: <Response [404]>
+2026-09-04 13:56:12 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-09-05 13:35:34 | INFO    | ======================================================================
+2026-09-05 13:35:34 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-05 13:35:34 | INFO    | ======================================================================
+2026-09-05 13:35:35 | INFO    | Loading converted-students ledger from ERP...
+2026-09-05 13:35:36 | ERROR   | ERP read failed: <Response [404]>
+2026-09-05 13:35:36 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-09-05 22:40:41 | INFO    | ======================================================================
+2026-09-05 22:40:41 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-05 22:40:41 | INFO    | ======================================================================
+2026-09-05 22:40:41 | INFO    | Loading converted-students ledger from ERP...
+2026-09-05 22:40:45 | INFO    | ERP ledger: 1996 converted phone numbers.
+2026-09-05 22:40:49 | INFO    |   Correcting row 2179: 8299175644 'Not Converted' -> 'Converted (Yes)' (Rishi Kant Dwivedi)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2215: 9695083713 'Not Converted' -> 'Converted (Yes)' (Mr. Jayram Yadav)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2234: 7989937170 'Not Converted' -> 'Converted (Yes)' (k.v.r.k sharma)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2245: 6267944483 'Not Converted' -> 'Converted (Yes)' (Mangala Gupta)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2246: 7898593777 'Not Converted' -> 'Converted (Yes)' (Devdhan ram Nayak)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2247: 9202145749 'Not Converted' -> 'Converted (Yes)' (Chandra Prakash Ram)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2248: 8966070626 'Not Converted' -> 'Converted (Yes)' (Harishchandra Verma)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2251: 9040885682 'Not Converted' -> 'Converted (Yes)' (NARAHARI GOUDA)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2255: 9548974497 'Not Converted' -> 'Converted (Yes)' (Ram Nivas)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2272: 7879986589 'Not Converted' -> 'Converted (Yes)' (Mr. Ratnesh Tiwari)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2276: 9006344067 'Not Converted' -> 'Converted (Yes)' (Sunil Bhagat)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2290: 7569448063 'Not Converted' -> 'Converted (Yes)' (T. GOVINDHA RAJU)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2291: 7569448063 'Not Converted' -> 'Converted (Yes)' (T. GOVINDHA RAJU)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2292: 7588422770 'Not Converted' -> 'Converted (Yes)' (Krushna kumar parasgaye)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2296: 9622056397 'Not Converted' -> 'Converted (Yes)' (Kuldeep singh)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2297: 7889909809 'Not Converted' -> 'Converted (Yes)' (Rajinder Lal)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2298: 9622115015 'Not Converted' -> 'Converted (Yes)' (Yogesh kanotra)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2304: 7987916570 'Not Converted' -> 'Converted (Yes)' (Narendra Pachbiye)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2306: 8115929199 'Not Converted' -> 'Converted (Yes)' (Ram Vijay Yadav)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2309: 7978988133 'Not Converted' -> 'Converted (Yes)' (FIROJ KUMAR DAS)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2334: 7860770286 'Not Converted' -> 'Converted (Yes)' (MOHD SAID)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2336: 9838378361 'Not Converted' -> 'Converted (Yes)' (MADAN LAL)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2339: 9905547687 'Not Converted' -> 'Converted (Yes)' (ANIL KUMAR)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2340: 6387201145 'Not Converted' -> 'Converted (Yes)' (RAJESH KUMAR KASHYAP)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2348: 7509405542 'Not Converted' -> 'Converted (Yes)' (Mr. Kunwar Lal Patel)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2350: 6266743636 'Not Converted' -> 'Converted (Yes)' (Yogesh Malviya)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2352: 9238330395 'Not Converted' -> 'Converted (Yes)' (Mr. Kalyan Singh)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2354: 7987508157 'Not Converted' -> 'Converted (Yes)' (Mr. Arun Bhatt)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2356: 6263859213 'Not Converted' -> 'Converted (Yes)' (Rajendra Patel)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2357: 9474574142 'Not Converted' -> 'Converted (Yes)' (Nandlaal Singh Yadav)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2362: 9219540449 'Not Converted' -> 'Converted (Yes)' (Hiralal)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2363: 9005543842 'Not Converted' -> 'Converted (Yes)' (Patan deen Arya)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2364: 7310151092 'Not Converted' -> 'Converted (Yes)' (Ajit Singh)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2374: 8459392552 'Not Converted' -> 'Converted (Yes)' (salim qureshi)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2381: 9179614623 'Not Converted' -> 'Converted (Yes)' (Govind Miri)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2394: 9117997074 'Not Converted' -> 'Converted (Yes)' (Maharaj Ray)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2399: 8340234085 'Not Converted' -> 'Converted (Yes)' (Shankar Singh)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2403: 7985433895 'Not Converted' -> 'Converted (Yes)' (MR. SHARAVAN KUMAR SINGH)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2413: 9302222415 'Not Converted' -> 'Converted (Yes)' (Mr. Shiv Dev Prasad Mishra)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2414: 9399373235 'Not Converted' -> 'Converted (Yes)' (Mr. Hari Singh Chouhan)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2417: 6205574161 'Not Converted' -> 'Converted (Yes)' (PAPPU KUMAR)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2423: 8555073587 'Not Converted' -> 'Converted (Yes)' (SRINIVAS.V)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2426: 7249888562 'Not Converted' -> 'Converted (Yes)' (RAJBAHOR MISHRA)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2427: 8767573170 'Not Converted' -> 'Converted (Yes)' (jivanlal jadho)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2428: 7051728315 'Not Converted' -> 'Converted (Yes)' (Surinder Kumar)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2429: 9622115015 'Not Converted' -> 'Converted (Yes)' (Yogesh kanotra)
+2026-09-05 22:40:49 | INFO    |   Correcting row 2432: 9341576154 'Not Converted' -> 'Converted (Yes)' (SHREE RAJ KUMAR SAHNI)
+2026-09-05 22:40:50 | INFO    | 47 Master row(s) corrected to 'Converted (Yes)'.
+2026-09-05 22:40:50 | INFO    | 47 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-09-05 22:40:50 | INFO    | ======================================================================
+2026-09-05 22:40:50 | INFO    | ERP RE-SYNC COMPLETE
+2026-09-05 22:40:50 | INFO    | ======================================================================
+2026-09-07 10:18:00 | INFO    | ======================================================================
+2026-09-07 10:18:00 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-07 10:18:00 | INFO    | ======================================================================
+2026-09-07 10:18:00 | INFO    | Loading converted-students ledger from ERP...
+2026-09-07 10:18:00 | ERROR   | ERP read failed: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+2026-09-07 10:18:00 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-09-08 14:58:12 | INFO    | ======================================================================
+2026-09-08 14:58:12 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-08 14:58:12 | INFO    | ======================================================================
+2026-09-08 14:58:12 | INFO    | Loading converted-students ledger from ERP...
+2026-09-08 14:58:20 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-09-08 14:58:23 | INFO    |   Correcting row 422: 7903376160 'Not Converted' -> 'Converted (Yes)' (Surendra Prasad)
+2026-09-08 14:58:23 | INFO    |   Correcting row 590: 7327009233 'Not Converted' -> 'Converted (Yes)' (K SATYANARAYAN DORA)
+2026-09-08 14:58:23 | INFO    |   Correcting row 1689: 7995771818 'Not Converted' -> 'Converted (Yes)' (M. MURALI KRISHNA)
+2026-09-08 14:58:23 | INFO    |   Correcting row 1857: 7323076726 'Not Converted' -> 'Converted (Yes)' (IMTYAZ ANSARI)
+2026-09-08 14:58:23 | INFO    |   Correcting row 2109: 9101286014 'Not Converted' -> 'Converted (Yes)' (PORMANANDA PEGU)
+2026-09-08 14:58:23 | INFO    |   Correcting row 2160: 8252798601 'Not Converted' -> 'Converted (Yes)' (Rama shanker Singh)
+2026-09-08 14:58:23 | INFO    |   Correcting row 2372: 9182304344 'Not Converted' -> 'Converted (Yes)' (S. YERRIBABU)
+2026-09-08 14:58:23 | INFO    |   Correcting row 2431: 9471441528 'Not Converted' -> 'Converted (Yes)' (Yogendra Kumar)
+2026-09-08 14:58:24 | INFO    | 8 Master row(s) corrected to 'Converted (Yes)'.
+2026-09-08 14:58:24 | INFO    | 6 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-09-08 14:58:24 | INFO    | ======================================================================
+2026-09-08 14:58:24 | INFO    | ERP RE-SYNC COMPLETE
+2026-09-08 14:58:24 | INFO    | ======================================================================
+2026-09-09 13:04:59 | INFO    | ======================================================================
+2026-09-09 13:04:59 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-09 13:04:59 | INFO    | ======================================================================
+2026-09-09 13:04:59 | INFO    | Loading converted-students ledger from ERP...
+2026-09-09 13:05:03 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-09-09 13:05:07 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-09-09 17:13:26 | INFO    | ======================================================================
+2026-09-09 17:13:26 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-09 17:13:26 | INFO    | ======================================================================
+2026-09-09 17:13:26 | INFO    | Loading converted-students ledger from ERP...
+2026-09-09 17:13:30 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-09-09 17:13:35 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-09-09 17:14:06 | INFO    | ======================================================================
+2026-09-09 17:14:06 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-09 17:14:06 | INFO    | ======================================================================
+2026-09-09 17:14:06 | INFO    | Loading converted-students ledger from ERP...
+2026-09-09 17:14:08 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-09-09 17:14:12 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-09-10 13:15:40 | INFO    | ======================================================================
+2026-09-10 13:15:40 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-10 13:15:40 | INFO    | ======================================================================
+2026-09-10 13:15:40 | INFO    | Loading converted-students ledger from ERP...
+2026-09-10 13:15:42 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-09-10 13:15:47 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-09-11 13:02:30 | INFO    | ======================================================================
+2026-09-11 13:02:30 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-11 13:02:30 | INFO    | ======================================================================
+2026-09-11 13:02:30 | INFO    | Loading converted-students ledger from ERP...
+2026-09-11 13:02:36 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-09-11 13:02:43 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-09-14 09:54:49 | INFO    | ======================================================================
+2026-09-14 09:54:49 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-14 09:54:49 | INFO    | ======================================================================
+2026-09-14 09:54:49 | INFO    | Loading converted-students ledger from ERP...
+2026-09-14 09:54:56 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-09-14 09:55:00 | INFO    |   Correcting row 672: 9918669653 'Not Converted' -> 'Converted (Yes)' (KAILASH YADAV)
+2026-09-14 09:55:00 | INFO    |   Correcting row 1151: 8076564903 'Not Converted' -> 'Converted (Yes)' (MR. RAJESH KHUSWAHA)
+2026-09-14 09:55:00 | INFO    |   Correcting row 1739: 6393879097 'Not Converted' -> 'Converted (Yes)' (Pradeep Yadav)
+2026-09-14 09:55:00 | INFO    |   Correcting row 1827: 9691080881 'Not Converted' -> 'Converted (Yes)' (Mr. Prakash Kumar Pathak)
+2026-09-14 09:55:00 | INFO    |   Correcting row 2237: 9183361353 'Not Converted' -> 'Converted (Yes)' (vijay markam)
+2026-09-14 09:55:00 | INFO    |   Correcting row 2453: 9264993644 'Not Converted' -> 'Converted (Yes)' (RAGHVENDRA SINGH)
+2026-09-14 09:55:00 | INFO    |   Correcting row 2682: 8082670779 'Not Converted' -> 'Converted (Yes)' (ANIL SHARMA)
+2026-09-14 09:55:01 | INFO    | 7 Master row(s) corrected to 'Converted (Yes)'.
+2026-09-14 09:55:01 | INFO    | 6 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-09-14 09:55:01 | INFO    | ======================================================================
+2026-09-14 09:55:01 | INFO    | ERP RE-SYNC COMPLETE
+2026-09-14 09:55:01 | INFO    | ======================================================================
+2026-09-14 14:02:26 | INFO    | ======================================================================
+2026-09-14 14:02:26 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-14 14:02:26 | INFO    | ======================================================================
+2026-09-14 14:02:26 | INFO    | Loading converted-students ledger from ERP...
+2026-09-14 14:02:32 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-09-14 14:02:37 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-09-15 13:02:46 | INFO    | ======================================================================
+2026-09-15 13:02:46 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-15 13:02:46 | INFO    | ======================================================================
+2026-09-15 13:02:46 | INFO    | Loading converted-students ledger from ERP...
+2026-09-15 13:02:55 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-09-15 13:03:00 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-09-16 13:31:09 | INFO    | ======================================================================
+2026-09-16 13:31:09 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-16 13:31:09 | INFO    | ======================================================================
+2026-09-16 13:31:09 | INFO    | Loading converted-students ledger from ERP...
+2026-09-16 13:31:12 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-09-16 13:31:16 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-09-18 14:17:39 | INFO    | ======================================================================
+2026-09-18 14:17:39 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-18 14:17:39 | INFO    | ======================================================================
+2026-09-18 14:17:39 | INFO    | Loading converted-students ledger from ERP...
+2026-09-18 14:17:42 | INFO    | ERP ledger: 1996 converted phone numbers.
+2026-09-18 14:17:47 | INFO    |   Correcting row 1865: 9439327956 'Not Converted' -> 'Converted (Yes)' (KRUSHNA CH. PRADHAN)
+2026-09-18 14:17:47 | INFO    |   Correcting row 2464: 7905037444 'Not Converted' -> 'Converted (Yes)' (Mr raj kumar singh)
+2026-09-18 14:17:48 | INFO    | 2 Master row(s) corrected to 'Converted (Yes)'.
+2026-09-18 14:17:48 | INFO    | 2 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-09-18 14:17:48 | INFO    | ======================================================================
+2026-09-18 14:17:48 | INFO    | ERP RE-SYNC COMPLETE
+2026-09-18 14:17:48 | INFO    | ======================================================================
+2026-09-19 15:38:22 | INFO    | ======================================================================
+2026-09-19 15:38:22 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-19 15:38:22 | INFO    | ======================================================================
+2026-09-19 15:38:22 | INFO    | Loading converted-students ledger from ERP...
+2026-09-19 15:38:26 | INFO    | ERP ledger: 1996 converted phone numbers.
+2026-09-19 15:38:30 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-09-21 13:33:03 | INFO    | ======================================================================
+2026-09-21 13:33:03 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-21 13:33:03 | INFO    | ======================================================================
+2026-09-21 13:33:03 | INFO    | Loading converted-students ledger from ERP...
+2026-09-21 13:33:07 | INFO    | ERP ledger: 1996 converted phone numbers.
+2026-09-21 13:33:12 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-09-22 09:59:52 | INFO    | ======================================================================
+2026-09-22 09:59:52 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-22 09:59:52 | INFO    | ======================================================================
+2026-09-22 09:59:52 | INFO    | Loading converted-students ledger from ERP...
+2026-09-22 09:59:56 | INFO    | ERP ledger: 1996 converted phone numbers.
+2026-09-22 10:00:02 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-09-23 14:20:11 | INFO    | ======================================================================
+2026-09-23 14:20:11 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-23 14:20:11 | INFO    | ======================================================================
+2026-09-23 14:20:11 | INFO    | Loading converted-students ledger from ERP...
+2026-09-23 14:20:14 | INFO    | ERP ledger: 1996 converted phone numbers.
+2026-09-23 14:20:18 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-09-24 11:51:05 | INFO    | ======================================================================
+2026-09-24 11:51:05 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-24 11:51:05 | INFO    | ======================================================================
+2026-09-24 11:51:08 | INFO    | Loading converted-students ledger from ERP...
+2026-09-24 11:52:10 | ERROR   | ERP read failed: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2026-09-24 11:52:10 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-09-28 23:34:37 | INFO    | ======================================================================
+2026-09-28 23:34:37 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-28 23:34:37 | INFO    | ======================================================================
+2026-09-28 23:34:37 | INFO    | Loading converted-students ledger from ERP...
+2026-09-28 23:35:03 | ERROR   | ERP read failed: HTTPSConnectionPool(host='sheets.googleapis.com', port=443): Max retries exceeded with url: /v4/spreadsheets/1ywkVqD_iH8rTV_ZWYqkzzjqODHgtub11QgTqplZtuNU?includeGridData=false (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2026-09-28 23:35:03 | WARNING | ERP ledger empty -- nothing to re-sync. Done.
+2026-09-30 14:57:42 | INFO    | ======================================================================
+2026-09-30 14:57:42 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-09-30 14:57:42 | INFO    | ======================================================================
+2026-09-30 14:57:42 | INFO    | Loading converted-students ledger from ERP...
+2026-09-30 14:57:47 | INFO    | ERP ledger: 1996 converted phone numbers.
+2026-09-30 14:57:51 | INFO    |   Correcting row 3: 9453477939 'Not Converted' -> 'Converted (Yes)' (manoj kumar gupta)
+2026-09-30 14:57:51 | INFO    |   Correcting row 383: 9631790015 'Not Converted' -> 'Converted (Yes)' (Ranjit kumar singh)
+2026-09-30 14:57:51 | INFO    |   Correcting row 705: 9453477939 'Not Converted' -> 'Converted (Yes)' (manoj kumar gupta)
+2026-09-30 14:57:51 | INFO    |   Correcting row 1398: 6372376581 'Not Converted' -> 'Converted (Yes)' (M. TARAKESWAR RAO)
+2026-09-30 14:57:51 | INFO    |   Correcting row 2332: 9125487833 'Not Converted' -> 'Converted (Yes)' (IKLAM)
+2026-09-30 14:57:51 | INFO    |   Correcting row 2544: 7978721839 'Not Converted' -> 'Converted (Yes)' (PRASANTA KUMAR DAS)
+2026-09-30 14:57:51 | INFO    |   Correcting row 2868: 7205807064 'Not Converted' -> 'Converted (Yes)' (PRAMOD KUMAR BEHERA)
+2026-09-30 14:57:51 | INFO    |   Correcting row 2955: 9628873642 'Not Converted' -> 'Converted (Yes)' (RADHESYAM)
+2026-09-30 14:57:51 | INFO    |   Correcting row 3014: 9827682683 'Not Converted' -> 'Converted (Yes)' (KARTIKA JALLI)
+2026-09-30 14:57:52 | INFO    | 9 Master row(s) corrected to 'Converted (Yes)'.
+2026-09-30 14:57:52 | INFO    | 6 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-09-30 14:57:52 | INFO    | ======================================================================
+2026-09-30 14:57:52 | INFO    | ERP RE-SYNC COMPLETE
+2026-09-30 14:57:52 | INFO    | ======================================================================
+2026-10-03 11:32:20 | INFO    | ======================================================================
+2026-10-03 11:32:20 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-03 11:32:20 | INFO    | ======================================================================
+2026-10-03 11:32:23 | INFO    | Loading converted-students ledger from ERP...
+2026-10-03 11:32:38 | INFO    | ERP ledger: 1996 converted phone numbers.
+2026-10-03 11:32:49 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-10-06 10:12:19 | INFO    | ======================================================================
+2026-10-06 10:12:19 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-06 10:12:19 | INFO    | ======================================================================
+2026-10-06 10:12:19 | INFO    | Loading converted-students ledger from ERP...
+2026-10-06 10:12:24 | INFO    | ERP ledger: 1996 converted phone numbers.
+2026-10-06 10:12:28 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-10-07 02:08:31 | INFO    | Loading converted-students ledger from ERP...
+2026-10-07 02:08:36 | INFO    | ERP ledger: 1996 converted phone numbers.
+2026-10-07 05:33:07 | INFO    | ======================================================================
+2026-10-07 05:33:07 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-07 05:33:07 | INFO    | ======================================================================
+2026-10-07 05:33:07 | INFO    | Loading converted-students ledger from ERP...
+2026-10-07 05:33:12 | INFO    | ERP ledger: 1996 converted phone numbers.
+2026-10-07 05:33:17 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-10-07 14:13:59 | INFO    | ======================================================================
+2026-10-07 14:13:59 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-07 14:13:59 | INFO    | ======================================================================
+2026-10-07 14:13:59 | INFO    | Loading converted-students ledger from ERP...
+2026-10-07 14:14:16 | INFO    | ERP ledger: 1996 converted phone numbers.
+2026-10-07 14:14:21 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-10-08 15:06:05 | INFO    | ======================================================================
+2026-10-08 15:06:05 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-08 15:06:05 | INFO    | ======================================================================
+2026-10-08 15:06:05 | INFO    | Loading converted-students ledger from ERP...
+2026-10-08 15:06:09 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-10-08 15:06:13 | INFO    |   Correcting row 1704: 9316135568 -> 'Converted (Yes)' (TUNA MALLIK)
+2026-10-08 15:06:13 | INFO    |   Correcting row 2005: 6202194618 -> 'Converted (Yes)' (madan prasad gupta)
+2026-10-08 15:06:13 | INFO    |   Correcting row 2146: 7355972365 -> 'Converted (Yes)' (Charan Singh Kushwaha)
+2026-10-08 15:06:13 | INFO    |   Correcting row 2575: 7974722217 -> 'Converted (Yes)' (Mr. Gajendra Kaurav)
+2026-10-08 15:06:13 | INFO    |   Correcting row 2629: 7668652505 -> 'Converted (Yes)' (Rajveer)
+2026-10-08 15:06:13 | INFO    |   Correcting row 2849: 9584200194 -> 'Converted (Yes)' (Prakash Chand Rawat)
+2026-10-08 15:06:13 | INFO    |   Correcting row 2871: 9259154631 -> 'Converted (Yes)' (SARVESH KUMAR)
+2026-10-08 15:06:13 | INFO    |   Correcting row 2872: 7906000959 -> 'Converted (Yes)' (Mr. Ramkishor)
+2026-10-08 15:06:13 | INFO    |   Correcting row 2930: 9559396136 -> 'Converted (Yes)' (AYODHYA YADAV)
+2026-10-08 15:06:13 | INFO    |   Correcting row 2960: 6260635991 -> 'Converted (Yes)' (Mr. Ashok Kumar)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3389: 6287784934 -> 'Converted (Yes)' (Dewata Thakur)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3403: 9508592099 -> 'Converted (Yes)' (AJIT CHOUBEY)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3414: 9304446515 -> 'Converted (Yes)' (RAJNISH KUMAR TIWARI)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3421: 9343872075 -> 'Converted (Yes)' (Mr. Rajesh Sahu)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3436: 9368328971 -> 'Converted (Yes)' (Subhash Chamoli)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3481: 9693863989 -> 'Converted (Yes)' (SHIVSHANKAR SAH)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3489: 7300654545 -> 'Converted (Yes)' (Mr Arvind Saxena)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3499: 9545743492 -> 'Converted (Yes)' (Dipak)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3501: 9905862509 -> 'Converted (Yes)' (Manoj Kumar Verma)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3524: 8470971506 -> 'Converted (Yes)' (AMAR BAHADUR YADAV)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3530: 8292798366 -> 'Converted (Yes)' (MANTU KUMAR YADAV)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3533: 8299850795 -> 'Converted (Yes)' (MR. VINOD SRIVASTAVA)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3540: 8299850795 -> 'Converted (Yes)' (MR. VINOD SRIVASTAVA)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3600: 9304780405 -> 'Converted (Yes)' (ABHAY KUMAR)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3645: 9368328971 -> 'Converted (Yes)' (Subhash Chamoli)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3654: 9301844630 -> 'Converted (Yes)' (Komal Wasnik)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3677: 8318210376 -> 'Converted (Yes)' (Mr. Harbansh singh)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3678: 9555479387 -> 'Converted (Yes)' (Mr. Kamal Kumar)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3765: 7321983608 -> 'Converted (Yes)' (SANIKA KULLU)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3766: 8709646748 -> 'Converted (Yes)' (PIUS LAKRA)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3950: 8922979320 -> 'Converted (Yes)' (Mr. Rajendra Yadav)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3961: 7400950189 -> 'Converted (Yes)' (MR PRADEEP NAMDEV)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3970: 8435621466 -> 'Converted (Yes)' (Chandra Pratap Singh Baghel)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3975: 7239025743 -> 'Converted (Yes)' (VIRENDRA SAROJ)
+2026-10-08 15:06:13 | INFO    |   Correcting row 3983: 8112525306 -> 'Converted (Yes)' (Balwan singh)
+2026-10-08 15:06:13 | INFO    |   Correcting row 4004: 6392781318 -> 'Converted (Yes)' (Rajbir Singh)
+2026-10-08 15:06:13 | INFO    |   Correcting row 4015: 9798965161 -> 'Converted (Yes)' (ARJUN CHAUDHARY)
+2026-10-08 15:06:13 | INFO    |   Correcting row 4047: 9508734607 -> 'Converted (Yes)' (DEVDHARI SAHU)
+2026-10-08 15:06:13 | INFO    |   Correcting row 4048: 9508734607 -> 'Converted (Yes)' (DEVDHARI SAHU)
+2026-10-08 15:06:14 | INFO    | 39 Master row(s) corrected to 'Converted (Yes)'.
+2026-10-08 15:06:14 | INFO    | 37 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-10-08 15:06:14 | INFO    | ======================================================================
+2026-10-08 15:06:14 | INFO    | ERP RE-SYNC COMPLETE
+2026-10-08 15:06:14 | INFO    | ======================================================================
+2026-10-09 12:42:26 | INFO    | ======================================================================
+2026-10-09 12:42:26 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-09 12:42:26 | INFO    | ======================================================================
+2026-10-09 12:42:26 | INFO    | Loading converted-students ledger from ERP...
+2026-10-09 12:42:32 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-10-09 12:42:36 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-10-12 14:13:10 | INFO    | ======================================================================
+2026-10-12 14:13:10 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-12 14:13:10 | INFO    | ======================================================================
+2026-10-12 14:13:10 | INFO    | Loading converted-students ledger from ERP...
+2026-10-12 14:13:15 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-10-12 14:13:20 | INFO    |   Correcting row 1745: 8603706612 -> 'Converted (Yes)' (PRAYAG SAH)
+2026-10-12 14:13:20 | INFO    |   Correcting row 1921: 9398067040 -> 'Converted (Yes)' (S. NAGU)
+2026-10-12 14:13:20 | INFO    |   Correcting row 2219: 6265442925 -> 'Converted (Yes)' (Mr. Vinod Patel)
+2026-10-12 14:13:20 | INFO    |   Correcting row 3518: 7894547404 -> 'Converted (Yes)' (SURENDRA NAIK)
+2026-10-12 14:13:20 | INFO    |   Correcting row 3520: 7205072046 -> 'Converted (Yes)' (GANGARAM PINGUA)
+2026-10-12 14:13:20 | INFO    |   Correcting row 4105: 8521234296 -> 'Converted (Yes)' (MD MUMTAZ)
+2026-10-12 14:13:20 | INFO    | 6 Master row(s) corrected to 'Converted (Yes)'.
+2026-10-12 14:13:20 | INFO    | 6 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-10-12 14:13:20 | INFO    | ======================================================================
+2026-10-12 14:13:20 | INFO    | ERP RE-SYNC COMPLETE
+2026-10-12 14:13:20 | INFO    | ======================================================================
+2026-10-13 15:46:54 | INFO    | ======================================================================
+2026-10-13 15:46:54 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-13 15:46:54 | INFO    | ======================================================================
+2026-10-13 15:46:54 | INFO    | Loading converted-students ledger from ERP...
+2026-10-13 15:47:00 | INFO    | ERP ledger: 1998 converted phone numbers.
+2026-10-13 15:47:06 | INFO    |   Correcting row 2345: 7752960447 -> 'Converted (Yes)' (MR. MAHENDRA YADAV)
+2026-10-13 15:47:06 | INFO    |   Correcting row 2950: 8808938325 -> 'Converted (Yes)' (GANPAT SAROJ)
+2026-10-13 15:47:06 | INFO    |   Correcting row 4293: 7070016425 -> 'Converted (Yes)' (Sikesh Kumar thakur)
+2026-10-13 15:47:07 | INFO    | 3 Master row(s) corrected to 'Converted (Yes)'.
+2026-10-13 15:47:07 | INFO    | 3 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-10-13 15:47:07 | INFO    | ======================================================================
+2026-10-13 15:47:07 | INFO    | ERP RE-SYNC COMPLETE
+2026-10-13 15:47:07 | INFO    | ======================================================================
+2026-10-14 12:36:03 | INFO    | ======================================================================
+2026-10-14 12:36:03 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-14 12:36:03 | INFO    | ======================================================================
+2026-10-14 12:36:04 | INFO    | Loading converted-students ledger from ERP...
+2026-10-14 12:36:42 | INFO    | ERP ledger: 1998 converted phone numbers.
+2026-10-14 12:37:07 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-10-15 16:06:21 | INFO    | ======================================================================
+2026-10-15 16:06:21 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-15 16:06:21 | INFO    | ======================================================================
+2026-10-15 16:06:21 | INFO    | Loading converted-students ledger from ERP...
+2026-10-15 16:06:28 | INFO    | ERP ledger: 1998 converted phone numbers.
+2026-10-15 16:06:34 | INFO    |   Correcting row 1654: 7754999100 -> 'Converted (Yes)' (Uday Pratap singh)
+2026-10-15 16:06:34 | INFO    | 1 Master row(s) corrected to 'Converted (Yes)'.
+2026-10-15 16:06:34 | INFO    | 0 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-10-15 16:06:34 | INFO    | ======================================================================
+2026-10-15 16:06:34 | INFO    | ERP RE-SYNC COMPLETE
+2026-10-15 16:06:34 | INFO    | ======================================================================
+2026-10-16 15:34:05 | INFO    | ======================================================================
+2026-10-16 15:34:05 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-16 15:34:05 | INFO    | ======================================================================
+2026-10-16 15:34:05 | INFO    | Loading converted-students ledger from ERP...
+2026-10-16 15:34:10 | INFO    | ERP ledger: 1998 converted phone numbers.
+2026-10-16 15:34:18 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-10-19 15:07:40 | INFO    | ======================================================================
+2026-10-19 15:07:40 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-19 15:07:40 | INFO    | ======================================================================
+2026-10-19 15:07:40 | INFO    | Loading converted-students ledger from ERP...
+2026-10-19 15:07:44 | INFO    | ERP ledger: 1998 converted phone numbers.
+2026-10-19 15:07:48 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-10-21 15:40:10 | INFO    | ======================================================================
+2026-10-21 15:40:10 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-21 15:40:10 | INFO    | ======================================================================
+2026-10-21 15:40:10 | INFO    | Loading converted-students ledger from ERP...
+2026-10-21 15:40:20 | INFO    | ERP ledger: 1999 converted phone numbers.
+2026-10-21 15:40:28 | INFO    |   Correcting row 1168: 9695089356 -> 'Converted (Yes)' (KARUNA SHUKLA)
+2026-10-21 15:40:29 | INFO    | 1 Master row(s) corrected to 'Converted (Yes)'.
+2026-10-21 15:40:29 | INFO    | 1 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-10-21 15:40:29 | INFO    | ======================================================================
+2026-10-21 15:40:29 | INFO    | ERP RE-SYNC COMPLETE
+2026-10-21 15:40:29 | INFO    | ======================================================================
+2026-10-22 16:19:35 | INFO    | ======================================================================
+2026-10-22 16:19:35 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-22 16:19:35 | INFO    | ======================================================================
+2026-10-22 16:19:35 | INFO    | Loading converted-students ledger from ERP...
+2026-10-22 16:19:41 | INFO    | ERP ledger: 1999 converted phone numbers.
+2026-10-22 16:19:46 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-10-23 15:46:58 | INFO    | ======================================================================
+2026-10-23 15:46:58 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-10-23 15:46:58 | INFO    | ======================================================================
+2026-10-23 15:46:58 | INFO    | Loading converted-students ledger from ERP...
+2026-10-23 15:47:02 | INFO    | ERP ledger: 1999 converted phone numbers.
+2026-10-23 15:47:08 | INFO    | No stale labels found -- Master already in sync with ERP. Done.
+2026-11-02 17:19:56 | INFO    | ======================================================================
+2026-11-02 17:19:56 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-11-02 17:19:56 | INFO    | ======================================================================
+2026-11-02 17:19:56 | INFO    | Loading converted-students ledger from ERP...
+2026-11-02 17:20:01 | INFO    | ERP ledger: 1998 converted phone numbers.
+2026-11-02 17:20:07 | INFO    |   Correcting row 128: 7697984366 -> 'Converted (Yes)' (Kishori Lal Choudhary)
+2026-11-02 17:20:07 | INFO    |   Correcting row 453: 6291776858 -> 'Converted (Yes)' (Ratan Kundu)
+2026-11-02 17:20:07 | INFO    |   Correcting row 1492: 7398458397 -> 'Converted (Yes)' (KISHOR PANDEY)
+2026-11-02 17:20:07 | INFO    |   Correcting row 2472: 6388275683 -> 'Converted (Yes)' (Rajdev)
+2026-11-02 17:20:07 | INFO    |   Correcting row 3066: 9300802059 -> 'Converted (Yes)' (Girran Patel)
+2026-11-02 17:20:07 | INFO    |   Correcting row 3374: 9258195414 -> 'Converted (Yes)' (KUNDAN SINGH)
+2026-11-02 17:20:07 | INFO    |   Correcting row 3567: 9644762636 -> 'Converted (Yes)' (Parmanand)
+2026-11-02 17:20:07 | INFO    |   Correcting row 3628: 7068058876 -> 'Converted (Yes)' (JAGARNATH PRASAD)
+2026-11-02 17:20:07 | INFO    |   Correcting row 4056: 7067329768 -> 'Converted (Yes)' (MR. RAJESH PATEL)
+2026-11-02 17:20:07 | INFO    |   Correcting row 4122: 8643008144 -> 'Converted (Yes)' (Anand Khandelwal)
+2026-11-02 17:20:07 | INFO    |   Correcting row 4631: 9369705964 -> 'Converted (Yes)' (PRAMOD SINGH)
+2026-11-02 17:20:07 | INFO    |   Correcting row 4678: 6395134474 -> 'Converted (Yes)' (VINOD KUMAR KUSHWAH)
+2026-11-02 17:20:07 | INFO    |   Correcting row 4723: 9437759442 -> 'Converted (Yes)' (AJIT KUMAR PATRO)
+2026-11-02 17:20:07 | INFO    |   Correcting row 4770: 9040308463 -> 'Converted (Yes)' (RAJENDRA KU PADHY)
+2026-11-02 17:20:07 | INFO    | 14 Master row(s) corrected to 'Converted (Yes)'.
+2026-11-02 17:20:07 | INFO    | 11 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-11-02 17:20:07 | INFO    | ======================================================================
+2026-11-02 17:20:07 | INFO    | ERP RE-SYNC COMPLETE
+2026-11-02 17:20:07 | INFO    | ======================================================================
+2026-11-16 15:18:38 | INFO    | ======================================================================
+2026-11-16 15:18:38 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-11-16 15:18:38 | INFO    | ======================================================================
+2026-11-16 15:18:38 | INFO    | Loading converted-students ledger from ERP...
+2026-11-16 15:18:44 | INFO    | ERP ledger: 1998 converted phone numbers.
+2026-11-16 15:18:50 | INFO    |   Correcting row 896: 9568176612 -> 'Converted (Yes)' (Mr. Pratap Singh)
+2026-11-16 15:18:50 | INFO    |   Correcting row 3521: 7735089462 -> 'Converted (Yes)' (BALABHADRA JANI)
+2026-11-16 15:18:50 | INFO    |   Correcting row 3938: 9766679501 -> 'Converted (Yes)' (wasudeo kharwade)
+2026-11-16 15:18:50 | INFO    |   Correcting row 4181: 8051121714 -> 'Converted (Yes)' (MANOJ KUMAR)
+2026-11-16 15:18:50 | INFO    |   Correcting row 4750: 7667620566 -> 'Converted (Yes)' (PETER LAKRA)
+2026-11-16 15:18:50 | INFO    |   Correcting row 4773: 7448082608 -> 'Converted (Yes)' (Yatin)
+2026-11-16 15:18:50 | INFO    |   Correcting row 4810: 8260614615 -> 'Converted (Yes)' (MAMATA KUMARI DASH)
+2026-11-16 15:18:50 | INFO    |   Correcting row 4818: 7020829618 -> 'Converted (Yes)' (Ramlal)
+2026-11-16 15:18:50 | INFO    |   Correcting row 4993: 7020741098 -> 'Converted (Yes)' (naresh mohole)
+2026-11-16 15:18:50 | INFO    |   Correcting row 5130: 9305330375 -> 'Converted (Yes)' (ramdhyan kushwaha)
+2026-11-16 15:18:50 | INFO    |   Correcting row 5222: 9140195611 -> 'Converted (Yes)' (Arvind Agnihotri)
+2026-11-16 15:18:50 | INFO    |   Correcting row 5277: 9762214815 -> 'Converted (Yes)' (R.K. CHAUDHARY)
+2026-11-16 15:18:50 | INFO    | 12 Master row(s) corrected to 'Converted (Yes)'.
+2026-11-16 15:18:50 | INFO    | 12 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-11-16 15:18:50 | INFO    | ======================================================================
+2026-11-16 15:18:50 | INFO    | ERP RE-SYNC COMPLETE
+2026-11-16 15:18:50 | INFO    | ======================================================================
+2026-11-19 16:59:39 | INFO    | ======================================================================
+2026-11-19 16:59:39 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-11-19 16:59:39 | INFO    | ======================================================================
+2026-11-19 16:59:39 | INFO    | Loading converted-students ledger from ERP...
+2026-11-19 16:59:44 | INFO    | ERP ledger: 1997 converted phone numbers.
+2026-11-19 16:59:54 | INFO    |   Correcting row 1697: 7014275257 -> 'Converted (Yes)' (P.R jeengar)
+2026-11-19 16:59:54 | INFO    |   Correcting row 3562: 9039409216 -> 'Converted (Yes)' (Mr. Devi Singh Thakur)
+2026-11-19 16:59:54 | INFO    |   Correcting row 5393: 8770392686 -> 'Converted (Yes)' (Mr. Umesh Gupta)
+2026-11-19 16:59:55 | INFO    | 3 Master row(s) corrected to 'Converted (Yes)'.
+2026-11-19 16:59:55 | INFO    | 3 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-11-19 16:59:55 | INFO    | ======================================================================
+2026-11-19 16:59:55 | INFO    | ERP RE-SYNC COMPLETE
+2026-11-19 16:59:55 | INFO    | ======================================================================
+2026-11-25 18:32:01 | INFO    | ======================================================================
+2026-11-25 18:32:01 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-11-25 18:32:01 | INFO    | ======================================================================
+2026-11-25 18:32:02 | INFO    | Loading converted-students ledger from ERP...
+2026-11-25 18:32:10 | INFO    | ERP ledger: 1995 converted phone numbers.
+2026-11-25 18:32:19 | INFO    |   Correcting row 1415: 9236532932 -> 'Converted (Yes)' (Dharmendra Prajapati)
+2026-11-25 18:32:19 | INFO    |   Correcting row 1416: 9236532932 -> 'Converted (Yes)' (Dharmendra Prajapati)
+2026-11-25 18:32:19 | INFO    |   Correcting row 1418: 9236532932 -> 'Converted (Yes)' (Dharmendra Prajapati)
+2026-11-25 18:32:19 | INFO    |   Correcting row 2135: 8303342343 -> 'Converted (Yes)' (Kamlesh Kumar)
+2026-11-25 18:32:19 | INFO    |   Correcting row 2137: 8303342343 -> 'Converted (Yes)' (Kamlesh Kumar)
+2026-11-25 18:32:19 | INFO    |   Correcting row 2252: 8303342343 -> 'Converted (Yes)' (Kamlesh Kumar)
+2026-11-25 18:32:19 | INFO    |   Correcting row 2653: 7309408637 -> 'Converted (Yes)' (RAJESHWAR SHARMA)
+2026-11-25 18:32:19 | INFO    |   Correcting row 3222: 9476614644 -> 'Converted (Yes)' (PHANINDRA BAISHYA)
+2026-11-25 18:32:19 | INFO    |   Correcting row 3659: 9131706637 -> 'Converted (Yes)' (Manu Gupta)
+2026-11-25 18:32:19 | INFO    |   Correcting row 3663: 8959760368 -> 'Converted (Yes)' (Narayan Markam)
+2026-11-25 18:32:19 | INFO    |   Correcting row 3696: 8303342343 -> 'Converted (Yes)' (Kamlesh Kumar)
+2026-11-25 18:32:19 | INFO    |   Correcting row 4413: 8433090992 -> 'Converted (Yes)' (RIPUDMAN KUMAR DUBEY)
+2026-11-25 18:32:19 | INFO    |   Correcting row 4446: 8006941579 -> 'Converted (Yes)' (Mr Balak Ram)
+2026-11-25 18:32:19 | INFO    |   Correcting row 4913: 9424761186 -> 'Converted (Yes)' (Rohani Patel)
+2026-11-25 18:32:19 | INFO    |   Correcting row 5391: 9302673081 -> 'Converted (Yes)' (Mr. Ram Kamal Singh)
+2026-11-25 18:32:19 | INFO    |   Correcting row 5607: 6205760711 -> 'Converted (Yes)' (NIMAI REENA)
+2026-11-25 18:32:19 | INFO    |   Correcting row 5644: 9098239817 -> 'Converted (Yes)' (Mr. Satyendra Singh)
+2026-11-25 18:32:20 | INFO    | 17 Master row(s) corrected to 'Converted (Yes)'.
+2026-11-25 18:32:20 | INFO    | 17 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-11-25 18:32:20 | INFO    | ======================================================================
+2026-11-25 18:32:20 | INFO    | ERP RE-SYNC COMPLETE
+2026-11-25 18:32:20 | INFO    | ======================================================================

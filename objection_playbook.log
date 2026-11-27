@@ -1,0 +1,882 @@
+2026-07-29 12:33:14 | INFO    | ======================================================================
+2026-07-29 12:33:14 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-07-29 12:33:14 | INFO    | ======================================================================
+2026-07-29 12:33:15 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-29 12:33:19 | INFO    | 92 major objections (>= 3 calls) mile. Overall conversion rate 33.1%.
+2026-07-29 12:33:30 | INFO    |   [1/92] 'Financial Concerns' -- tackle techniques generated.
+2026-07-29 12:33:42 | INFO    |   [2/92] 'Time/Logistical Constraints' -- tackle techniques generated.
+2026-07-29 12:34:03 | INFO    |   [3/92] 'Logistical & Scheduling Conflicts' -- tackle techniques generated.
+2026-07-29 12:34:12 | INFO    |   [4/92] 'Need for Evaluation/Exploration' -- tackle techniques generated.
+2026-07-29 12:34:26 | INFO    |   [5/92] 'Time & Schedule Conflicts' -- tackle techniques generated.
+2026-07-29 12:34:35 | INFO    |   [6/92] 'Financial Concerns / Price Sensitivity' -- tackle techniques generated.
+2026-07-29 12:34:51 | INFO    |   [7/92] 'External Approval' -- tackle techniques generated.
+2026-07-29 12:35:00 | INFO    |   [8/92] 'Financial & Approval' -- tackle techniques generated.
+2026-07-29 12:35:14 | INFO    |   [9/92] 'Needs Family Approval' -- tackle techniques generated.
+2026-07-29 12:35:26 | INFO    |   [10/92] 'Decision Hesitation & Evaluation' -- tackle techniques generated.
+2026-07-29 12:35:37 | INFO    |   [11/92] 'No Significant Resistance / High Intent' -- tackle techniques generated.
+2026-07-29 12:35:44 | INFO    |   [12/92] 'Delay/Time Constraint' -- tackle techniques generated.
+2026-07-29 12:35:55 | INFO    |   [13/92] 'Course/Program Fit & Clarity' -- tackle techniques generated.
+2026-07-29 12:36:05 | INFO    |   [14/92] 'Lack of Urgency / Indecision' -- tackle techniques generated.
+2026-07-29 12:36:17 | INFO    |   [15/92] 'Logistical & Timing Conflicts' -- tackle techniques generated.
+2026-07-29 12:36:31 | INFO    |   [16/92] 'Decision & Commitment Hesitation' -- tackle techniques generated.
+2026-07-29 12:36:42 | INFO    |   [17/92] 'Counsellor/Process Gaps (Implicit Resistance)' -- tackle techniques generated.
+2026-07-29 12:36:52 | WARNING | Tackle-generation fail for 'Course/Program Suitability': 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}
+2026-07-29 12:36:52 | INFO    |   [18/92] 'Course/Program Suitability' -- tackle techniques generated.
+2026-07-29 12:37:03 | INFO    |   [19/92] 'External Approval / Family Consultation' -- tackle techniques generated.
+2026-07-29 12:37:14 | INFO    |   [20/92] 'Decision Deferral & External Approval' -- tackle techniques generated.
+2026-07-29 12:37:23 | INFO    |   [21/92] 'Family/Parental Consultation' -- tackle techniques generated.
+2026-07-29 12:37:33 | INFO    |   [22/92] 'Low Intent/Passive Resistance' -- tackle techniques generated.
+2026-07-29 12:37:47 | INFO    |   [23/92] 'Program/Content Mismatch' -- tackle techniques generated.
+2026-07-29 12:37:57 | INFO    |   [24/92] 'Course Content & Value Concerns' -- tackle techniques generated.
+2026-07-29 12:38:04 | INFO    |   [25/92] 'Needs External Approval' -- tackle techniques generated.
+2026-07-29 12:38:14 | INFO    |   [26/92] 'Trust/Quality/Comparison' -- tackle techniques generated.
+2026-07-29 12:38:28 | INFO    |   [27/92] 'Course Fit/Clarity' -- tackle techniques generated.
+2026-07-29 12:38:36 | INFO    |   [28/92] 'Logistical & External Barriers' -- tackle techniques generated.
+2026-07-29 12:38:46 | INFO    |   [29/92] 'Low Intent/Uncertainty' -- tackle techniques generated.
+2026-07-29 12:38:55 | INFO    |   [30/92] 'Price & Affordability' -- tackle techniques generated.
+2026-07-29 12:39:02 | INFO    |   [31/92] 'Decision Deferral / External Approval' -- tackle techniques generated.
+2026-07-29 12:39:13 | INFO    |   [32/92] 'Existing Commitments/Alternatives' -- tackle techniques generated.
+2026-07-29 12:39:16 | WARNING | Tackle-generation fail for 'Decision Deferral/Stalling': 502 Bad Gateway. {'message': '<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">\n  <title>Error 502 (Server Error)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>502.</b> <ins>That’s an error.</ins>\n  <p>The server encountered a temporary error and could not complete your request.<p>Please try again in 30 seconds.  <ins>That’s all we know.</ins>\n', 'status': 'Bad Gateway'}
+2026-07-29 12:39:16 | INFO    |   [33/92] 'Decision Deferral/Stalling' -- tackle techniques generated.
+2026-07-29 12:39:25 | INFO    |   [34/92] 'Financial / Payment' -- tackle techniques generated.
+2026-07-29 12:39:41 | INFO    |   [35/92] 'Logistical & Scheduling Challenges' -- tackle techniques generated.
+2026-07-29 12:39:49 | INFO    |   [36/92] 'Logistical/Practical' -- tackle techniques generated.
+2026-07-29 12:40:01 | INFO    |   [37/92] 'Need for Demo/Quality Validation' -- tackle techniques generated.
+2026-07-29 12:40:08 | INFO    |   [38/92] 'Self-Doubt & Uncertainty' -- tackle techniques generated.
+2026-07-29 12:40:21 | INFO    |   [39/92] 'Uncertainty / Value Perception' -- tackle techniques generated.
+2026-07-29 12:40:35 | INFO    |   [40/92] 'Clarity & Confidence (Internal Barriers)' -- tackle techniques generated.
+2026-07-29 12:40:45 | INFO    |   [41/92] 'Course / Program Fit' -- tackle techniques generated.
+2026-07-29 12:40:53 | INFO    |   [42/92] 'External Personal Circumstances & Self-Doubt' -- tackle techniques generated.
+2026-07-29 12:41:01 | INFO    |   [43/92] 'Financial & Family Approval' -- tackle techniques generated.
+2026-07-29 12:41:14 | INFO    |   [44/92] 'Logistical / Program Fit' -- tackle techniques generated.
+2026-07-29 12:41:25 | INFO    |   [45/92] 'Time/Schedule Conflict' -- tackle techniques generated.
+2026-07-29 12:41:34 | INFO    |   [46/92] 'Financial / Price Concern' -- tackle techniques generated.
+2026-07-29 12:41:44 | INFO    |   [47/92] 'Need for Validation / Demo' -- tackle techniques generated.
+2026-07-29 12:41:52 | INFO    |   [48/92] 'Parental / External Approval Needed' -- tackle techniques generated.
+2026-07-29 12:42:06 | INFO    |   [49/92] 'Parental/Family Approval' -- tackle techniques generated.
+2026-07-29 12:42:17 | INFO    |   [50/92] 'Financial / Price Concerns' -- tackle techniques generated.
+2026-07-29 12:42:25 | INFO    |   [51/92] 'General Decision Deferral / Stalling' -- tackle techniques generated.
+2026-07-29 12:42:34 | INFO    |   [52/92] 'Information Overload & Indecision' -- tackle techniques generated.
+2026-07-29 12:42:46 | INFO    |   [53/92] 'Information Overload / Product Mismatch' -- tackle techniques generated.
+2026-07-29 12:43:02 | INFO    |   [54/92] 'Low Intent & Information Gathering' -- tackle techniques generated.
+2026-07-29 12:43:10 | INFO    |   [55/92] 'No Clear Objection/Other' -- tackle techniques generated.
+2026-07-29 12:43:19 | INFO    |   [56/92] 'Request for Demo / Trial' -- tackle techniques generated.
+2026-07-29 12:43:26 | INFO    |   [57/92] 'Course Fit & Product Mismatch' -- tackle techniques generated.
+2026-07-29 12:43:36 | INFO    |   [58/92] 'Decision Deferral / Stalling' -- tackle techniques generated.
+2026-07-29 12:43:45 | INFO    |   [59/92] 'External Consultation / Family Approval' -- tackle techniques generated.
+2026-07-29 12:43:58 | INFO    |   [60/92] 'Personal Readiness/Self-Doubt' -- tackle techniques generated.
+2026-07-29 12:44:11 | INFO    |   [61/92] 'Price & Financial Concerns' -- tackle techniques generated.
+2026-07-29 12:44:20 | INFO    |   [62/92] 'Trust & Credibility Concerns' -- tackle techniques generated.
+2026-07-29 12:44:28 | INFO    |   [63/92] 'Trust & Quality Concerns' -- tackle techniques generated.
+2026-07-29 12:44:40 | INFO    |   [64/92] 'Financial Hesitation' -- tackle techniques generated.
+2026-07-29 12:44:46 | INFO    |   [65/92] 'Financial/Payment Terms' -- tackle techniques generated.
+2026-07-29 12:44:50 | INFO    |   [66/92] 'Logistical / Scheduling' -- tackle techniques generated.
+2026-07-29 12:45:05 | INFO    |   [67/92] 'Logistical / Scheduling Conflict' -- tackle techniques generated.
+2026-07-29 12:45:19 | INFO    |   [68/92] 'Logistical/Scheduling/Time Conflict' -- tackle techniques generated.
+2026-07-29 12:45:28 | INFO    |   [69/92] 'Low Urgency / Indecisiveness / Evasion' -- tackle techniques generated.
+2026-07-29 12:45:36 | INFO    |   [70/92] 'Need for Demo/Trial' -- tackle techniques generated.
+2026-07-29 12:45:46 | INFO    |   [71/92] 'Needs Demo/Trial' -- tackle techniques generated.
+2026-07-29 12:46:00 | INFO    |   [72/92] 'Needs Family/External Approval' -- tackle techniques generated.
+2026-07-29 12:46:10 | INFO    |   [73/92] 'Schedule Conflict' -- tackle techniques generated.
+2026-07-29 12:46:18 | INFO    |   [74/92] 'Stall & Low Urgency' -- tackle techniques generated.
+2026-07-29 12:46:33 | INFO    |   [75/92] 'Time / Schedule / Logistical Conflicts' -- tackle techniques generated.
+2026-07-29 12:46:45 | INFO    |   [76/92] 'Competitor Comparison' -- tackle techniques generated.
+2026-07-29 12:46:56 | INFO    |   [77/92] 'Counsellor-Induced Friction' -- tackle techniques generated.
+2026-07-29 12:47:04 | INFO    |   [78/92] 'Decision Deferral/Stall' -- tackle techniques generated.
+2026-07-29 12:47:24 | INFO    |   [79/92] 'Exploring Options/Uncertainty' -- tackle techniques generated.
+2026-07-29 12:47:29 | INFO    |   [80/92] 'Family Approval' -- tackle techniques generated.
+2026-07-29 12:47:38 | INFO    |   [81/92] 'Family Consultation' -- tackle techniques generated.
+2026-07-29 12:47:55 | INFO    |   [82/92] 'Family/External Approval' -- tackle techniques generated.
+2026-07-29 12:48:02 | INFO    |   [83/92] 'Fear of Failure/ROI Risk' -- tackle techniques generated.
+2026-07-29 12:48:10 | INFO    |   [84/92] 'Financial/Price Concern' -- tackle techniques generated.
+2026-07-29 12:48:16 | INFO    |   [85/92] 'Logistical & Timing Constraints' -- tackle techniques generated.
+2026-07-29 12:48:31 | INFO    |   [86/92] 'Logistical Barriers' -- tackle techniques generated.
+2026-07-29 12:48:37 | INFO    |   [87/92] 'Need for Validation/Information Gathering' -- tackle techniques generated.
+2026-07-29 12:48:47 | INFO    |   [88/92] 'Price & Trial Request' -- tackle techniques generated.
+2026-07-29 12:48:58 | INFO    |   [89/92] 'Price Concern' -- tackle techniques generated.
+2026-07-29 12:49:08 | INFO    |   [90/92] 'Price/Discount Concern' -- tackle techniques generated.
+2026-07-29 12:49:19 | INFO    |   [91/92] 'Schedule/Timing Conflict' -- tackle techniques generated.
+2026-07-29 12:49:27 | INFO    |   [92/92] 'Specific Personal Financial Hardship' -- tackle techniques generated.
+2026-07-29 12:49:33 | INFO    | ======================================================================
+2026-07-29 12:49:33 | INFO    | OBJECTION PLAYBOOK built: 92 objections -> 'Objection_Playbook' (Sheet 1) in 16.3 min | 92 AI-generated this run, rest cached.
+2026-07-29 12:49:33 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-29 12:49:33 | INFO    | ======================================================================
+2026-07-31 12:59:52 | INFO    | ======================================================================
+2026-07-31 12:59:52 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-07-31 12:59:52 | INFO    | ======================================================================
+2026-07-31 12:59:52 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-31 12:59:56 | INFO    | 96 major objections (>= 3 calls) mile. Overall conversion rate 32.6%.
+2026-07-31 13:00:08 | INFO    |   [60/96] 'Logistical/Scheduling Conflicts' -- tackle techniques generated.
+2026-07-31 13:00:20 | INFO    |   [72/96] 'Need for Program Validation (Demo/Quality)' -- tackle techniques generated.
+2026-07-31 13:00:34 | INFO    |   [75/96] 'Price/Discount/Value Concerns' -- tackle techniques generated.
+2026-07-31 13:00:43 | INFO    |   [91/96] 'Needs External Approval/Consultation' -- tackle techniques generated.
+2026-07-31 13:00:45 | INFO    | ======================================================================
+2026-07-31 13:00:45 | INFO    | OBJECTION PLAYBOOK built: 96 objections -> 'Objection_Playbook' (Sheet 1) in 0.9 min | 4 AI-generated this run, rest cached.
+2026-07-31 13:00:45 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-31 13:00:45 | INFO    | ======================================================================
+2026-08-03 13:51:14 | INFO    | ======================================================================
+2026-08-03 13:51:14 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-03 13:51:14 | INFO    | ======================================================================
+2026-08-03 13:51:17 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-04 14:17:11 | INFO    | ======================================================================
+2026-08-04 14:17:11 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-04 14:17:11 | INFO    | ======================================================================
+2026-08-04 14:17:11 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-04 14:17:14 | INFO    | 101 major objections (>= 3 calls) mile. Overall conversion rate 34.7%.
+2026-08-04 14:17:32 | INFO    |   [1/101] 'Financial Concerns' -- tackle techniques generated.
+2026-08-04 14:17:42 | INFO    |   [20/101] 'External Approval/Dependency' -- tackle techniques generated.
+2026-08-04 14:17:53 | INFO    |   [28/101] 'Program/Path Indecision' -- tackle techniques generated.
+2026-08-04 14:18:04 | INFO    |   [39/101] 'Information Seeking/Clarity' -- tackle techniques generated.
+2026-08-04 14:18:11 | INFO    |   [66/101] 'Quality/Value Assurance' -- tackle techniques generated.
+2026-08-04 14:18:25 | INFO    |   [69/101] 'Fear of Failure/Commitment' -- tackle techniques generated.
+2026-08-04 14:18:28 | INFO    | ======================================================================
+2026-08-04 14:18:28 | INFO    | OBJECTION PLAYBOOK built: 101 objections -> 'Objection_Playbook' (Sheet 1) in 1.3 min | 6 AI-generated this run, rest cached.
+2026-08-04 14:18:28 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-04 14:18:28 | INFO    | ======================================================================
+2026-08-05 14:48:55 | INFO    | ======================================================================
+2026-08-05 14:48:55 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-05 14:48:55 | INFO    | ======================================================================
+2026-08-05 14:48:55 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-05 14:48:59 | INFO    | 105 major objections (>= 3 calls) mile. Overall conversion rate 34.1%.
+2026-08-05 14:49:18 | INFO    |   [51/105] 'Logistical / Product Fit / Trial Request' -- tackle techniques generated.
+2026-08-05 14:49:27 | INFO    |   [55/105] 'Comparing Competitors / Exploring Options' -- tackle techniques generated.
+2026-08-05 14:49:39 | INFO    |   [56/105] 'Decision Deferral / Needs Consultation' -- tackle techniques generated.
+2026-08-05 14:49:46 | INFO    |   [96/105] 'High Course Fee / Price Sensitivity' -- tackle techniques generated.
+2026-08-05 14:49:49 | INFO    | ======================================================================
+2026-08-05 14:49:49 | INFO    | OBJECTION PLAYBOOK built: 105 objections -> 'Objection_Playbook' (Sheet 1) in 0.9 min | 4 AI-generated this run, rest cached.
+2026-08-05 14:49:49 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-05 14:49:49 | INFO    | ======================================================================
+2026-08-06 13:03:14 | INFO    | ======================================================================
+2026-08-06 13:03:14 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-06 13:03:14 | INFO    | ======================================================================
+2026-08-06 13:03:14 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-06 13:03:27 | INFO    | 107 major objections (>= 3 calls) mile. Overall conversion rate 33.7%.
+2026-08-06 13:03:42 | INFO    |   [83/107] 'Operational & Logistical Hurdles' -- tackle techniques generated.
+2026-08-06 13:03:50 | INFO    |   [96/107] 'Financial & Commitment Concerns' -- tackle techniques generated.
+2026-08-06 13:03:53 | INFO    | ======================================================================
+2026-08-06 13:03:53 | INFO    | OBJECTION PLAYBOOK built: 107 objections -> 'Objection_Playbook' (Sheet 1) in 0.7 min | 2 AI-generated this run, rest cached.
+2026-08-06 13:03:53 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-06 13:03:53 | INFO    | ======================================================================
+2026-08-10 12:02:27 | INFO    | ======================================================================
+2026-08-10 12:02:27 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-10 12:02:27 | INFO    | ======================================================================
+2026-08-10 12:02:27 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-10 12:02:32 | INFO    | 109 major objections (>= 3 calls) mile. Overall conversion rate 33.5%.
+2026-08-10 12:02:42 | INFO    |   [108/109] 'Third-Party Dependency' -- tackle techniques generated.
+2026-08-10 12:02:55 | INFO    |   [109/109] 'Time & Logistical Barriers' -- tackle techniques generated.
+2026-08-10 12:02:57 | INFO    | ======================================================================
+2026-08-10 12:02:57 | INFO    | OBJECTION PLAYBOOK built: 109 objections -> 'Objection_Playbook' (Sheet 1) in 0.5 min | 2 AI-generated this run, rest cached.
+2026-08-10 12:02:57 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-10 12:02:57 | INFO    | ======================================================================
+2026-08-11 13:44:12 | INFO    | ======================================================================
+2026-08-11 13:44:12 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-11 13:44:12 | INFO    | ======================================================================
+2026-08-11 13:44:13 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-11 13:44:16 | INFO    | 114 major objections (>= 3 calls) mile. Overall conversion rate 32.8%.
+2026-08-11 13:44:27 | INFO    |   [34/114] 'Counsellor/Process Issues' -- tackle techniques generated.
+2026-08-11 13:44:42 | WARNING | Tackle-generation fail for 'Low Intent & Deferral': 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}
+2026-08-11 13:44:42 | INFO    |   [35/114] 'Low Intent & Deferral' -- tackle techniques generated.
+2026-08-11 13:44:56 | INFO    |   [36/114] 'No Contact/Technical' -- tackle techniques generated.
+2026-08-11 13:45:02 | INFO    |   [51/114] 'External Approval Needed' -- tackle techniques generated.
+2026-08-11 13:45:11 | INFO    |   [54/114] 'Product/Course Mismatch' -- tackle techniques generated.
+2026-08-11 13:45:13 | INFO    | ======================================================================
+2026-08-11 13:45:13 | INFO    | OBJECTION PLAYBOOK built: 114 objections -> 'Objection_Playbook' (Sheet 1) in 1.0 min | 5 AI-generated this run, rest cached.
+2026-08-11 13:45:13 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-11 13:45:13 | INFO    | ======================================================================
+2026-08-12 13:48:55 | INFO    | ======================================================================
+2026-08-12 13:48:55 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-12 13:48:55 | INFO    | ======================================================================
+2026-08-12 13:48:56 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-12 13:49:03 | INFO    | 120 major objections (>= 3 calls) mile. Overall conversion rate 33.0%.
+2026-08-12 13:49:14 | INFO    |   [28/120] 'Decision Deferral & Low Urgency' -- tackle techniques generated.
+2026-08-12 13:49:28 | INFO    |   [37/120] 'Course Fit & Quality Validation' -- tackle techniques generated.
+2026-08-12 13:49:36 | INFO    |   [41/120] 'Price & Commitment Concerns' -- tackle techniques generated.
+2026-08-12 13:49:44 | INFO    |   [50/120] 'Operational & External Friction' -- tackle techniques generated.
+2026-08-12 13:49:55 | INFO    |   [60/120] 'External Consultation & Approval' -- tackle techniques generated.
+2026-08-12 13:50:00 | INFO    |   [66/120] 'Scheduling & Time Conflicts' -- tackle techniques generated.
+2026-08-12 13:50:03 | INFO    | ======================================================================
+2026-08-12 13:50:03 | INFO    | OBJECTION PLAYBOOK built: 120 objections -> 'Objection_Playbook' (Sheet 1) in 1.1 min | 6 AI-generated this run, rest cached.
+2026-08-12 13:50:03 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-12 13:50:03 | INFO    | ======================================================================
+2026-08-13 14:19:04 | INFO    | ======================================================================
+2026-08-13 14:19:04 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-13 14:19:04 | INFO    | ======================================================================
+2026-08-13 14:19:04 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-13 14:19:08 | INFO    | 123 major objections (>= 3 calls) mile. Overall conversion rate 32.5%.
+2026-08-13 14:19:16 | INFO    |   [68/123] 'Decision Deferral / External Consultation' -- tackle techniques generated.
+2026-08-13 14:19:34 | INFO    |   [76/123] 'Time & Logistical Constraints' -- tackle techniques generated.
+2026-08-13 14:19:43 | INFO    |   [80/123] 'Package Complexity & Risk Aversion' -- tackle techniques generated.
+2026-08-13 14:19:46 | INFO    | ======================================================================
+2026-08-13 14:19:46 | INFO    | OBJECTION PLAYBOOK built: 123 objections -> 'Objection_Playbook' (Sheet 1) in 0.7 min | 3 AI-generated this run, rest cached.
+2026-08-13 14:19:46 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-13 14:19:46 | INFO    | ======================================================================
+2026-08-14 13:04:13 | INFO    | ======================================================================
+2026-08-14 13:04:13 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-14 13:04:13 | INFO    | ======================================================================
+2026-08-14 13:04:13 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-14 13:04:18 | INFO    | 128 major objections (>= 3 calls) mile. Overall conversion rate 32.0%.
+2026-08-14 13:04:35 | INFO    |   [77/128] 'Call Not Connected/Invalid Lead' -- tackle techniques generated.
+2026-08-14 13:04:45 | INFO    |   [81/128] 'Needs External Consultation' -- tackle techniques generated.
+2026-08-14 13:04:57 | INFO    |   [91/128] 'Financial/Price Concerns' -- tackle techniques generated.
+2026-08-14 13:05:09 | INFO    |   [120/128] 'Needs Further Validation/Comparison' -- tackle techniques generated.
+2026-08-14 13:05:21 | INFO    |   [121/128] 'Not Applicable / No Conversation' -- tackle techniques generated.
+2026-08-14 13:05:24 | INFO    | ======================================================================
+2026-08-14 13:05:24 | INFO    | OBJECTION PLAYBOOK built: 128 objections -> 'Objection_Playbook' (Sheet 1) in 1.2 min | 5 AI-generated this run, rest cached.
+2026-08-14 13:05:24 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-14 13:05:24 | INFO    | ======================================================================
+2026-08-17 00:50:08 | INFO    | ======================================================================
+2026-08-17 00:50:08 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-17 00:50:08 | INFO    | ======================================================================
+2026-08-17 00:50:09 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-17 00:50:12 | INFO    | 133 major objections (>= 3 calls) mile. Overall conversion rate 34.3%.
+2026-08-17 00:50:34 | INFO    |   [2/133] 'Logistical & Scheduling Conflicts' -- tackle techniques generated.
+2026-08-17 00:50:46 | INFO    |   [13/133] 'Financial & Price Concerns' -- tackle techniques generated.
+2026-08-17 00:50:55 | INFO    |   [40/133] 'Information Seeking & Unreachable' -- tackle techniques generated.
+2026-08-17 00:51:02 | INFO    |   [46/133] 'Decision Deferral & Family Consultation' -- tackle techniques generated.
+2026-08-17 00:51:23 | INFO    |   [59/133] 'Course Value & Quality Assurance' -- tackle techniques generated.
+2026-08-17 00:51:31 | INFO    |   [65/133] 'Course Fit & Specific Needs' -- tackle techniques generated.
+2026-08-17 00:51:33 | INFO    | ======================================================================
+2026-08-17 00:51:33 | INFO    | OBJECTION PLAYBOOK built: 133 objections -> 'Objection_Playbook' (Sheet 1) in 1.4 min | 6 AI-generated this run, rest cached.
+2026-08-17 00:51:33 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-17 00:51:33 | INFO    | ======================================================================
+2026-08-17 23:59:16 | INFO    | ======================================================================
+2026-08-17 23:59:16 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-17 23:59:16 | INFO    | ======================================================================
+2026-08-17 23:59:17 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-17 23:59:21 | INFO    | 133 major objections (>= 3 calls) mile. Overall conversion rate 34.3%.
+2026-08-17 23:59:24 | INFO    | ======================================================================
+2026-08-17 23:59:24 | INFO    | OBJECTION PLAYBOOK built: 133 objections -> 'Objection_Playbook' (Sheet 1) in 0.1 min | 0 AI-generated this run, rest cached.
+2026-08-17 23:59:24 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-17 23:59:24 | INFO    | ======================================================================
+2026-08-19 01:49:09 | INFO    | ======================================================================
+2026-08-19 01:49:09 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-19 01:49:09 | INFO    | ======================================================================
+2026-08-19 01:49:09 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-19 01:49:13 | INFO    | 138 major objections (>= 3 calls) mile. Overall conversion rate 33.7%.
+2026-08-19 01:49:24 | INFO    |   [66/138] 'Decision Deferral / Family Approval' -- tackle techniques generated.
+2026-08-19 01:49:36 | INFO    |   [80/138] 'Lead/Call Quality Issue' -- tackle techniques generated.
+2026-08-19 01:49:49 | INFO    |   [88/138] 'High Fee / Price Sensitivity' -- tackle techniques generated.
+2026-08-19 01:50:00 | INFO    |   [126/138] 'Logistics / Time Conflict' -- tackle techniques generated.
+2026-08-19 01:50:12 | INFO    |   [127/138] 'Low Intent / Payment Deferral' -- tackle techniques generated.
+2026-08-19 01:50:14 | INFO    | ======================================================================
+2026-08-19 01:50:14 | INFO    | OBJECTION PLAYBOOK built: 138 objections -> 'Objection_Playbook' (Sheet 1) in 1.1 min | 5 AI-generated this run, rest cached.
+2026-08-19 01:50:14 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-19 01:50:14 | INFO    | ======================================================================
+2026-08-20 00:18:53 | INFO    | ======================================================================
+2026-08-20 00:18:53 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-20 00:18:53 | INFO    | ======================================================================
+2026-08-20 00:18:54 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-20 00:18:58 | INFO    | 138 major objections (>= 3 calls) mile. Overall conversion rate 33.2%.
+2026-08-20 00:19:01 | INFO    | ======================================================================
+2026-08-20 00:19:01 | INFO    | OBJECTION PLAYBOOK built: 138 objections -> 'Objection_Playbook' (Sheet 1) in 0.1 min | 0 AI-generated this run, rest cached.
+2026-08-20 00:19:01 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-20 00:19:01 | INFO    | ======================================================================
+2026-08-20 15:15:44 | INFO    | ======================================================================
+2026-08-20 15:15:44 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-20 15:15:44 | INFO    | ======================================================================
+2026-08-20 15:15:46 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-20 15:15:52 | INFO    | 145 major objections (>= 3 calls) mile. Overall conversion rate 32.5%.
+2026-08-20 15:16:06 | INFO    |   [51/145] 'Time & Schedule Conflict' -- tackle techniques generated.
+2026-08-20 15:16:12 | INFO    |   [55/145] 'Lack of Urgency & Deferral' -- tackle techniques generated.
+2026-08-20 15:16:21 | INFO    |   [79/145] 'Financial & Price Concern' -- tackle techniques generated.
+2026-08-20 15:16:32 | INFO    |   [85/145] 'Need for Validation/Trial (Demo/Proof)' -- tackle techniques generated.
+2026-08-20 15:16:48 | INFO    |   [112/145] 'Not Applicable/Invalid Call' -- tackle techniques generated.
+2026-08-20 15:17:00 | INFO    |   [120/145] 'Course/Career Mismatch & Self-Doubt' -- tackle techniques generated.
+2026-08-20 15:17:11 | INFO    |   [130/145] 'Logistical & External Hurdles' -- tackle techniques generated.
+2026-08-20 15:17:13 | INFO    | ======================================================================
+2026-08-20 15:17:13 | INFO    | OBJECTION PLAYBOOK built: 145 objections -> 'Objection_Playbook' (Sheet 1) in 1.5 min | 7 AI-generated this run, rest cached.
+2026-08-20 15:17:13 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-20 15:17:13 | INFO    | ======================================================================
+2026-08-21 15:03:14 | INFO    | ======================================================================
+2026-08-21 15:03:14 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-21 15:03:14 | INFO    | ======================================================================
+2026-08-21 15:03:14 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-21 15:03:19 | INFO    | 150 major objections (>= 3 calls) mile. Overall conversion rate 33.5%.
+2026-08-21 15:03:28 | INFO    |   [12/150] 'Financial / Price Concern' -- tackle techniques generated.
+2026-08-21 15:03:37 | INFO    |   [19/150] 'Logistical / Scheduling Conflict' -- tackle techniques generated.
+2026-08-21 15:03:43 | INFO    |   [27/150] 'Decision Deferral / Lack of Urgency' -- tackle techniques generated.
+2026-08-21 15:03:51 | INFO    |   [45/150] 'Course Fit / Overwhelm' -- tackle techniques generated.
+2026-08-21 15:04:07 | INFO    |   [51/150] 'Validation / Trust / Clarity' -- tackle techniques generated.
+2026-08-21 15:04:19 | INFO    |   [55/150] 'No Objection / Info Seeking' -- tackle techniques generated.
+2026-08-21 15:04:27 | INFO    |   [74/150] 'Unqualified Lead / External Factors' -- tackle techniques generated.
+2026-08-21 15:04:30 | INFO    | ======================================================================
+2026-08-21 15:04:30 | INFO    | OBJECTION PLAYBOOK built: 150 objections -> 'Objection_Playbook' (Sheet 1) in 1.3 min | 7 AI-generated this run, rest cached.
+2026-08-21 15:04:30 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-21 15:04:30 | INFO    | ======================================================================
+2026-08-25 15:25:53 | INFO    | ======================================================================
+2026-08-25 15:25:53 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-25 15:25:53 | INFO    | ======================================================================
+2026-08-25 15:25:54 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-25 15:25:58 | INFO    | 156 major objections (>= 3 calls) mile. Overall conversion rate 31.3%.
+2026-08-25 15:26:09 | INFO    |   [3/156] 'Decision Deferral & External Approval' -- tackle techniques generated.
+2026-08-25 15:26:24 | INFO    |   [4/156] 'Time & Schedule Conflicts' -- tackle techniques generated.
+2026-08-25 15:26:37 | INFO    |   [6/156] 'Financial & Price Concerns' -- tackle techniques generated.
+2026-08-25 15:26:51 | INFO    |   [22/156] 'No Contact/Technical' -- tackle techniques generated.
+2026-08-25 15:27:04 | INFO    |   [36/156] 'Logistical & Relocation Challenges' -- tackle techniques generated.
+2026-08-25 15:27:14 | INFO    |   [49/156] 'Need for Trial & Information Gathering' -- tackle techniques generated.
+2026-08-25 15:27:23 | INFO    |   [81/156] 'Information Overload & Passive Disengagement' -- tackle techniques generated.
+2026-08-25 15:27:34 | INFO    |   [83/156] 'Low Intent & Mismatch' -- tackle techniques generated.
+2026-08-25 15:27:45 | INFO    |   [84/156] 'No Contact / Technical Issues' -- tackle techniques generated.
+2026-08-25 15:27:55 | INFO    |   [149/156] 'No Resistance / Administrative' -- tackle techniques generated.
+2026-08-25 15:27:57 | INFO    | ======================================================================
+2026-08-25 15:27:57 | INFO    | OBJECTION PLAYBOOK built: 156 objections -> 'Objection_Playbook' (Sheet 1) in 2.1 min | 10 AI-generated this run, rest cached.
+2026-08-25 15:27:57 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-25 15:27:57 | INFO    | ======================================================================
+2026-08-26 14:25:49 | INFO    | ======================================================================
+2026-08-26 14:25:49 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-26 14:25:49 | INFO    | ======================================================================
+2026-08-26 14:25:50 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-26 14:25:54 | INFO    | 160 major objections (>= 3 calls) mile. Overall conversion rate 30.7%.
+2026-08-26 14:26:06 | INFO    |   [47/160] 'Decision Deferment / Parental Approval' -- tackle techniques generated.
+2026-08-26 14:26:19 | INFO    |   [85/160] 'Logistical / Scheduling Conflicts' -- tackle techniques generated.
+2026-08-26 14:26:28 | INFO    |   [87/160] 'Need for Trial / Validation / Trust' -- tackle techniques generated.
+2026-08-26 14:26:46 | INFO    |   [108/160] 'Low Urgency / Early Exploration / Overwhelmed' -- tackle techniques generated.
+2026-08-26 14:26:49 | INFO    | ======================================================================
+2026-08-26 14:26:49 | INFO    | OBJECTION PLAYBOOK built: 160 objections -> 'Objection_Playbook' (Sheet 1) in 1.0 min | 4 AI-generated this run, rest cached.
+2026-08-26 14:26:49 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-26 14:26:49 | INFO    | ======================================================================
+2026-08-31 14:59:01 | INFO    | ======================================================================
+2026-08-31 14:59:01 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-08-31 14:59:01 | INFO    | ======================================================================
+2026-08-31 14:59:02 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-31 14:59:08 | INFO    | 169 major objections (>= 3 calls) mile. Overall conversion rate 28.1%.
+2026-08-31 14:59:26 | INFO    |   [2/169] 'Logistical & Scheduling Conflicts' -- tackle techniques generated.
+2026-08-31 14:59:37 | INFO    |   [4/169] 'Decision Deferral & Low Urgency' -- tackle techniques generated.
+2026-08-31 14:59:47 | INFO    |   [17/169] 'Financial & Value Concerns' -- tackle techniques generated.
+2026-08-31 14:59:59 | INFO    |   [24/169] 'External Dependency (Family/Others)' -- tackle techniques generated.
+2026-08-31 15:00:14 | INFO    |   [32/169] 'Need for Product/Quality Validation' -- tackle techniques generated.
+2026-08-31 15:00:26 | INFO    |   [48/169] 'Communication & Connection Issues' -- tackle techniques generated.
+2026-08-31 15:00:34 | INFO    |   [72/169] 'Product/Program Mismatch' -- tackle techniques generated.
+2026-08-31 15:00:53 | INFO    |   [113/169] 'Logistical / Availability' -- tackle techniques generated.
+2026-08-31 15:01:01 | INFO    |   [122/169] 'Family Consultation Deferral' -- tackle techniques generated.
+2026-08-31 15:01:09 | INFO    |   [127/169] 'General Deferral / Stalling' -- tackle techniques generated.
+2026-08-31 15:01:19 | INFO    |   [163/169] 'Price / Budget Concern' -- tackle techniques generated.
+2026-08-31 15:01:23 | INFO    | ======================================================================
+2026-08-31 15:01:23 | INFO    | OBJECTION PLAYBOOK built: 169 objections -> 'Objection_Playbook' (Sheet 1) in 2.4 min | 11 AI-generated this run, rest cached.
+2026-08-31 15:01:23 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-31 15:01:23 | INFO    | ======================================================================
+2026-09-01 13:45:00 | INFO    | ======================================================================
+2026-09-01 13:45:00 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-01 13:45:00 | INFO    | ======================================================================
+2026-09-01 13:45:00 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-01 13:45:05 | INFO    | 173 major objections (>= 3 calls) mile. Overall conversion rate 28.5%.
+2026-09-01 13:45:19 | INFO    |   [100/173] 'Decision Deferment/Low Urgency' -- tackle techniques generated.
+2026-09-01 13:45:32 | INFO    |   [132/173] 'Logistical Hurdles' -- tackle techniques generated.
+2026-09-01 13:45:45 | INFO    |   [155/173] 'Information Seeking/Trust Concern' -- tackle techniques generated.
+2026-09-01 13:45:53 | INFO    |   [169/173] 'Product Validation/Demo Request' -- tackle techniques generated.
+2026-09-01 13:45:56 | INFO    | ======================================================================
+2026-09-01 13:45:56 | INFO    | OBJECTION PLAYBOOK built: 173 objections -> 'Objection_Playbook' (Sheet 1) in 0.9 min | 4 AI-generated this run, rest cached.
+2026-09-01 13:45:56 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-01 13:45:56 | INFO    | ======================================================================
+2026-09-02 10:53:20 | INFO    | ======================================================================
+2026-09-02 10:53:20 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-02 10:53:20 | INFO    | ======================================================================
+2026-09-02 10:53:20 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-02 10:53:34 | INFO    | 173 major objections (>= 3 calls) mile. Overall conversion rate 28.1%.
+2026-09-02 10:53:40 | INFO    | ======================================================================
+2026-09-02 10:53:40 | INFO    | OBJECTION PLAYBOOK built: 173 objections -> 'Objection_Playbook' (Sheet 1) in 0.3 min | 0 AI-generated this run, rest cached.
+2026-09-02 10:53:40 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-02 10:53:40 | INFO    | ======================================================================
+2026-09-02 14:14:25 | INFO    | ======================================================================
+2026-09-02 14:14:25 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-02 14:14:25 | INFO    | ======================================================================
+2026-09-02 14:14:25 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-02 14:14:33 | INFO    | 173 major objections (>= 3 calls) mile. Overall conversion rate 27.8%.
+2026-09-02 14:14:35 | INFO    | ======================================================================
+2026-09-02 14:14:35 | INFO    | OBJECTION PLAYBOOK built: 173 objections -> 'Objection_Playbook' (Sheet 1) in 0.2 min | 0 AI-generated this run, rest cached.
+2026-09-02 14:14:35 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-02 14:14:35 | INFO    | ======================================================================
+2026-09-03 14:01:53 | INFO    | ======================================================================
+2026-09-03 14:01:53 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-03 14:01:53 | INFO    | ======================================================================
+2026-09-03 14:01:55 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-03 14:02:12 | INFO    | 173 major objections (>= 3 calls) mile. Overall conversion rate 27.0%.
+2026-09-03 14:02:15 | INFO    | ======================================================================
+2026-09-03 14:02:15 | INFO    | OBJECTION PLAYBOOK built: 173 objections -> 'Objection_Playbook' (Sheet 1) in 0.4 min | 0 AI-generated this run, rest cached.
+2026-09-03 14:02:15 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-03 14:02:15 | INFO    | ======================================================================
+2026-09-03 18:36:41 | INFO    | ======================================================================
+2026-09-03 18:36:41 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-03 18:36:41 | INFO    | ======================================================================
+2026-09-03 18:36:42 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-03 18:36:46 | INFO    | 178 major objections (>= 3 calls) mile. Overall conversion rate 27.0%.
+2026-09-03 18:36:58 | INFO    |   [1/178] 'Financial Concerns' -- tackle techniques generated.
+2026-09-03 18:37:07 | INFO    |   [3/178] 'Decision Deferral & Low Urgency' -- tackle techniques generated.
+2026-09-03 18:37:18 | INFO    |   [4/178] 'Time & Schedule Conflicts' -- tackle techniques generated.
+2026-09-03 18:37:30 | INFO    |   [36/178] 'Product/Course Fit & Clarity' -- tackle techniques generated.
+2026-09-03 18:37:40 | INFO    |   [39/178] 'Need for External Approval (Family/Friends)' -- tackle techniques generated.
+2026-09-03 18:37:51 | INFO    |   [76/178] 'Logistical & Situational Barriers' -- tackle techniques generated.
+2026-09-03 18:37:58 | INFO    |   [89/178] 'Need for Demo / Trial' -- tackle techniques generated.
+2026-09-03 18:38:09 | INFO    |   [160/178] 'Invalid / Non-Engagement' -- tackle techniques generated.
+2026-09-03 18:38:12 | INFO    | ======================================================================
+2026-09-03 18:38:12 | INFO    | OBJECTION PLAYBOOK built: 178 objections -> 'Objection_Playbook' (Sheet 1) in 1.5 min | 8 AI-generated this run, rest cached.
+2026-09-03 18:38:12 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-03 18:38:12 | INFO    | ======================================================================
+2026-09-04 14:38:04 | INFO    | ======================================================================
+2026-09-04 14:38:04 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-04 14:38:04 | INFO    | ======================================================================
+2026-09-04 14:38:04 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-04 14:38:09 | INFO    | 184 major objections (>= 3 calls) mile. Overall conversion rate 26.2%.
+2026-09-04 14:38:21 | INFO    |   [12/184] 'Needs External Approval' -- tackle techniques generated.
+2026-09-04 14:38:39 | INFO    |   [42/184] 'Course Mismatch/Quality Check' -- tackle techniques generated.
+2026-09-04 14:38:55 | INFO    |   [58/184] 'Logistical/Timing Conflict' -- tackle techniques generated.
+2026-09-04 14:39:11 | INFO    |   [69/184] 'Fee/Price Objection' -- tackle techniques generated.
+2026-09-04 14:39:20 | INFO    |   [81/184] 'Low Engagement/Urgency' -- tackle techniques generated.
+2026-09-04 14:39:31 | INFO    |   [91/184] 'Information Overload/Indecision' -- tackle techniques generated.
+2026-09-04 14:39:41 | INFO    |   [184/184] 'Unreachable/Non-Sales Call' -- tackle techniques generated.
+2026-09-04 14:39:43 | INFO    | ======================================================================
+2026-09-04 14:39:43 | INFO    | OBJECTION PLAYBOOK built: 184 objections -> 'Objection_Playbook' (Sheet 1) in 1.7 min | 7 AI-generated this run, rest cached.
+2026-09-04 14:39:43 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-04 14:39:43 | INFO    | ======================================================================
+2026-09-05 14:05:04 | INFO    | ======================================================================
+2026-09-05 14:05:04 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-05 14:05:04 | INFO    | ======================================================================
+2026-09-05 14:05:06 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-05 14:05:11 | INFO    | 185 major objections (>= 3 calls) mile. Overall conversion rate 25.8%.
+2026-09-05 14:05:26 | INFO    |   [3/185] 'Decision Deferral & External Approval' -- tackle techniques generated.
+2026-09-05 14:05:36 | INFO    |   [88/185] 'Course/Batch/Competitor Specifics' -- tackle techniques generated.
+2026-09-05 14:05:45 | INFO    |   [117/185] 'Need for Product Validation/Trial' -- tackle techniques generated.
+2026-09-05 14:05:59 | INFO    |   [126/185] 'Logistical & Availability Issues' -- tackle techniques generated.
+2026-09-05 14:06:07 | INFO    |   [176/185] 'No Contact / Unreachable' -- tackle techniques generated.
+2026-09-05 14:06:09 | INFO    | ======================================================================
+2026-09-05 14:06:09 | INFO    | OBJECTION PLAYBOOK built: 185 objections -> 'Objection_Playbook' (Sheet 1) in 1.1 min | 5 AI-generated this run, rest cached.
+2026-09-05 14:06:09 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-05 14:06:09 | INFO    | ======================================================================
+2026-09-05 22:51:47 | INFO    | ======================================================================
+2026-09-05 22:51:47 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-05 22:51:47 | INFO    | ======================================================================
+2026-09-05 22:51:49 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-05 22:51:55 | INFO    | 187 major objections (>= 3 calls) mile. Overall conversion rate 28.0%.
+2026-09-05 22:52:09 | INFO    |   [157/187] 'Cost & Payment Terms' -- tackle techniques generated.
+2026-09-05 22:52:16 | INFO    |   [187/187] 'Value Justification & Credibility' -- tackle techniques generated.
+2026-09-05 22:52:19 | INFO    | ======================================================================
+2026-09-05 22:52:19 | INFO    | OBJECTION PLAYBOOK built: 187 objections -> 'Objection_Playbook' (Sheet 1) in 0.5 min | 2 AI-generated this run, rest cached.
+2026-09-05 22:52:19 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-05 22:52:19 | INFO    | ======================================================================
+2026-09-07 10:18:35 | INFO    | ======================================================================
+2026-09-07 10:18:35 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-07 10:18:35 | INFO    | ======================================================================
+2026-09-07 10:18:36 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-08 16:25:33 | INFO    | ======================================================================
+2026-09-08 16:25:33 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-08 16:25:33 | INFO    | ======================================================================
+2026-09-08 16:25:34 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-08 16:25:39 | INFO    | 191 major objections (>= 3 calls) mile. Overall conversion rate 29.0%.
+2026-09-08 16:25:51 | INFO    |   [2/191] 'Decision Deferral & External Approval' -- tackle techniques generated.
+2026-09-08 16:26:02 | INFO    |   [14/191] 'Time & Logistical Constraints' -- tackle techniques generated.
+2026-09-08 16:26:15 | INFO    |   [28/191] 'Course/Program Fit & Value Proposition' -- tackle techniques generated.
+2026-09-08 16:26:25 | INFO    |   [36/191] 'Financial Concerns & Payment Flexibility' -- tackle techniques generated.
+2026-09-08 16:26:36 | INFO    |   [46/191] 'Personal Readiness & Motivation' -- tackle techniques generated.
+2026-09-08 16:26:42 | INFO    |   [153/191] 'No Objection / Minor Query' -- tackle techniques generated.
+2026-09-08 16:26:44 | INFO    | ======================================================================
+2026-09-08 16:26:44 | INFO    | OBJECTION PLAYBOOK built: 191 objections -> 'Objection_Playbook' (Sheet 1) in 1.2 min | 6 AI-generated this run, rest cached.
+2026-09-08 16:26:44 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-08 16:26:44 | INFO    | ======================================================================
+2026-09-09 13:48:17 | INFO    | ======================================================================
+2026-09-09 13:48:17 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-09 13:48:17 | INFO    | ======================================================================
+2026-09-09 13:48:18 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-09 13:48:25 | INFO    | 196 major objections (>= 3 calls) mile. Overall conversion rate 29.3%.
+2026-09-09 13:48:33 | INFO    |   [2/196] 'Decision Deferral & External Approval' -- tackle techniques generated.
+2026-09-09 13:48:44 | INFO    |   [33/196] 'Course Fit & Information Needs' -- tackle techniques generated.
+2026-09-09 13:48:54 | INFO    |   [57/196] 'Price & Value Justification' -- tackle techniques generated.
+2026-09-09 13:49:05 | INFO    |   [58/196] 'Time & Scheduling Conflicts' -- tackle techniques generated.
+2026-09-09 13:49:13 | INFO    |   [133/196] 'Logistical & Personal Barriers' -- tackle techniques generated.
+2026-09-09 13:49:23 | INFO    |   [152/196] 'Low Engagement & Disinterest' -- tackle techniques generated.
+2026-09-09 13:49:26 | INFO    | ======================================================================
+2026-09-09 13:49:26 | INFO    | OBJECTION PLAYBOOK built: 196 objections -> 'Objection_Playbook' (Sheet 1) in 1.1 min | 6 AI-generated this run, rest cached.
+2026-09-09 13:49:26 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-09 13:49:26 | INFO    | ======================================================================
+2026-09-09 17:41:01 | INFO    | ======================================================================
+2026-09-09 17:41:01 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-09 17:41:01 | INFO    | ======================================================================
+2026-09-09 17:41:02 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-09 17:41:06 | INFO    | 197 major objections (>= 3 calls) mile. Overall conversion rate 29.3%.
+2026-09-09 17:41:15 | INFO    |   [169/197] 'Decision & Logistical Barriers' -- tackle techniques generated.
+2026-09-09 17:41:17 | INFO    | ======================================================================
+2026-09-09 17:41:17 | INFO    | OBJECTION PLAYBOOK built: 197 objections -> 'Objection_Playbook' (Sheet 1) in 0.3 min | 1 AI-generated this run, rest cached.
+2026-09-09 17:41:17 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-09 17:41:17 | INFO    | ======================================================================
+2026-09-09 17:41:58 | INFO    | ======================================================================
+2026-09-09 17:41:58 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-09 17:41:58 | INFO    | ======================================================================
+2026-09-09 17:41:59 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-09 17:42:03 | INFO    | 197 major objections (>= 3 calls) mile. Overall conversion rate 29.3%.
+2026-09-09 17:42:07 | INFO    | ======================================================================
+2026-09-09 17:42:07 | INFO    | OBJECTION PLAYBOOK built: 197 objections -> 'Objection_Playbook' (Sheet 1) in 0.1 min | 0 AI-generated this run, rest cached.
+2026-09-09 17:42:07 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-09 17:42:07 | INFO    | ======================================================================
+2026-09-10 14:07:30 | INFO    | ======================================================================
+2026-09-10 14:07:30 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-10 14:07:30 | INFO    | ======================================================================
+2026-09-10 14:07:31 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-10 14:07:35 | INFO    | 201 major objections (>= 3 calls) mile. Overall conversion rate 29.0%.
+2026-09-10 14:07:47 | INFO    |   [108/201] 'Decision Deferral / Procrastination' -- tackle techniques generated.
+2026-09-10 14:08:01 | INFO    |   [136/201] 'Logistical / Time Conflict' -- tackle techniques generated.
+2026-09-10 14:08:10 | INFO    |   [146/201] 'External Dependency / Not Decision Maker' -- tackle techniques generated.
+2026-09-10 14:08:22 | INFO    |   [163/201] 'Not a Sales Objection / Data Issue' -- tackle techniques generated.
+2026-09-10 14:08:25 | INFO    | ======================================================================
+2026-09-10 14:08:25 | INFO    | OBJECTION PLAYBOOK built: 201 objections -> 'Objection_Playbook' (Sheet 1) in 0.9 min | 4 AI-generated this run, rest cached.
+2026-09-10 14:08:25 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-10 14:08:25 | INFO    | ======================================================================
+2026-09-11 13:54:15 | INFO    | ======================================================================
+2026-09-11 13:54:15 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-11 13:54:15 | INFO    | ======================================================================
+2026-09-11 13:54:16 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-11 13:54:22 | INFO    | 205 major objections (>= 3 calls) mile. Overall conversion rate 28.8%.
+2026-09-11 13:54:30 | INFO    |   [108/205] 'Decision Deferral / Indecision' -- tackle techniques generated.
+2026-09-11 13:54:36 | INFO    |   [178/205] 'Family Approval Required' -- tackle techniques generated.
+2026-09-11 13:54:44 | INFO    |   [194/205] 'No Objection / High Intent' -- tackle techniques generated.
+2026-09-11 13:55:19 | INFO    |   [200/205] 'Quality & Trust Concerns' -- tackle techniques generated.
+2026-09-11 13:55:23 | INFO    | ======================================================================
+2026-09-11 13:55:23 | INFO    | OBJECTION PLAYBOOK built: 205 objections -> 'Objection_Playbook' (Sheet 1) in 1.1 min | 4 AI-generated this run, rest cached.
+2026-09-11 13:55:23 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-11 13:55:23 | INFO    | ======================================================================
+2026-09-14 10:21:42 | INFO    | ======================================================================
+2026-09-14 10:21:42 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-14 10:21:42 | INFO    | ======================================================================
+2026-09-14 10:21:42 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-14 10:21:47 | INFO    | 206 major objections (>= 3 calls) mile. Overall conversion rate 29.1%.
+2026-09-14 10:21:58 | INFO    |   [194/206] 'No Explicit Objection' -- tackle techniques generated.
+2026-09-14 10:22:00 | INFO    | ======================================================================
+2026-09-14 10:22:00 | INFO    | OBJECTION PLAYBOOK built: 206 objections -> 'Objection_Playbook' (Sheet 1) in 0.3 min | 1 AI-generated this run, rest cached.
+2026-09-14 10:22:00 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-14 10:22:00 | INFO    | ======================================================================
+2026-09-14 15:16:49 | INFO    | ======================================================================
+2026-09-14 15:16:49 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-14 15:16:49 | INFO    | ======================================================================
+2026-09-14 15:16:50 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-14 15:16:54 | INFO    | 211 major objections (>= 3 calls) mile. Overall conversion rate 30.5%.
+2026-09-14 15:17:05 | INFO    |   [6/211] 'Time & Logistical Constraints' -- tackle techniques generated.
+2026-09-14 15:17:22 | INFO    |   [41/211] 'Financial & Affordability' -- tackle techniques generated.
+2026-09-14 15:17:32 | INFO    |   [82/211] 'Course Suitability & Value Proposition' -- tackle techniques generated.
+2026-09-14 15:17:41 | INFO    |   [132/211] 'Uncertainty & Decision Paralysis' -- tackle techniques generated.
+2026-09-14 15:17:49 | INFO    |   [144/211] 'No Significant Objection / High Intent' -- tackle techniques generated.
+2026-09-14 15:17:54 | INFO    |   [151/211] 'Confidence & Performance Anxiety' -- tackle techniques generated.
+2026-09-14 15:17:57 | INFO    | ======================================================================
+2026-09-14 15:17:57 | INFO    | OBJECTION PLAYBOOK built: 211 objections -> 'Objection_Playbook' (Sheet 1) in 1.1 min | 6 AI-generated this run, rest cached.
+2026-09-14 15:17:57 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-14 15:17:57 | INFO    | ======================================================================
+2026-09-15 13:46:27 | INFO    | ======================================================================
+2026-09-15 13:46:27 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-15 13:46:27 | INFO    | ======================================================================
+2026-09-15 13:46:27 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-15 13:46:32 | INFO    | 211 major objections (>= 3 calls) mile. Overall conversion rate 30.5%.
+2026-09-15 13:46:34 | INFO    | ======================================================================
+2026-09-15 13:46:34 | INFO    | OBJECTION PLAYBOOK built: 211 objections -> 'Objection_Playbook' (Sheet 1) in 0.1 min | 0 AI-generated this run, rest cached.
+2026-09-15 13:46:34 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-15 13:46:34 | INFO    | ======================================================================
+2026-09-16 14:48:39 | INFO    | ======================================================================
+2026-09-16 14:48:39 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-16 14:48:39 | INFO    | ======================================================================
+2026-09-16 14:48:40 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-16 14:48:46 | INFO    | 214 major objections (>= 3 calls) mile. Overall conversion rate 30.2%.
+2026-09-16 14:49:00 | INFO    |   [132/214] 'Timing / Commitment / Logistics' -- tackle techniques generated.
+2026-09-16 14:49:12 | INFO    |   [160/214] 'Invalid Lead / Gatekeeper' -- tackle techniques generated.
+2026-09-16 14:49:21 | INFO    |   [164/214] 'Low Intent / Hesitation / Info Gathering' -- tackle techniques generated.
+2026-09-16 14:49:23 | INFO    | ======================================================================
+2026-09-16 14:49:23 | INFO    | OBJECTION PLAYBOOK built: 214 objections -> 'Objection_Playbook' (Sheet 1) in 0.7 min | 3 AI-generated this run, rest cached.
+2026-09-16 14:49:23 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-16 14:49:23 | INFO    | ======================================================================
+2026-09-18 14:26:14 | INFO    | ======================================================================
+2026-09-18 14:26:14 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-18 14:26:14 | INFO    | ======================================================================
+2026-09-18 14:26:14 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-18 14:26:19 | INFO    | 214 major objections (>= 3 calls) mile. Overall conversion rate 30.4%.
+2026-09-18 14:26:21 | INFO    | ======================================================================
+2026-09-18 14:26:21 | INFO    | OBJECTION PLAYBOOK built: 214 objections -> 'Objection_Playbook' (Sheet 1) in 0.1 min | 0 AI-generated this run, rest cached.
+2026-09-18 14:26:21 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-18 14:26:21 | INFO    | ======================================================================
+2026-09-19 15:44:16 | INFO    | ======================================================================
+2026-09-19 15:44:16 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-19 15:44:16 | INFO    | ======================================================================
+2026-09-19 15:44:16 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-19 15:44:21 | INFO    | 214 major objections (>= 3 calls) mile. Overall conversion rate 30.2%.
+2026-09-19 15:44:23 | INFO    | ======================================================================
+2026-09-19 15:44:23 | INFO    | OBJECTION PLAYBOOK built: 214 objections -> 'Objection_Playbook' (Sheet 1) in 0.1 min | 0 AI-generated this run, rest cached.
+2026-09-19 15:44:23 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-19 15:44:23 | INFO    | ======================================================================
+2026-09-22 11:50:23 | INFO    | ======================================================================
+2026-09-22 11:50:23 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-22 11:50:23 | INFO    | ======================================================================
+2026-09-22 11:50:24 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-22 11:50:28 | INFO    | 224 major objections (>= 3 calls) mile. Overall conversion rate 29.5%.
+2026-09-22 11:50:38 | INFO    |   [1/224] 'Financial Concerns' -- tackle techniques generated.
+2026-09-22 11:53:48 | INFO    |   [6/224] 'Low Urgency / Indecision' -- tackle techniques generated.
+2026-09-22 11:53:54 | INFO    |   [17/224] 'Decision Deferral (External Influence)' -- tackle techniques generated.
+2026-09-22 11:54:00 | INFO    |   [20/224] 'Time/Schedule Conflict' -- tackle techniques generated.
+2026-09-22 11:55:11 | INFO    |   [30/224] 'Financial & Family Approval' -- tackle techniques generated.
+2026-09-22 11:55:22 | INFO    |   [45/224] 'Information Overload & Decision Paralysis' -- tackle techniques generated.
+2026-09-22 11:55:29 | INFO    |   [52/224] 'Logistical Hurdles' -- tackle techniques generated.
+2026-09-22 11:55:40 | INFO    |   [68/224] 'Course Fit / Value / Clarity' -- tackle techniques generated.
+2026-09-22 11:55:52 | INFO    |   [100/224] 'Time, Schedule & Logistical Conflicts' -- tackle techniques generated.
+2026-09-22 11:56:02 | INFO    |   [124/224] 'Need for External Consultation / Approval' -- tackle techniques generated.
+2026-09-22 11:56:14 | INFO    |   [133/224] 'External/Invalid Lead' -- tackle techniques generated.
+2026-09-22 11:56:24 | INFO    |   [144/224] 'Decision Deferral / Deliberation' -- tackle techniques generated.
+2026-09-22 11:56:32 | INFO    |   [190/224] 'Counsellor / Process Issue' -- tackle techniques generated.
+2026-09-22 11:56:38 | INFO    | ======================================================================
+2026-09-22 11:56:38 | INFO    | OBJECTION PLAYBOOK built: 224 objections -> 'Objection_Playbook' (Sheet 1) in 6.2 min | 13 AI-generated this run, rest cached.
+2026-09-22 11:56:38 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-22 11:56:38 | INFO    | ======================================================================
+2026-09-23 16:33:04 | INFO    | ======================================================================
+2026-09-23 16:33:04 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-23 16:33:04 | INFO    | ======================================================================
+2026-09-23 16:33:04 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-23 16:33:10 | INFO    | 232 major objections (>= 3 calls) mile. Overall conversion rate 28.8%.
+2026-09-23 16:33:24 | INFO    |   [43/232] 'Decision Deferral & Lack of Urgency' -- tackle techniques generated.
+2026-09-23 16:33:40 | INFO    |   [88/232] 'Product/Service Mismatch' -- tackle techniques generated.
+2026-09-23 16:33:57 | INFO    |   [96/232] 'Logistical & External Constraints' -- tackle techniques generated.
+2026-09-23 16:34:12 | INFO    |   [101/232] 'Need for External Consultation/Approval' -- tackle techniques generated.
+2026-09-23 16:34:19 | INFO    |   [116/232] 'Need for Validation/Demo/Trial' -- tackle techniques generated.
+2026-09-23 16:34:33 | INFO    |   [125/232] 'Financial & Price Sensitivity' -- tackle techniques generated.
+2026-09-23 16:34:46 | INFO    |   [214/232] 'Low Confidence & Self-Efficacy' -- tackle techniques generated.
+2026-09-23 16:34:58 | INFO    |   [226/232] 'Process/Communication Failure' -- tackle techniques generated.
+2026-09-23 16:35:01 | INFO    | ======================================================================
+2026-09-23 16:35:01 | INFO    | OBJECTION PLAYBOOK built: 232 objections -> 'Objection_Playbook' (Sheet 1) in 2.0 min | 8 AI-generated this run, rest cached.
+2026-09-23 16:35:01 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-23 16:35:01 | INFO    | ======================================================================
+2026-09-30 18:35:11 | INFO    | ======================================================================
+2026-09-30 18:35:11 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-09-30 18:35:11 | INFO    | ======================================================================
+2026-09-30 18:35:11 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-30 18:35:16 | INFO    | 248 major objections (>= 3 calls) mile. Overall conversion rate 30.9%.
+2026-09-30 18:35:27 | INFO    |   [6/248] 'Financial & Value Proposition' -- tackle techniques generated.
+2026-09-30 18:35:36 | INFO    |   [8/248] 'Time/Schedule Conflict' -- tackle techniques generated.
+2026-09-30 18:35:48 | INFO    |   [9/248] 'Financial/Price Concern' -- tackle techniques generated.
+2026-09-30 18:35:59 | INFO    |   [13/248] 'Time & Schedule Conflict' -- tackle techniques generated.
+2026-09-30 18:36:12 | INFO    |   [15/248] 'Needs Family/External Approval' -- tackle techniques generated.
+2026-09-30 18:36:25 | INFO    |   [25/248] 'Need for Information/Validation' -- tackle techniques generated.
+2026-09-30 18:36:43 | INFO    |   [30/248] 'Logistical & External Barriers' -- tackle techniques generated.
+2026-09-30 18:36:56 | INFO    |   [35/248] 'Decision-Making/External Approval' -- tackle techniques generated.
+2026-09-30 18:37:11 | INFO    |   [37/248] 'Financial/Price Concerns' -- tackle techniques generated.
+2026-09-30 18:37:18 | INFO    |   [38/248] 'Time/Schedule/Logistics Conflict' -- tackle techniques generated.
+2026-09-30 18:37:32 | INFO    |   [40/248] 'Low Urgency/Passive Resistance' -- tackle techniques generated.
+2026-09-30 18:37:41 | INFO    |   [43/248] 'Lack of Immediate Commitment/Indecision' -- tackle techniques generated.
+2026-09-30 18:37:48 | INFO    |   [60/248] 'No Strong Resistance / Informational' -- tackle techniques generated.
+2026-09-30 18:37:56 | INFO    |   [62/248] 'Academic/Self-Doubt' -- tackle techniques generated.
+2026-09-30 18:38:03 | INFO    |   [67/248] 'Logistical/External Barrier' -- tackle techniques generated.
+2026-09-30 18:38:17 | INFO    |   [76/248] 'Need for Information & Demo' -- tackle techniques generated.
+2026-09-30 18:38:26 | INFO    |   [84/248] 'Course/Value Proposition & Fit' -- tackle techniques generated.
+2026-09-30 18:38:33 | INFO    |   [98/248] 'Decision Delay & Indecision' -- tackle techniques generated.
+2026-09-30 18:38:44 | INFO    |   [131/248] 'No Significant Resistance/Information Seeking' -- tackle techniques generated.
+2026-09-30 18:38:51 | INFO    |   [162/248] 'Self-Perceived Weakness & Eligibility' -- tackle techniques generated.
+2026-09-30 18:38:58 | INFO    |   [165/248] 'Competitor & Existing Commitments' -- tackle techniques generated.
+2026-09-30 18:39:05 | INFO    |   [210/248] 'Comparison/Alternative Options' -- tackle techniques generated.
+2026-09-30 18:39:07 | INFO    | ======================================================================
+2026-09-30 18:39:07 | INFO    | OBJECTION PLAYBOOK built: 248 objections -> 'Objection_Playbook' (Sheet 1) in 3.9 min | 22 AI-generated this run, rest cached.
+2026-09-30 18:39:07 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-30 18:39:07 | INFO    | ======================================================================
+2026-10-03 12:07:28 | INFO    | ======================================================================
+2026-10-03 12:07:28 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-10-03 12:07:28 | INFO    | ======================================================================
+2026-10-03 12:07:28 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-03 12:07:33 | INFO    | 248 major objections (>= 3 calls) mile. Overall conversion rate 30.9%.
+2026-10-03 12:07:36 | INFO    | ======================================================================
+2026-10-03 12:07:36 | INFO    | OBJECTION PLAYBOOK built: 248 objections -> 'Objection_Playbook' (Sheet 1) in 0.1 min | 0 AI-generated this run, rest cached.
+2026-10-03 12:07:36 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-03 12:07:36 | INFO    | ======================================================================
+2026-10-06 10:46:00 | INFO    | ======================================================================
+2026-10-06 10:46:00 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-10-06 10:46:00 | INFO    | ======================================================================
+2026-10-06 10:46:01 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-06 10:46:07 | INFO    | 258 major objections (>= 3 calls) mile. Overall conversion rate 28.4%.
+2026-10-06 10:46:18 | INFO    |   [3/258] 'Time & Schedule Conflicts' -- tackle techniques generated.
+2026-10-06 10:46:28 | INFO    |   [9/258] 'Financial & Parental Approval' -- tackle techniques generated.
+2026-10-06 10:46:34 | INFO    |   [17/258] 'Lack of Urgency & Deferral' -- tackle techniques generated.
+2026-10-06 10:46:43 | INFO    |   [25/258] 'Time/Schedule Conflict & Unavailability' -- tackle techniques generated.
+2026-10-06 10:46:53 | INFO    |   [36/258] 'Product/Service Fit & Quality' -- tackle techniques generated.
+2026-10-06 10:47:07 | INFO    |   [38/258] 'Financial & Discount Concerns' -- tackle techniques generated.
+2026-10-06 10:47:12 | INFO    |   [40/258] 'Need for Evaluation & Delaying Decision' -- tackle techniques generated.
+2026-10-06 10:47:21 | INFO    |   [56/258] 'Need for Demo/Trial/Validation' -- tackle techniques generated.
+2026-10-06 10:47:32 | INFO    |   [59/258] 'Lack of Fit & Specific Needs' -- tackle techniques generated.
+2026-10-06 10:47:40 | INFO    |   [62/258] 'Counsellor/Process Issues & External Factors' -- tackle techniques generated.
+2026-10-06 10:47:50 | INFO    |   [107/258] 'Competitor & Alternative Solutions' -- tackle techniques generated.
+2026-10-06 10:47:59 | INFO    |   [152/258] 'Logistical & Readiness Barriers' -- tackle techniques generated.
+2026-10-06 10:48:02 | INFO    | ======================================================================
+2026-10-06 10:48:02 | INFO    | OBJECTION PLAYBOOK built: 258 objections -> 'Objection_Playbook' (Sheet 1) in 2.0 min | 12 AI-generated this run, rest cached.
+2026-10-06 10:48:02 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-06 10:48:02 | INFO    | ======================================================================
+2026-10-07 15:12:14 | INFO    | ======================================================================
+2026-10-07 15:12:14 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-10-07 15:12:14 | INFO    | ======================================================================
+2026-10-07 15:12:19 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-07 15:12:32 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 26.9 admissions per 100 calls.
+2026-10-07 15:12:43 | INFO    |   [1/25] 'Financial Concerns' -- tackle techniques generated.
+2026-10-07 15:12:53 | INFO    |   [2/25] 'Decision Deferral & External Approval' -- tackle techniques generated.
+2026-10-07 15:13:08 | INFO    |   [3/25] 'Time & Schedule Conflicts' -- tackle techniques generated.
+2026-10-07 15:13:22 | INFO    |   [4/25] 'Logistical & Scheduling Conflicts' -- tackle techniques generated.
+2026-10-07 15:13:32 | INFO    |   [5/25] 'Decision Deferral & Low Urgency' -- tackle techniques generated.
+2026-10-07 15:13:39 | INFO    |   [6/25] 'Financial & Value Proposition' -- tackle techniques generated.
+2026-10-07 15:13:54 | INFO    |   [7/25] 'Time & Schedule Conflict' -- tackle techniques generated.
+2026-10-07 15:14:01 | INFO    |   [8/25] 'Time/Schedule Conflict' -- tackle techniques generated.
+2026-10-07 15:14:08 | INFO    |   [9/25] 'Low Urgency / Indecision' -- tackle techniques generated.
+2026-10-07 15:14:17 | INFO    |   [10/25] 'Financial & Parental Approval' -- tackle techniques generated.
+2026-10-07 15:14:37 | INFO    |   [11/25] 'Financial/Price Concern' -- tackle techniques generated.
+2026-10-07 15:14:49 | INFO    |   [12/25] 'Time & Logistical Constraints' -- tackle techniques generated.
+2026-10-07 15:14:55 | INFO    |   [13/25] 'Time/Logistical Constraints' -- tackle techniques generated.
+2026-10-07 15:15:06 | WARNING | Tackle-generation fail for 'Financial & Price Concerns': 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}
+2026-10-07 15:15:06 | INFO    |   [14/25] 'Financial & Price Concerns' -- tackle techniques generated.
+2026-10-07 15:15:22 | INFO    |   [15/25] 'Need for Evaluation/Exploration' -- tackle techniques generated.
+2026-10-07 15:15:29 | INFO    |   [16/25] 'Needs Family/External Approval' -- tackle techniques generated.
+2026-10-07 15:15:37 | INFO    |   [17/25] 'Lack of Urgency & Deferral' -- tackle techniques generated.
+2026-10-07 15:15:44 | INFO    |   [18/25] 'Need for Demo/Trial/Validation' -- tackle techniques generated.
+2026-10-07 15:15:53 | INFO    |   [19/25] 'Needs Family Approval' -- tackle techniques generated.
+2026-10-07 15:16:02 | INFO    |   [20/25] 'Financial Concerns / Price Sensitivity' -- tackle techniques generated.
+2026-10-07 15:16:10 | INFO    |   [21/25] 'External Approval' -- tackle techniques generated.
+2026-10-07 15:16:17 | INFO    |   [22/25] 'Financial & Approval' -- tackle techniques generated.
+2026-10-07 15:16:25 | INFO    |   [23/25] 'Need for External Consultation/Approval' -- tackle techniques generated.
+2026-10-07 15:16:33 | INFO    |   [24/25] 'Needs External Approval' -- tackle techniques generated.
+2026-10-07 15:16:45 | INFO    |   [25/25] 'Financial / Price Concern' -- tackle techniques generated.
+2026-10-07 15:16:48 | INFO    | ======================================================================
+2026-10-07 15:16:48 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 4.6 min | 25 AI-generated this run, rest cached.
+2026-10-07 15:16:48 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-07 15:16:48 | INFO    | ======================================================================
+2026-10-08 16:12:28 | INFO    | ======================================================================
+2026-10-08 16:12:28 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-10-08 16:12:28 | INFO    | ======================================================================
+2026-10-08 16:12:28 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-08 16:12:34 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 28.6 admissions per 100 calls.
+2026-10-08 16:12:42 | INFO    |   [1/25] 'Financial Concerns' -- tackle techniques generated.
+2026-10-08 16:12:52 | INFO    |   [2/25] 'Time & Schedule Conflicts' -- tackle techniques generated.
+2026-10-08 16:13:02 | INFO    |   [15/25] 'Decision-Making & External Dependencies' -- tackle techniques generated.
+2026-10-08 16:13:04 | INFO    | ======================================================================
+2026-10-08 16:13:04 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 0.6 min | 3 AI-generated this run, rest cached.
+2026-10-08 16:13:04 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-08 16:13:04 | INFO    | ======================================================================
+2026-10-09 13:21:12 | INFO    | ======================================================================
+2026-10-09 13:21:12 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-10-09 13:21:12 | INFO    | ======================================================================
+2026-10-09 13:21:12 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-09 13:21:18 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 28.6 admissions per 100 calls.
+2026-10-09 13:21:20 | INFO    | ======================================================================
+2026-10-09 13:21:20 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 0.1 min | 0 AI-generated this run, rest cached.
+2026-10-09 13:21:20 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-09 13:21:20 | INFO    | ======================================================================
+2026-10-12 16:41:59 | INFO    | ======================================================================
+2026-10-12 16:42:00 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-10-12 16:42:00 | INFO    | ======================================================================
+2026-10-12 16:42:02 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-12 16:42:25 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 28.1 admissions per 100 calls.
+2026-10-12 16:42:44 | INFO    |   [1/25] 'Financial Concerns' -- tackle techniques generated.
+2026-10-12 16:42:58 | INFO    |   [5/25] 'Time/Schedule Conflict' -- tackle techniques generated.
+2026-10-12 16:43:04 | INFO    |   [18/25] 'Family/External Approval' -- tackle techniques generated.
+2026-10-12 16:43:09 | INFO    |   [22/25] 'Decision Hesitation/Lack of Urgency' -- tackle techniques generated.
+2026-10-12 16:43:11 | INFO    | ======================================================================
+2026-10-12 16:43:11 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 1.2 min | 4 AI-generated this run, rest cached.
+2026-10-12 16:43:11 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-12 16:43:11 | INFO    | ======================================================================
+2026-10-13 18:03:42 | INFO    | ======================================================================
+2026-10-13 18:03:42 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-10-13 18:03:42 | INFO    | ======================================================================
+2026-10-13 18:03:42 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-13 18:03:55 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 28.4 admissions per 100 calls.
+2026-10-13 18:03:57 | INFO    | ======================================================================
+2026-10-13 18:03:57 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 0.3 min | 0 AI-generated this run, rest cached.
+2026-10-13 18:03:57 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-13 18:03:57 | INFO    | ======================================================================
+2026-10-14 13:44:16 | INFO    | ======================================================================
+2026-10-14 13:44:16 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-10-14 13:44:16 | INFO    | ======================================================================
+2026-10-14 13:44:17 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-14 13:44:23 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 28.5 admissions per 100 calls.
+2026-10-14 13:44:28 | INFO    | ======================================================================
+2026-10-14 13:44:28 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 0.2 min | 0 AI-generated this run, rest cached.
+2026-10-14 13:44:28 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-14 13:44:28 | INFO    | ======================================================================
+2026-10-16 17:39:56 | INFO    | ======================================================================
+2026-10-16 17:39:56 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-10-16 17:39:56 | INFO    | ======================================================================
+2026-10-16 17:39:56 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-16 17:40:03 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 29.2 admissions per 100 calls.
+2026-10-16 17:40:05 | INFO    | ======================================================================
+2026-10-16 17:40:05 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 0.2 min | 0 AI-generated this run, rest cached.
+2026-10-16 17:40:05 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-16 17:40:05 | INFO    | ======================================================================
+2026-10-19 17:24:57 | INFO    | ======================================================================
+2026-10-19 17:24:57 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-10-19 17:24:57 | INFO    | ======================================================================
+2026-10-19 17:24:58 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-19 17:25:07 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 29.6 admissions per 100 calls.
+2026-10-19 17:25:16 | INFO    |   [7/25] 'Time & Schedule Conflict' -- tackle techniques generated.
+2026-10-19 17:25:24 | INFO    |   [15/25] 'Need for External Consultation/Approval' -- tackle techniques generated.
+2026-10-19 17:25:26 | INFO    | ======================================================================
+2026-10-19 17:25:26 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 0.5 min | 2 AI-generated this run, rest cached.
+2026-10-19 17:25:26 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-19 17:25:26 | INFO    | ======================================================================
+2026-10-21 17:16:50 | INFO    | ======================================================================
+2026-10-21 17:16:50 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-10-21 17:16:50 | INFO    | ======================================================================
+2026-10-21 17:16:50 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-21 17:17:03 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 29.6 admissions per 100 calls.
+2026-10-21 17:17:05 | INFO    | ======================================================================
+2026-10-21 17:17:05 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 0.3 min | 0 AI-generated this run, rest cached.
+2026-10-21 17:17:05 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-21 17:17:05 | INFO    | ======================================================================
+2026-10-22 17:25:14 | INFO    | ======================================================================
+2026-10-22 17:25:14 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-10-22 17:25:14 | INFO    | ======================================================================
+2026-10-22 17:25:14 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-22 17:25:20 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 29.3 admissions per 100 calls.
+2026-10-22 17:25:23 | INFO    | ======================================================================
+2026-10-22 17:25:23 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 0.1 min | 0 AI-generated this run, rest cached.
+2026-10-22 17:25:23 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-22 17:25:23 | INFO    | ======================================================================
+2026-10-23 16:32:12 | INFO    | ======================================================================
+2026-10-23 16:32:12 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-10-23 16:32:12 | INFO    | ======================================================================
+2026-10-23 16:32:13 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-23 16:32:19 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 29.0 admissions per 100 calls.
+2026-10-23 16:32:38 | INFO    |   [2/25] 'Time & Schedule Conflicts' -- tackle techniques generated.
+2026-10-23 16:32:41 | INFO    | ======================================================================
+2026-10-23 16:32:41 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 0.5 min | 1 AI-generated this run, rest cached.
+2026-10-23 16:32:41 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-23 16:32:41 | INFO    | ======================================================================
+2026-11-02 19:06:21 | INFO    | ======================================================================
+2026-11-02 19:06:21 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-11-02 19:06:21 | INFO    | ======================================================================
+2026-11-02 19:06:22 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-11-02 19:06:28 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 27.7 admissions per 100 calls.
+2026-11-02 19:06:41 | INFO    |   [1/25] 'Financial Concerns' -- tackle techniques generated.
+2026-11-02 19:06:57 | INFO    |   [2/25] 'Time & Schedule Conflicts' -- tackle techniques generated.
+2026-11-02 19:07:09 | INFO    |   [4/25] 'Time & Schedule Conflict' -- tackle techniques generated.
+2026-11-02 19:07:13 | INFO    |   [6/25] 'Financial & Parental Approval' -- tackle techniques generated.
+2026-11-02 19:07:20 | INFO    |   [10/25] 'Logistical & External Barriers' -- tackle techniques generated.
+2026-11-02 19:07:24 | INFO    |   [14/25] 'Course & Program Suitability' -- tackle techniques generated.
+2026-11-02 19:07:28 | INFO    |   [17/25] 'Financial & Value Concern' -- tackle techniques generated.
+2026-11-02 19:07:35 | INFO    |   [19/25] 'Time/Schedule & Logistical Issues' -- tackle techniques generated.
+2026-11-02 19:07:37 | INFO    | ======================================================================
+2026-11-02 19:07:37 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 1.3 min | 8 AI-generated this run, rest cached.
+2026-11-02 19:07:37 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-11-02 19:07:37 | INFO    | ======================================================================
+2026-11-16 17:30:05 | INFO    | ======================================================================
+2026-11-16 17:30:05 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-11-16 17:30:05 | INFO    | ======================================================================
+2026-11-16 17:30:08 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-11-16 17:30:18 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 27.5 admissions per 100 calls.
+2026-11-16 17:30:31 | INFO    |   [9/25] 'Logistical & External Barriers' -- tackle techniques generated.
+2026-11-16 17:30:40 | INFO    |   [14/25] 'Financial & Cost Concerns' -- tackle techniques generated.
+2026-11-16 17:30:47 | INFO    |   [19/25] 'Time & Scheduling Conflicts' -- tackle techniques generated.
+2026-11-16 17:30:50 | INFO    | ======================================================================
+2026-11-16 17:30:50 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 0.8 min | 3 AI-generated this run, rest cached.
+2026-11-16 17:30:50 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-11-16 17:30:50 | INFO    | ======================================================================
+2026-11-19 17:37:31 | INFO    | ======================================================================
+2026-11-19 17:37:31 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-11-19 17:37:31 | INFO    | ======================================================================
+2026-11-19 17:37:32 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-11-19 17:37:38 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 27.6 admissions per 100 calls.
+2026-11-19 17:37:47 | INFO    |   [1/25] 'Financial Concerns' -- tackle techniques generated.
+2026-11-19 17:37:49 | INFO    | ======================================================================
+2026-11-19 17:37:49 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 0.3 min | 1 AI-generated this run, rest cached.
+2026-11-19 17:37:49 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-11-19 17:37:49 | INFO    | ======================================================================
+2026-11-25 18:50:57 | INFO    | ======================================================================
+2026-11-25 18:50:57 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-11-25 18:50:57 | INFO    | ======================================================================
+2026-11-25 18:50:57 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-11-25 18:51:03 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 28.1 admissions per 100 calls.
+2026-11-25 18:51:12 | INFO    |   [2/25] 'Time & Schedule Conflicts' -- tackle techniques generated.
+2026-11-25 18:51:14 | INFO    | ======================================================================
+2026-11-25 18:51:14 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 0.3 min | 1 AI-generated this run, rest cached.
+2026-11-25 18:51:14 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-11-25 18:51:14 | INFO    | ======================================================================

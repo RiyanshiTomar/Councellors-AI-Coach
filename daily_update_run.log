@@ -1,0 +1,996 @@
+DAILY UPDATE started 2026-11-25 13:32
+
+======================================================================
+>>> STEP 1/2  pipeline (run_all.py)
+======================================================================
+2026-11-25 13:32:29 | ======================================================================
+2026-11-25 13:32:29 | FULL PIPELINE RUN STARTED
+2026-11-25 13:32:29 | ======================================================================
+2026-11-25 13:32:29 | >>> START: intelligence_engine  (intelligence_engine.py)
+C:\Users\Riyanshi\AppData\Local\Programs\Python\Python311\Lib\site-packages\google\api_core\_python_version_support.py:254: FutureWarning: You are using a Python version (3.11.9) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+2026-11-25 13:32:32 | INFO    | ======================================================================
+2026-11-25 13:32:32 | INFO    | PIPELINE RUN STARTED
+2026-11-25 13:32:32 | INFO    | ======================================================================
+2026-11-25 13:32:32 | INFO    | State DB ready at C:\Users\Riyanshi\Downloads\Counsellors-AI\pipeline_state.db
+2026-11-25 13:32:37 | INFO    | GCS staging bucket found: gs://counsellor-call-audio-staging
+2026-11-25 13:32:37 | INFO    | Enterprise services initialized (Sheets, Drive, Vertex AI, GCS).
+2026-11-25 13:32:37 | INFO    | Syncing conversion database from organization ERP...
+2026-11-25 13:32:40 | INFO    | ERP cache built: 1995 converted phone numbers indexed.
+2026-11-25 13:32:44 | INFO    | Indexing existing rows from dashboard spreadsheet...
+2026-11-25 13:32:47 | INFO    | Sweeping active counsellor subdirectories inside Google Drive...
+2026-11-25 13:32:49 | INFO    | Found 87 counsellor folders.
+2026-11-25 13:32:51 | INFO    | --- Accessing folder: Preeti Barkhane ---
+2026-11-25 13:36:51 | INFO    | Preeti Barkhane: 239 recordings found in Drive.
+2026-11-25 13:37:12 | INFO    | --- Folder complete: Preeti Barkhane ---
+2026-11-25 13:37:13 | INFO    | --- Accessing folder: Lina Mondal ---
+2026-11-25 13:40:50 | INFO    | Lina Mondal: 277 recordings found in Drive.
+2026-11-25 13:41:10 | WARNING | Deferring 9083931744 30th Sept.mp3: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 13:41:11 | WARNING | Deferring 9062572848 29th September.mp3: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 13:41:11 | WARNING | Deferring 7044694051 29th SEPTEMBER.mp3: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 13:41:11 | WARNING | Deferring 9732972237 2nd June.mp3: state=ERROR, age=174d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 13:41:11 | INFO    | Keeping same-phone follow-up touchpoint 9830964535 2nd June.mp3 in Master (prior touch already exists for 9830964535)
+2026-11-25 13:41:11 | WARNING | Deferring 9830964535 2nd June.mp3: state=ERROR, age=176d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 13:41:11 | INFO    | Keeping same-phone follow-up touchpoint 9048777323 2nd June.mp3 in Master (prior touch already exists for 9048777323)
+2026-11-25 13:41:11 | WARNING | Deferring 9048777323 2nd June.mp3: state=ERROR, age=176d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 13:41:11 | WARNING | Deferring 9732972237 2nd June.mp3: state=ERROR, age=176d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 13:41:11 | INFO    | --- Folder complete: Lina Mondal ---
+2026-11-25 13:41:12 | INFO    | --- Accessing folder: Akriti Arun Singh ---
+2026-11-25 13:44:39 | INFO    | Akriti Arun Singh: 243 recordings found in Drive.
+2026-11-25 13:44:56 | INFO    | Keeping same-phone follow-up touchpoint 9798557920.m4a in Master (prior touch already exists for 9798557920)
+2026-11-25 13:44:56 | INFO    | Saved analysis cache hit for 9798557920.m4a -- skipping Gemini call.
+2026-11-25 13:44:57 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 13:44:57 | WARNING | Deferring 9934853036.mp4: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 13:44:57 | WARNING | Deferring 9241018030.mp4: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 13:44:57 | WARNING | Deferring 8825380282.mp4: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 13:44:57 | WARNING | Deferring 7000468546.mp4: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 13:45:02 | INFO    | --- Folder complete: Akriti Arun Singh ---
+2026-11-25 13:45:03 | INFO    | --- Accessing folder: Layba Jamal ---
+2026-11-25 13:46:26 | INFO    | Layba Jamal: 75 recordings found in Drive.
+2026-11-25 13:46:37 | INFO    | --- Folder complete: Layba Jamal ---
+2026-11-25 13:46:38 | INFO    | --- Accessing folder: Rizu ---
+2026-11-25 13:48:15 | INFO    | Rizu: 175 recordings found in Drive.
+2026-11-25 13:48:27 | INFO    | --- Folder complete: Rizu ---
+2026-11-25 13:48:28 | INFO    | --- Accessing folder: Pinki Singh ---
+2026-11-25 13:50:07 | INFO    | Pinki Singh: 96 recordings found in Drive.
+2026-11-25 13:50:23 | INFO    | --- Folder complete: Pinki Singh ---
+2026-11-25 13:50:24 | INFO    | --- Accessing folder: Pooja Bajpai ---
+2026-11-25 13:51:55 | INFO    | Pooja Bajpai: 86 recordings found in Drive.
+2026-11-25 13:52:09 | INFO    | --- Folder complete: Pooja Bajpai ---
+2026-11-25 13:52:10 | INFO    | --- Accessing folder: Shapnarani Bishoyi ---
+2026-11-25 13:53:48 | INFO    | Shapnarani Bishoyi: 183 recordings found in Drive.
+2026-11-25 13:54:01 | INFO    | Keeping same-phone follow-up touchpoint 7735362872 in Master (prior touch already exists for 7735362872)
+2026-11-25 13:54:01 | INFO    | Keeping same-phone follow-up touchpoint 6372704684 in Master (prior touch already exists for 6372704684)
+2026-11-25 13:54:01 | INFO    | Saved analysis cache hit for 6372704684 -- skipping Gemini call.
+2026-11-25 13:54:02 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 13:54:02 | INFO    | Keeping same-phone follow-up touchpoint 7606092007 in Master (prior touch already exists for 7606092007)
+2026-11-25 13:54:02 | INFO    | Saved analysis cache hit for 7606092007 -- skipping Gemini call.
+2026-11-25 13:54:03 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 13:54:03 | INFO    | Saved analysis cache hit for 7077139509 -- skipping Gemini call.
+2026-11-25 13:54:04 | INFO    | Result: ARUN KUMAR SAHU | Status: Completed
+2026-11-25 13:54:04 | INFO    | Keeping same-phone follow-up touchpoint 8658164181 in Master (prior touch already exists for 8658164181)
+2026-11-25 13:54:04 | INFO    | Saved analysis cache hit for 8658164181 -- skipping Gemini call.
+2026-11-25 13:54:05 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 13:54:05 | INFO    | Keeping same-phone follow-up touchpoint 6370436178 in Master (prior touch already exists for 6370436178)
+2026-11-25 13:54:05 | INFO    | Saved analysis cache hit for 6370436178 -- skipping Gemini call.
+2026-11-25 13:54:06 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 13:54:10 | INFO    | --- Folder complete: Shapnarani Bishoyi ---
+2026-11-25 13:54:11 | INFO    | --- Accessing folder: Prinal Gajbhiye ---
+2026-11-25 13:55:44 | INFO    | Prinal Gajbhiye: 113 recordings found in Drive.
+2026-11-25 13:55:51 | INFO    | Saved analysis cache hit for 9284525974.mp3 -- skipping Gemini call.
+2026-11-25 13:55:52 | INFO    | Result: ramdas umathe | Status: Completed
+2026-11-25 13:55:52 | INFO    | Saved analysis cache hit for 9322039409.mp3 -- skipping Gemini call.
+2026-11-25 13:55:52 | INFO    | Result: Vinod | Status: Completed
+2026-11-25 13:55:52 | INFO    | Keeping same-phone follow-up touchpoint 9604715467.mp3 in Master (prior touch already exists for 9604715467)
+2026-11-25 13:55:52 | INFO    | Saved analysis cache hit for 9604715467.mp3 -- skipping Gemini call.
+2026-11-25 13:55:52 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 13:55:54 | INFO    | --- Folder complete: Prinal Gajbhiye ---
+2026-11-25 13:55:55 | INFO    | --- Accessing folder: Ridhi Kumari ---
+2026-11-25 13:57:21 | INFO    | Ridhi Kumari: 101 recordings found in Drive.
+2026-11-25 13:57:29 | INFO    | --- Folder complete: Ridhi Kumari ---
+2026-11-25 13:57:30 | INFO    | --- Accessing folder: Shivani Priya ---
+2026-11-25 13:59:01 | INFO    | Shivani Priya: 115 recordings found in Drive.
+2026-11-25 13:59:10 | INFO    | Keeping same-phone follow-up touchpoint 9341469704.m4a in Master (prior touch already exists for 9341469704)
+2026-11-25 13:59:10 | INFO    | Saved analysis cache hit for 9341469704.m4a -- skipping Gemini call.
+2026-11-25 13:59:10 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 13:59:10 | INFO    | Keeping same-phone follow-up touchpoint 9838187909.m4a in Master (prior touch already exists for 9838187909)
+2026-11-25 13:59:10 | INFO    | Saved analysis cache hit for 9838187909.m4a -- skipping Gemini call.
+2026-11-25 13:59:11 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 13:59:11 | INFO    | Keeping same-phone follow-up touchpoint 7857916203.m4a in Master (prior touch already exists for 7857916203)
+2026-11-25 13:59:11 | INFO    | Saved analysis cache hit for 7857916203.m4a -- skipping Gemini call.
+2026-11-25 13:59:11 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 13:59:11 | INFO    | Keeping same-phone follow-up touchpoint 6289598127.m4a in Master (prior touch already exists for 6289598127)
+2026-11-25 13:59:11 | INFO    | Saved analysis cache hit for 6289598127.m4a -- skipping Gemini call.
+2026-11-25 13:59:11 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 13:59:11 | INFO    | Keeping same-phone follow-up touchpoint 7488891023.m4a in Master (prior touch already exists for 7488891023)
+2026-11-25 13:59:11 | INFO    | Saved analysis cache hit for 7488891023.m4a -- skipping Gemini call.
+2026-11-25 13:59:12 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 13:59:12 | INFO    | Keeping same-phone follow-up touchpoint 9838187909.m4a in Master (prior touch already exists for 9838187909)
+2026-11-25 13:59:12 | INFO    | Saved analysis cache hit for 9838187909.m4a -- skipping Gemini call.
+2026-11-25 13:59:12 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 13:59:14 | INFO    | --- Folder complete: Shivani Priya ---
+2026-11-25 13:59:15 | INFO    | --- Accessing folder: Ishika Singh ---
+2026-11-25 14:00:40 | INFO    | Ishika Singh: 108 recordings found in Drive.
+2026-11-25 14:00:48 | INFO    | Keeping same-phone follow-up touchpoint 9520671107 in Master (prior touch already exists for 9520671107)
+2026-11-25 14:00:48 | INFO    | Saved analysis cache hit for 9520671107 -- skipping Gemini call.
+2026-11-25 14:00:48 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 14:00:48 | INFO    | Keeping same-phone follow-up touchpoint 9528656958 in Master (prior touch already exists for 9528656958)
+2026-11-25 14:00:48 | INFO    | Saved analysis cache hit for 9528656958 -- skipping Gemini call.
+2026-11-25 14:00:49 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 14:00:49 | INFO    | Keeping same-phone follow-up touchpoint 8445298565 in Master (prior touch already exists for 8445298565)
+2026-11-25 14:00:49 | WARNING | Deferring 8445298565: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 14:00:50 | INFO    | --- Folder complete: Ishika Singh ---
+2026-11-25 14:00:51 | INFO    | --- Accessing folder: Rupali Samal ---
+2026-11-25 14:02:25 | INFO    | Rupali Samal: 135 recordings found in Drive.
+2026-11-25 14:02:32 | INFO    | Saved analysis cache hit for 8249842368.mp3 -- skipping Gemini call.
+2026-11-25 14:02:33 | INFO    | Result: BHAGYA DURGA | Status: Completed
+2026-11-25 14:02:33 | INFO    | Keeping same-phone follow-up touchpoint 7735724881.mp3 in Master (prior touch already exists for 7735724881)
+2026-11-25 14:02:33 | INFO    | Saved analysis cache hit for 7735724881.mp3 -- skipping Gemini call.
+2026-11-25 14:02:33 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 14:02:33 | INFO    | Keeping same-phone follow-up touchpoint 8917550626.mp3 in Master (prior touch already exists for 8917550626)
+2026-11-25 14:02:33 | WARNING | Deferring 8917550626.mp3: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 14:02:34 | INFO    | Keeping same-phone follow-up touchpoint 7735026906.mp3 in Master (prior touch already exists for 7735026906)
+2026-11-25 14:02:34 | WARNING | Deferring 7735026906.mp3: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 14:02:36 | INFO    | --- Folder complete: Rupali Samal ---
+2026-11-25 14:02:37 | INFO    | --- Accessing folder: Pradeep Singh ---
+2026-11-25 14:04:42 | INFO    | Pradeep Singh: 175 recordings found in Drive.
+2026-11-25 14:04:56 | INFO    | --- Folder complete: Pradeep Singh ---
+2026-11-25 14:04:57 | INFO    | --- Accessing folder: Kajal Sharma ---
+2026-11-25 14:08:17 | INFO    | Kajal Sharma: 325 recordings found in Drive.
+2026-11-25 14:08:47 | INFO    | Saved analysis cache hit for 9565271938.mp3 -- skipping Gemini call.
+2026-11-25 14:08:47 | INFO    | Result: VIJAY PAL MAURYA | Status: Completed
+2026-11-25 14:08:53 | INFO    | --- Folder complete: Kajal Sharma ---
+2026-11-25 14:08:54 | INFO    | --- Accessing folder: Amanna Prachi ---
+2026-11-25 14:12:22 | INFO    | Amanna Prachi: 265 recordings found in Drive.
+2026-11-25 14:12:48 | INFO    | --- Folder complete: Amanna Prachi ---
+2026-11-25 14:12:49 | INFO    | --- Accessing folder: Vasundhara ---
+2026-11-25 14:14:55 | INFO    | Vasundhara: 133 recordings found in Drive.
+2026-11-25 14:15:11 | INFO    | Keeping same-phone follow-up touchpoint 8604803011 in Master (prior touch already exists for 8604803011)
+2026-11-25 14:15:11 | INFO    | Saved analysis cache hit for 8604803011 -- skipping Gemini call.
+2026-11-25 14:15:11 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 14:15:14 | INFO    | --- Folder complete: Vasundhara ---
+2026-11-25 14:15:15 | INFO    | --- Accessing folder: Avantika Tripathi ---
+2026-11-25 14:18:26 | INFO    | Avantika Tripathi: 471 recordings found in Drive.
+2026-11-25 14:18:48 | INFO    | Keeping same-phone follow-up touchpoint 9696574265 in Master (prior touch already exists for 9696574265)
+2026-11-25 14:18:48 | WARNING | Deferring 9696574265: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 14:18:49 | INFO    | Keeping same-phone follow-up touchpoint 8318384693 in Master (prior touch already exists for 8318384693)
+2026-11-25 14:18:49 | WARNING | Deferring 8318384693: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 14:18:49 | INFO    | Keeping same-phone follow-up touchpoint 8318384693 in Master (prior touch already exists for 8318384693)
+2026-11-25 14:18:49 | WARNING | Deferring 8318384693: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 14:18:49 | INFO    | Keeping same-phone follow-up touchpoint 9696574265 in Master (prior touch already exists for 9696574265)
+2026-11-25 14:18:49 | WARNING | Deferring 9696574265: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 14:18:50 | INFO    | --- Folder complete: Avantika Tripathi ---
+2026-11-25 14:18:51 | INFO    | --- Accessing folder: Pratima Devi ---
+2026-11-25 14:22:17 | INFO    | Pratima Devi: 372 recordings found in Drive.
+2026-11-25 14:22:41 | INFO    | Analyzing new recording: 9752549895  | Tag: Converted (Yes)
+Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+2026-11-25 14:23:06 | INFO    | Result: Mr. Jawaharlal Patel | Status: Completed
+2026-11-25 14:23:06 | INFO    | Saved analysis cache hit for 6263177234 -- skipping Gemini call.
+2026-11-25 14:23:06 | INFO    | Result: Mr. Jaykumar Pathak | Status: Completed
+2026-11-25 14:23:07 | INFO    | Saved analysis cache hit for 9302454621 -- skipping Gemini call.
+2026-11-25 14:23:08 | INFO    | Result: Mr. Yogendra Lodhi | Status: Completed
+2026-11-25 14:23:08 | INFO    | Saved analysis cache hit for 9098239817  -- skipping Gemini call.
+2026-11-25 14:23:09 | INFO    | Result: Mr. Satyendra Singh | Status: Completed
+2026-11-25 14:23:09 | INFO    | Keeping same-phone follow-up touchpoint 8349099060 in Master (prior touch already exists for 8349099060)
+2026-11-25 14:23:09 | WARNING | Deferring 8349099060: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 14:23:09 | INFO    | Keeping same-phone follow-up touchpoint 9302450848 in Master (prior touch already exists for 9302450848)
+2026-11-25 14:23:09 | WARNING | Deferring 9302450848: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 14:23:13 | INFO    | --- Folder complete: Pratima Devi ---
+2026-11-25 14:23:14 | INFO    | --- Accessing folder: Vaibhavi Shukla ---
+2026-11-25 14:25:15 | INFO    | Vaibhavi Shukla: 193 recordings found in Drive.
+2026-11-25 14:25:28 | INFO    | Saved analysis cache hit for 8251000835 -- skipping Gemini call.
+2026-11-25 14:25:29 | INFO    | Result: Mr. Shankar Lal | Status: Completed
+2026-11-25 14:25:29 | INFO    | Keeping same-phone follow-up touchpoint 9713520666 in Master (prior touch already exists for 9713520666)
+2026-11-25 14:25:29 | INFO    | Saved analysis cache hit for 9713520666 -- skipping Gemini call.
+2026-11-25 14:25:30 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 14:25:32 | INFO    | --- Folder complete: Vaibhavi Shukla ---
+2026-11-25 14:25:33 | INFO    | --- Accessing folder: Kavita Bisht ---
+2026-11-25 14:27:28 | INFO    | Kavita Bisht: 117 recordings found in Drive.
+2026-11-25 14:27:43 | INFO    | --- Folder complete: Kavita Bisht ---
+2026-11-25 14:27:44 | INFO    | --- Accessing folder: Anukriti Kaithwas ---
+2026-11-25 14:30:02 | INFO    | Anukriti Kaithwas: 169 recordings found in Drive.
+2026-11-25 14:30:17 | INFO    | --- Folder complete: Anukriti Kaithwas ---
+2026-11-25 14:30:18 | INFO    | --- Accessing folder: Swarna Singh ---
+2026-11-25 14:32:37 | INFO    | Swarna Singh: 166 recordings found in Drive.
+2026-11-25 14:32:53 | INFO    | --- Folder complete: Swarna Singh ---
+2026-11-25 14:32:54 | INFO    | --- Accessing folder: Nazish Parveen ---
+2026-11-25 14:35:05 | INFO    | Nazish Parveen: 212 recordings found in Drive.
+2026-11-25 14:35:10 | WARNING | Deferring 8958017943: state=ERROR, age=93d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 14:35:10 | INFO    | --- Folder complete: Nazish Parveen ---
+2026-11-25 14:35:11 | INFO    | --- Accessing folder: Ruchi Kumari ---
+2026-11-25 14:37:18 | INFO    | Ruchi Kumari: 266 recordings found in Drive.
+2026-11-25 14:37:36 | INFO    | --- Folder complete: Ruchi Kumari ---
+2026-11-25 14:37:37 | INFO    | --- Accessing folder: Ranga Anusha ---
+2026-11-25 14:39:51 | INFO    | Ranga Anusha: 348 recordings found in Drive.
+2026-11-25 14:40:12 | INFO    | Saved analysis cache hit for 8639488539 -- skipping Gemini call.
+2026-11-25 14:40:13 | INFO    | Result: CH. KISHORE KUMAR | Status: Completed
+2026-11-25 14:40:13 | INFO    | Keeping same-phone follow-up touchpoint 9435293113 in Master (prior touch already exists for 9435293113)
+2026-11-25 14:40:13 | INFO    | Saved analysis cache hit for 9435293113 -- skipping Gemini call.
+2026-11-25 14:40:14 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 14:40:18 | INFO    | --- Folder complete: Ranga Anusha ---
+2026-11-25 14:40:19 | INFO    | --- Accessing folder: Kajal Kumari ---
+2026-11-25 14:43:29 | INFO    | Kajal Kumari: 264 recordings found in Drive.
+2026-11-25 14:43:54 | INFO    | --- Folder complete: Kajal Kumari ---
+2026-11-25 14:43:55 | INFO    | --- Accessing folder: Kratika Mourya ---
+2026-11-25 14:47:10 | INFO    | Kratika Mourya: 208 recordings found in Drive.
+2026-11-25 14:47:39 | INFO    | --- Folder complete: Kratika Mourya ---
+2026-11-25 14:47:40 | INFO    | --- Accessing folder: Aakanksha Mishra ---
+2026-11-25 14:50:11 | INFO    | Aakanksha Mishra: 182 recordings found in Drive.
+2026-11-25 14:50:33 | INFO    | Keeping same-phone follow-up touchpoint 7880278204 in Master (prior touch already exists for 7880278204)
+2026-11-25 14:50:33 | WARNING | Deferring 7880278204: state=ERROR, age=48d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 14:50:34 | INFO    | --- Folder complete: Aakanksha Mishra ---
+2026-11-25 14:50:35 | INFO    | --- Accessing folder: Palak Rambhad ---
+2026-11-25 14:53:37 | INFO    | Palak Rambhad: 264 recordings found in Drive.
+2026-11-25 14:54:02 | INFO    | Keeping same-phone follow-up touchpoint 9225523556 in Master (prior touch already exists for 9225523556)
+2026-11-25 14:54:02 | INFO    | Saved analysis cache hit for 9225523556 -- skipping Gemini call.
+2026-11-25 14:54:03 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 14:54:07 | INFO    | --- Folder complete: Palak Rambhad ---
+2026-11-25 14:54:08 | INFO    | --- Accessing folder: Kanika Sharma ---
+2026-11-25 14:57:05 | INFO    | Kanika Sharma: 203 recordings found in Drive.
+2026-11-25 14:57:29 | INFO    | --- Folder complete: Kanika Sharma ---
+2026-11-25 14:57:30 | INFO    | --- Accessing folder: Srishti Gupta ---
+2026-11-25 15:00:28 | INFO    | Srishti Gupta: 267 recordings found in Drive.
+2026-11-25 15:00:55 | WARNING | Deferring 7006469525.mp3: state=ERROR, age=112d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 15:00:55 | INFO    | --- Folder complete: Srishti Gupta ---
+2026-11-25 15:00:56 | INFO    | --- Accessing folder: Trapti Rathore ---
+2026-11-25 15:03:56 | INFO    | Trapti Rathore: 199 recordings found in Drive.
+2026-11-25 15:04:23 | INFO    | --- Folder complete: Trapti Rathore ---
+2026-11-25 15:04:24 | INFO    | --- Accessing folder: Sanjay Nishad ---
+2026-11-25 15:07:21 | INFO    | Sanjay Nishad: 192 recordings found in Drive.
+2026-11-25 15:07:44 | INFO    | --- Folder complete: Sanjay Nishad ---
+2026-11-25 15:07:45 | INFO    | --- Accessing folder: Shivanshi Awasthi ---
+2026-11-25 15:10:47 | INFO    | Shivanshi Awasthi: 182 recordings found in Drive.
+2026-11-25 15:10:53 | INFO    | --- Folder complete: Shivanshi Awasthi ---
+2026-11-25 15:10:54 | INFO    | --- Accessing folder: Sonali Singh ---
+2026-11-25 15:13:54 | INFO    | Sonali Singh: 188 recordings found in Drive.
+2026-11-25 15:14:21 | INFO    | --- Folder complete: Sonali Singh ---
+2026-11-25 15:14:22 | INFO    | --- Accessing folder: Alisha Parveen ---
+2026-11-25 15:17:18 | INFO    | Alisha Parveen: 250 recordings found in Drive.
+2026-11-25 15:17:42 | INFO    | Keeping same-phone follow-up touchpoint 6394104761  in Master (prior touch already exists for 6394104761)
+2026-11-25 15:17:42 | WARNING | Deferring 6394104761 : state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 15:17:42 | INFO    | --- Folder complete: Alisha Parveen ---
+2026-11-25 15:17:43 | INFO    | --- Accessing folder: Rupa Thakur ---
+2026-11-25 15:20:34 | INFO    | Rupa Thakur: 177 recordings found in Drive.
+2026-11-25 15:20:57 | INFO    | --- Folder complete: Rupa Thakur ---
+2026-11-25 15:20:58 | INFO    | --- Accessing folder: Shalini Sandilya ---
+2026-11-25 15:23:56 | INFO    | Shalini Sandilya: 217 recordings found in Drive.
+2026-11-25 15:24:24 | INFO    | Keeping same-phone follow-up touchpoint 6200164962 in Master (prior touch already exists for 6200164962)
+2026-11-25 15:24:24 | WARNING | Deferring 6200164962: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 15:24:24 | INFO    | Keeping same-phone follow-up touchpoint 8227013911 in Master (prior touch already exists for 8227013911)
+2026-11-25 15:24:24 | WARNING | Deferring 8227013911: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 15:24:24 | INFO    | --- Folder complete: Shalini Sandilya ---
+2026-11-25 15:24:25 | INFO    | --- Accessing folder: Aastha Kumari ---
+2026-11-25 15:27:20 | INFO    | Aastha Kumari: 226 recordings found in Drive.
+2026-11-25 15:27:27 | INFO    | --- Folder complete: Aastha Kumari ---
+2026-11-25 15:27:28 | INFO    | --- Accessing folder: Potnuru Indumathi ---
+2026-11-25 15:30:24 | INFO    | Potnuru Indumathi: 177 recordings found in Drive.
+2026-11-25 15:30:50 | INFO    | --- Folder complete: Potnuru Indumathi ---
+2026-11-25 15:30:51 | INFO    | --- Accessing folder: Vandna Rana ---
+2026-11-25 15:33:45 | INFO    | Vandna Rana: 212 recordings found in Drive.
+2026-11-25 15:34:12 | INFO    | --- Folder complete: Vandna Rana ---
+2026-11-25 15:34:13 | INFO    | --- Accessing folder: Duddu Laxmi ---
+2026-11-25 15:37:07 | INFO    | Duddu Laxmi: 233 recordings found in Drive.
+2026-11-25 15:37:31 | INFO    | Analyzing new recording: 9398457844 | Tag: Converted (Yes)
+2026-11-25 15:38:29 | INFO    | Result: MANTHRI SAMBA SIVARAJU | Status: Completed
+2026-11-25 15:38:30 | INFO    | Saved analysis cache hit for 9666979233 -- skipping Gemini call.
+2026-11-25 15:38:30 | INFO    | Result: MODDI MALLESH | Status: Completed
+2026-11-25 15:38:30 | INFO    | Keeping same-phone follow-up touchpoint 8688464931 in Master (prior touch already exists for 8688464931)
+2026-11-25 15:38:30 | INFO    | Saved analysis cache hit for 8688464931 -- skipping Gemini call.
+2026-11-25 15:38:31 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 15:38:31 | INFO    | Keeping same-phone follow-up touchpoint 8340077083 in Master (prior touch already exists for 8340077083)
+2026-11-25 15:38:31 | INFO    | Saved analysis cache hit for 8340077083 -- skipping Gemini call.
+2026-11-25 15:38:32 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 15:38:32 | INFO    | Keeping same-phone follow-up touchpoint 8985159497 in Master (prior touch already exists for 8985159497)
+2026-11-25 15:38:32 | WARNING | Deferring 8985159497: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 15:38:36 | INFO    | --- Folder complete: Duddu Laxmi ---
+2026-11-25 15:38:37 | INFO    | --- Accessing folder: Sangeeta Dutta ---
+2026-11-25 15:41:32 | INFO    | Sangeeta Dutta: 250 recordings found in Drive.
+2026-11-25 15:41:53 | INFO    | Keeping same-phone follow-up touchpoint 6901694255 Partha.m4a in Master (prior touch already exists for 6901694255)
+2026-11-25 15:41:53 | INFO    | Saved analysis cache hit for 6901694255 Partha.m4a -- skipping Gemini call.
+2026-11-25 15:41:54 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 15:41:54 | INFO    | Keeping same-phone follow-up touchpoint 9394067086, 7099934855, 7002661022.m4a in Master (prior touch already exists for 9394067086)
+2026-11-25 15:41:54 | WARNING | Deferring 9394067086, 7099934855, 7002661022.m4a: state=ERROR, age=42d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 15:41:54 | INFO    | Keeping same-phone follow-up touchpoint Bikash 9181931050.m4a in Master (prior touch already exists for 9181931050)
+2026-11-25 15:41:54 | WARNING | Deferring Bikash 9181931050.m4a: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 15:41:57 | INFO    | --- Folder complete: Sangeeta Dutta ---
+2026-11-25 15:41:58 | INFO    | --- Accessing folder: Saloni Kumari ---
+2026-11-25 15:44:57 | INFO    | Saloni Kumari: 183 recordings found in Drive.
+2026-11-25 15:45:21 | INFO    | --- Folder complete: Saloni Kumari ---
+2026-11-25 15:45:22 | INFO    | --- Accessing folder: Laboni Das ---
+2026-11-25 15:48:26 | INFO    | Laboni Das: 278 recordings found in Drive.
+2026-11-25 15:48:48 | INFO    | Saved analysis cache hit for 9365318090 -- skipping Gemini call.
+2026-11-25 15:48:48 | INFO    | Result: Sadesh Dey | Status: Completed
+2026-11-25 15:48:49 | INFO    | Saved analysis cache hit for 8822409338 -- skipping Gemini call.
+2026-11-25 15:48:49 | INFO    | Result: LINDOK TERON | Status: Completed
+2026-11-25 15:48:49 | INFO    | Keeping same-phone follow-up touchpoint 9864470792 in Master (prior touch already exists for 9864470792)
+2026-11-25 15:48:49 | INFO    | Saved analysis cache hit for 9864470792 -- skipping Gemini call.
+2026-11-25 15:48:50 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 15:48:50 | INFO    | Keeping same-phone follow-up touchpoint 6002557299 in Master (prior touch already exists for 6002557299)
+2026-11-25 15:48:50 | INFO    | Saved analysis cache hit for 6002557299 -- skipping Gemini call.
+2026-11-25 15:48:50 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 15:48:50 | INFO    | Keeping same-phone follow-up touchpoint 9864218272 in Master (prior touch already exists for 9864218272)
+2026-11-25 15:48:50 | INFO    | Saved analysis cache hit for 9864218272 -- skipping Gemini call.
+2026-11-25 15:48:51 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 15:48:51 | INFO    | Keeping same-phone follow-up touchpoint 6001575197 in Master (prior touch already exists for 6001575197)
+2026-11-25 15:48:51 | WARNING | Deferring 6001575197: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 15:48:55 | INFO    | --- Folder complete: Laboni Das ---
+2026-11-25 15:48:56 | INFO    | --- Accessing folder: Shaily Gupta ---
+2026-11-25 15:51:58 | INFO    | Shaily Gupta: 224 recordings found in Drive.
+2026-11-25 15:52:19 | INFO    | Saved analysis cache hit for 7389264962 -- skipping Gemini call.
+2026-11-25 15:52:19 | INFO    | Result: Deepak Parmar | Status: Completed
+2026-11-25 15:52:20 | INFO    | Keeping same-phone follow-up touchpoint 9977988633 in Master (prior touch already exists for 9977988633)
+2026-11-25 15:52:20 | WARNING | Deferring 9977988633: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 15:52:23 | INFO    | --- Folder complete: Shaily Gupta ---
+2026-11-25 15:52:24 | INFO    | --- Accessing folder: Poonam Sarkar ---
+2026-11-25 15:55:20 | INFO    | Poonam Sarkar: 250 recordings found in Drive.
+2026-11-25 15:55:40 | INFO    | --- Folder complete: Poonam Sarkar ---
+2026-11-25 15:55:41 | INFO    | --- Accessing folder: Jayeeta Das Ghosh ---
+2026-11-25 15:58:51 | INFO    | Jayeeta Das Ghosh: 178 recordings found in Drive.
+2026-11-25 15:59:13 | INFO    | --- Folder complete: Jayeeta Das Ghosh ---
+2026-11-25 15:59:14 | INFO    | --- Accessing folder: Reetika Sharma ---
+2026-11-25 16:02:16 | INFO    | Reetika Sharma: 184 recordings found in Drive.
+2026-11-25 16:02:35 | INFO    | --- Folder complete: Reetika Sharma ---
+2026-11-25 16:02:36 | INFO    | --- Accessing folder: Manju Kumari ---
+2026-11-25 16:05:32 | INFO    | Manju Kumari: 187 recordings found in Drive.
+2026-11-25 16:05:52 | INFO    | --- Folder complete: Manju Kumari ---
+2026-11-25 16:05:53 | INFO    | --- Accessing folder: Shweta Pandey ---
+2026-11-25 16:09:04 | INFO    | Shweta Pandey: 196 recordings found in Drive.
+2026-11-25 16:09:26 | INFO    | --- Folder complete: Shweta Pandey ---
+2026-11-25 16:09:27 | INFO    | --- Accessing folder: Karishma Jangid ---
+2026-11-25 16:12:24 | INFO    | Karishma Jangid: 388 recordings found in Drive.
+2026-11-25 16:12:45 | INFO    | --- Folder complete: Karishma Jangid ---
+2026-11-25 16:12:46 | INFO    | --- Accessing folder: Paromita Banerjee ---
+2026-11-25 16:15:49 | INFO    | Paromita Banerjee: 198 recordings found in Drive.
+2026-11-25 16:16:09 | INFO    | --- Folder complete: Paromita Banerjee ---
+2026-11-25 16:16:10 | INFO    | --- Accessing folder: Diksha Bawniya ---
+2026-11-25 16:19:13 | INFO    | Diksha Bawniya: 215 recordings found in Drive.
+2026-11-25 16:19:33 | INFO    | --- Folder complete: Diksha Bawniya ---
+2026-11-25 16:19:34 | INFO    | --- Accessing folder: Trupti Nayak ---
+2026-11-25 16:22:42 | INFO    | Trupti Nayak: 183 recordings found in Drive.
+2026-11-25 16:23:05 | INFO    | --- Folder complete: Trupti Nayak ---
+2026-11-25 16:23:06 | INFO    | --- Accessing folder: Amita Pal ---
+2026-11-25 16:26:05 | INFO    | Amita Pal: 210 recordings found in Drive.
+2026-11-25 16:26:24 | INFO    | Keeping same-phone follow-up touchpoint 8260883380.mp3 in Master (prior touch already exists for 8260883380)
+2026-11-25 16:26:24 | INFO    | Saved analysis cache hit for 8260883380.mp3 -- skipping Gemini call.
+2026-11-25 16:26:25 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 16:26:29 | INFO    | --- Folder complete: Amita Pal ---
+2026-11-25 16:26:30 | INFO    | --- Accessing folder: Siphali Sasmal ---
+2026-11-25 16:29:30 | INFO    | Siphali Sasmal: 207 recordings found in Drive.
+2026-11-25 16:29:52 | INFO    | --- Folder complete: Siphali Sasmal ---
+2026-11-25 16:29:53 | INFO    | --- Accessing folder: Sonali Sahoo ---
+2026-11-25 16:33:02 | INFO    | Sonali Sahoo: 267 recordings found in Drive.
+2026-11-25 16:33:23 | INFO    | Saved analysis cache hit for 9827204543 -- skipping Gemini call.
+2026-11-25 16:33:23 | INFO    | Result: MUNA SAHU | Status: Completed
+2026-11-25 16:33:23 | INFO    | Keeping same-phone follow-up touchpoint 7326921735 in Master (prior touch already exists for 7326921735)
+2026-11-25 16:33:23 | WARNING | Deferring 7326921735: state=ERROR, age=40d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 16:33:28 | INFO    | --- Folder complete: Sonali Sahoo ---
+2026-11-25 16:33:29 | INFO    | --- Accessing folder: Bhavi Mishra ---
+2026-11-25 16:37:03 | INFO    | Bhavi Mishra: 191 recordings found in Drive.
+2026-11-25 16:37:24 | INFO    | --- Folder complete: Bhavi Mishra ---
+2026-11-25 16:37:25 | INFO    | --- Accessing folder: Veena Rai ---
+2026-11-25 16:40:58 | INFO    | Veena Rai: 211 recordings found in Drive.
+2026-11-25 16:41:19 | INFO    | --- Folder complete: Veena Rai ---
+2026-11-25 16:41:20 | INFO    | --- Accessing folder: Manisha Chauhan ---
+2026-11-25 16:44:54 | INFO    | Manisha Chauhan: 236 recordings found in Drive.
+2026-11-25 16:45:16 | INFO    | Keeping same-phone follow-up touchpoint 7380614445 in Master (prior touch already exists for 7380614445)
+2026-11-25 16:45:16 | WARNING | Deferring 7380614445: state=ERROR, age=69d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 16:45:16 | INFO    | --- Folder complete: Manisha Chauhan ---
+2026-11-25 16:45:17 | INFO    | --- Accessing folder: Shaili Vishwakarma ---
+2026-11-25 16:49:13 | INFO    | Shaili Vishwakarma: 279 recordings found in Drive.
+2026-11-25 16:49:37 | INFO    | --- Folder complete: Shaili Vishwakarma ---
+2026-11-25 16:49:38 | INFO    | --- Accessing folder: Khushbu Kumawat ---
+2026-11-25 16:53:35 | INFO    | Khushbu Kumawat: 229 recordings found in Drive.
+2026-11-25 16:53:59 | INFO    | --- Folder complete: Khushbu Kumawat ---
+2026-11-25 16:54:00 | INFO    | --- Accessing folder: Mahima Dwivedi ---
+2026-11-25 16:58:09 | INFO    | Mahima Dwivedi: 221 recordings found in Drive.
+2026-11-25 16:58:44 | INFO    | --- Folder complete: Mahima Dwivedi ---
+2026-11-25 16:58:45 | INFO    | --- Accessing folder: Roshani Maurya ---
+2026-11-25 17:02:39 | INFO    | Roshani Maurya: 196 recordings found in Drive.
+2026-11-25 17:03:00 | INFO    | --- Folder complete: Roshani Maurya ---
+2026-11-25 17:03:01 | INFO    | --- Accessing folder: Pallavi Singh ---
+2026-11-25 17:06:30 | INFO    | Pallavi Singh: 191 recordings found in Drive.
+2026-11-25 17:06:57 | INFO    | --- Folder complete: Pallavi Singh ---
+2026-11-25 17:06:58 | INFO    | --- Accessing folder: Kajal Gupta ---
+2026-11-25 17:10:30 | INFO    | Kajal Gupta: 829 recordings found in Drive.
+2026-11-25 17:10:37 | INFO    | Saved analysis cache hit for 9554848224 -- skipping Gemini call.
+2026-11-25 17:10:37 | INFO    | Result: CHHOTE LAL | Status: Completed
+2026-11-25 17:10:37 | INFO    | Saved analysis cache hit for 9536282377 -- skipping Gemini call.
+2026-11-25 17:10:37 | INFO    | Result: Ravindra Babu | Status: Completed
+2026-11-25 17:10:37 | INFO    | Saved analysis cache hit for 8174992091 -- skipping Gemini call.
+2026-11-25 17:10:37 | INFO    | Result: Durgesh Pandey | Status: Completed
+2026-11-25 17:10:37 | INFO    | Saved analysis cache hit for 8174992091 -- skipping Gemini call.
+2026-11-25 17:10:37 | INFO    | Result: Durgesh Pandey | Status: Completed
+2026-11-25 17:10:38 | INFO    | Saved analysis cache hit for 9120926993  -- skipping Gemini call.
+2026-11-25 17:10:38 | INFO    | Result: Amit Kumar | Status: Completed
+2026-11-25 17:10:42 | INFO    | --- Folder complete: Kajal Gupta ---
+2026-11-25 17:10:43 | INFO    | --- Accessing folder: Kriti Gupta ---
+2026-11-25 17:14:17 | INFO    | Kriti Gupta: 203 recordings found in Drive.
+2026-11-25 17:14:23 | INFO    | --- Folder complete: Kriti Gupta ---
+2026-11-25 17:14:24 | INFO    | --- Accessing folder: Shweta Gupta ---
+2026-11-25 17:17:57 | INFO    | Shweta Gupta: 207 recordings found in Drive.
+2026-11-25 17:18:05 | INFO    | Keeping same-phone follow-up touchpoint 7518359304.m4a in Master (prior touch already exists for 7518359304)
+2026-11-25 17:18:05 | INFO    | Saved analysis cache hit for 7518359304.m4a -- skipping Gemini call.
+2026-11-25 17:18:05 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 17:18:05 | INFO    | Keeping same-phone follow-up touchpoint 9129129200.m4a in Master (prior touch already exists for 9129129200)
+2026-11-25 17:18:05 | INFO    | Saved analysis cache hit for 9129129200.m4a -- skipping Gemini call.
+2026-11-25 17:18:05 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 17:18:10 | INFO    | --- Folder complete: Shweta Gupta ---
+2026-11-25 17:18:11 | INFO    | --- Accessing folder: Renu Maurya ---
+2026-11-25 17:21:49 | INFO    | Renu Maurya: 307 recordings found in Drive.
+2026-11-25 17:21:56 | INFO    | Saved analysis cache hit for 7351049868.aac -- skipping Gemini call.
+2026-11-25 17:21:56 | INFO    | Result: MADAN GOPAL | Status: Completed
+2026-11-25 17:21:56 | INFO    | Saved analysis cache hit for 7078620572.aac -- skipping Gemini call.
+2026-11-25 17:21:56 | INFO    | Result: SATENDER KUMAR | Status: Completed
+2026-11-25 17:21:58 | INFO    | --- Folder complete: Renu Maurya ---
+2026-11-25 17:21:59 | INFO    | --- Accessing folder: Anjali Trivedi ---
+2026-11-25 17:25:37 | INFO    | Anjali Trivedi: 401 recordings found in Drive.
+2026-11-25 17:25:44 | INFO    | Saved analysis cache hit for 7392853866.aac -- skipping Gemini call.
+2026-11-25 17:25:44 | INFO    | Result: RAMBABU VERMA | Status: Completed
+2026-11-25 17:25:44 | INFO    | Keeping same-phone follow-up touchpoint 9793198426.aac in Master (prior touch already exists for 9793198426)
+2026-11-25 17:25:44 | INFO    | Saved analysis cache hit for 9793198426.aac -- skipping Gemini call.
+2026-11-25 17:25:44 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 17:25:44 | INFO    | Keeping same-phone follow-up touchpoint 9839739533.aac in Master (prior touch already exists for 9839739533)
+2026-11-25 17:25:44 | INFO    | Saved analysis cache hit for 9839739533.aac -- skipping Gemini call.
+2026-11-25 17:25:44 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 17:25:44 | INFO    | Keeping same-phone follow-up touchpoint 8176894202.aac in Master (prior touch already exists for 8176894202)
+2026-11-25 17:25:44 | INFO    | Saved analysis cache hit for 8176894202.aac -- skipping Gemini call.
+2026-11-25 17:25:45 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 17:25:45 | INFO    | Keeping same-phone follow-up touchpoint 9170071062.aac in Master (prior touch already exists for 9170071062)
+2026-11-25 17:25:45 | INFO    | Saved analysis cache hit for 9170071062.aac -- skipping Gemini call.
+2026-11-25 17:25:45 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 17:25:47 | INFO    | --- Folder complete: Anjali Trivedi ---
+2026-11-25 17:25:48 | INFO    | --- Accessing folder: Ayushi Nigam ---
+2026-11-25 17:29:14 | INFO    | Ayushi Nigam: 349 recordings found in Drive.
+2026-11-25 17:29:20 | INFO    | Keeping same-phone follow-up touchpoint 9140797063 in Master (prior touch already exists for 9140797063)
+2026-11-25 17:29:20 | WARNING | Deferring 9140797063: state=PROCESSING, age=67d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 17:29:20 | INFO    | --- Folder complete: Ayushi Nigam ---
+2026-11-25 17:29:21 | INFO    | --- Accessing folder: Jyoti Kumari ---
+2026-11-25 17:32:59 | INFO    | Jyoti Kumari: 277 recordings found in Drive.
+2026-11-25 17:33:23 | INFO    | Keeping same-phone follow-up touchpoint 7257831281 in Master (prior touch already exists for 7257831281)
+2026-11-25 17:33:23 | INFO    | Saved analysis cache hit for 7257831281 -- skipping Gemini call.
+2026-11-25 17:33:23 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 17:33:23 | INFO    | Saved analysis cache hit for 7859050197 -- skipping Gemini call.
+2026-11-25 17:33:24 | INFO    | Result: Sunil Kumar Singh | Status: Completed
+2026-11-25 17:33:30 | INFO    | --- Folder complete: Jyoti Kumari ---
+2026-11-25 17:33:31 | INFO    | --- Accessing folder: Nidhi Kumari ---
+2026-11-25 17:36:48 | INFO    | Nidhi Kumari: 288 recordings found in Drive.
+2026-11-25 17:37:10 | INFO    | --- Folder complete: Nidhi Kumari ---
+2026-11-25 17:37:11 | INFO    | --- Accessing folder: Mamta Patel ---
+2026-11-25 17:40:07 | INFO    | Mamta Patel: 191 recordings found in Drive.
+2026-11-25 17:40:28 | INFO    | --- Folder complete: Mamta Patel ---
+2026-11-25 17:40:29 | INFO    | --- Accessing folder: Sakshi Mishra ---
+2026-11-25 17:43:44 | INFO    | Sakshi Mishra: 214 recordings found in Drive.
+2026-11-25 17:44:09 | INFO    | --- Folder complete: Sakshi Mishra ---
+2026-11-25 17:44:10 | INFO    | --- Accessing folder: Mamta Gupta ---
+2026-11-25 17:47:25 | INFO    | Mamta Gupta: 188 recordings found in Drive.
+2026-11-25 17:48:27 | INFO    | --- Folder complete: Mamta Gupta ---
+2026-11-25 17:48:28 | INFO    | --- Accessing folder: Anisha Ghosh ---
+2026-11-25 17:52:08 | INFO    | Anisha Ghosh: 249 recordings found in Drive.
+2026-11-25 17:52:53 | WARNING | Deferring Forwarding_Initial_Checklist_134312787175945619.pdf: state=ERROR, age=102d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 17:52:54 | INFO    | --- Folder complete: Anisha Ghosh ---
+2026-11-25 17:52:55 | INFO    | --- Accessing folder: Madhu Pushpakar ---
+2026-11-25 17:56:20 | INFO    | Madhu Pushpakar: 231 recordings found in Drive.
+2026-11-25 17:57:22 | INFO    | Analyzing new recording: 7023527058.mp3 | Tag: Converted (Yes)
+2026-11-25 17:58:35 | INFO    | Result: AMANA RAM RAO | Status: Completed
+2026-11-25 17:58:36 | INFO    | Keeping same-phone follow-up touchpoint 8103936763.mp3 in Master (prior touch already exists for 8103936763)
+2026-11-25 17:58:36 | WARNING | Deferring 8103936763.mp3: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 17:58:42 | INFO    | --- Folder complete: Madhu Pushpakar ---
+2026-11-25 17:58:43 | INFO    | --- Accessing folder: Kavita ---
+2026-11-25 18:02:05 | INFO    | Kavita: 246 recordings found in Drive.
+2026-11-25 18:03:08 | INFO    | --- Folder complete: Kavita ---
+2026-11-25 18:03:09 | INFO    | --- Accessing folder: Milan Waliya ---
+2026-11-25 18:06:36 | INFO    | Milan Waliya: 197 recordings found in Drive.
+2026-11-25 18:07:35 | INFO    | --- Folder complete: Milan Waliya ---
+2026-11-25 18:07:36 | INFO    | --- Accessing folder: Seeta Yadav ---
+2026-11-25 18:11:08 | INFO    | Seeta Yadav: 322 recordings found in Drive.
+2026-11-25 18:12:05 | INFO    | Saved analysis cache hit for 6397459423 -- skipping Gemini call.
+2026-11-25 18:12:07 | INFO    | Result: OM PRAKASH YADAV | Status: Completed
+2026-11-25 18:12:07 | INFO    | Saved analysis cache hit for 9528269275 -- skipping Gemini call.
+2026-11-25 18:12:08 | INFO    | Result: OMKAR SINGH | Status: Completed
+2026-11-25 18:12:08 | INFO    | Saved analysis cache hit for 6396449573 -- skipping Gemini call.
+2026-11-25 18:12:10 | INFO    | Result: NIHAL SINGH | Status: Completed
+2026-11-25 18:12:10 | INFO    | Saved analysis cache hit for 7668295297 -- skipping Gemini call.
+2026-11-25 18:12:10 | INFO    | Result: NIHAL SINGH | Status: Completed
+2026-11-25 18:12:11 | INFO    | Saved analysis cache hit for 9258726576 -- skipping Gemini call.
+2026-11-25 18:12:13 | INFO    | Result: VIJAY SAXENA | Status: Completed
+2026-11-25 18:12:14 | INFO    | Keeping same-phone follow-up touchpoint 7535819057 in Master (prior touch already exists for 7535819057)
+2026-11-25 18:12:14 | INFO    | Saved analysis cache hit for 7535819057 -- skipping Gemini call.
+2026-11-25 18:12:15 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 18:12:15 | INFO    | Keeping same-phone follow-up touchpoint 7065985373 in Master (prior touch already exists for 7065985373)
+2026-11-25 18:12:15 | INFO    | Saved analysis cache hit for 7065985373 -- skipping Gemini call.
+2026-11-25 18:12:16 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 18:12:16 | INFO    | Keeping same-phone follow-up touchpoint 9389606276 in Master (prior touch already exists for 9389606276)
+2026-11-25 18:12:16 | WARNING | Deferring 9389606276: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 18:12:17 | INFO    | Keeping same-phone follow-up touchpoint 7060484286 in Master (prior touch already exists for 7060484286)
+2026-11-25 18:12:17 | WARNING | Deferring 7060484286: state=DEFERRED_BASELINE, age=55d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 18:12:17 | INFO    | Keeping same-phone follow-up touchpoint 9286194941 in Master (prior touch already exists for 9286194941)
+2026-11-25 18:12:17 | WARNING | Deferring 9286194941: state=DEFERRED_BASELINE, age=55d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 18:12:17 | INFO    | Keeping same-phone follow-up touchpoint 9358477395 in Master (prior touch already exists for 9358477395)
+2026-11-25 18:12:17 | WARNING | Deferring 9358477395: state=DEFERRED_BASELINE, age=55d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 18:12:29 | INFO    | --- Folder complete: Seeta Yadav ---
+2026-11-25 18:12:30 | INFO    | --- Accessing folder: Parul Sharma ---
+2026-11-25 18:17:07 | INFO    | Parul Sharma: 210 recordings found in Drive.
+2026-11-25 18:17:58 | INFO    | --- Folder complete: Parul Sharma ---
+2026-11-25 18:17:59 | INFO    | --- Accessing folder: Ayesha ---
+2026-11-25 18:21:29 | INFO    | Ayesha: 204 recordings found in Drive.
+2026-11-25 18:22:22 | INFO    | --- Folder complete: Ayesha ---
+2026-11-25 18:22:23 | INFO    | --- Accessing folder: Juhi Kumari ---
+2026-11-25 18:26:12 | INFO    | Juhi Kumari: 280 recordings found in Drive.
+2026-11-25 18:26:52 | INFO    | Saved analysis cache hit for 9204859793 -- skipping Gemini call.
+2026-11-25 18:26:52 | INFO    | Result: AJAY KUMAR | Status: Completed
+2026-11-25 18:26:53 | INFO    | Keeping same-phone follow-up touchpoint 7856800354 in Master (prior touch already exists for 7856800354)
+2026-11-25 18:26:53 | INFO    | Saved analysis cache hit for 7856800354 -- skipping Gemini call.
+2026-11-25 18:26:54 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 18:26:54 | INFO    | Keeping same-phone follow-up touchpoint 8409257071 in Master (prior touch already exists for 8409257071)
+2026-11-25 18:26:54 | INFO    | Saved analysis cache hit for 8409257071 -- skipping Gemini call.
+2026-11-25 18:26:56 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 18:26:56 | INFO    | Keeping same-phone follow-up touchpoint 9341349717 in Master (prior touch already exists for 9341349717)
+2026-11-25 18:26:56 | INFO    | Saved analysis cache hit for 9341349717 -- skipping Gemini call.
+2026-11-25 18:26:57 | INFO    | Result: Follow-up Prospect | Status: Completed
+2026-11-25 18:26:57 | INFO    | Keeping same-phone follow-up touchpoint 7479922811 in Master (prior touch already exists for 7479922811)
+2026-11-25 18:26:57 | WARNING | Deferring 7479922811: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 18:26:57 | INFO    | Keeping same-phone follow-up touchpoint 7479922811 in Master (prior touch already exists for 7479922811)
+2026-11-25 18:26:57 | WARNING | Deferring 7479922811: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 18:26:57 | INFO    | Keeping same-phone follow-up touchpoint 8789964791 in Master (prior touch already exists for 8789964791)
+2026-11-25 18:26:57 | WARNING | Deferring 8789964791: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 18:26:58 | INFO    | Keeping same-phone follow-up touchpoint 6207783230 in Master (prior touch already exists for 6207783230)
+2026-11-25 18:26:58 | WARNING | Deferring 6207783230: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 18:26:58 | INFO    | Keeping same-phone follow-up touchpoint 6207783230 in Master (prior touch already exists for 6207783230)
+2026-11-25 18:26:58 | WARNING | Deferring 6207783230: state=DEFERRED_BASELINE, age=51d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 18:26:58 | INFO    | Keeping same-phone follow-up touchpoint 9153350803 in Master (prior touch already exists for 9153350803)
+2026-11-25 18:26:58 | WARNING | Deferring 9153350803: state=DEFERRED_BASELINE, age=55d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 18:26:58 | INFO    | Keeping same-phone follow-up touchpoint 9304073658 in Master (prior touch already exists for 9304073658)
+2026-11-25 18:26:58 | WARNING | Deferring 9304073658: state=DEFERRED_BASELINE, age=55d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 18:26:58 | INFO    | Keeping same-phone follow-up touchpoint 9304073658 in Master (prior touch already exists for 9304073658)
+2026-11-25 18:26:58 | WARNING | Deferring 9304073658: state=DEFERRED_BASELINE, age=55d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 18:26:59 | INFO    | Keeping same-phone follow-up touchpoint 9006662225 in Master (prior touch already exists for 9006662225)
+2026-11-25 18:26:59 | WARNING | Deferring 9006662225: state=DEFERRED_BASELINE, age=55d, no reusable analysis or eligible pending state; Gemini will not be called.
+2026-11-25 18:27:07 | INFO    | --- Folder complete: Juhi Kumari ---
+2026-11-25 18:27:08 | INFO    | --- Accessing folder: Anupama Barman ---
+2026-11-25 18:30:53 | INFO    | Anupama Barman: 195 recordings found in Drive.
+2026-11-25 18:31:54 | INFO    | --- Folder complete: Anupama Barman ---
+2026-11-25 18:31:55 | INFO    | ======================================================================
+2026-11-25 18:31:55 | INFO    | PIPELINE RUN COMPLETE in 299.4 min | Processed: 71 | Already done: 4859 | Recovered from saved analysis: 0 | Deferred known files without analysis: 49 | Skipped (recent, awaiting ERP): 130 | Errors: 0 | No phone found: 14630
+2026-11-25 18:31:55 | INFO    | ======================================================================
+2026-11-25 18:31:58 | <<< END:   intelligence_engine  [OK] in 299.5 min
+2026-11-25 18:31:58 | >>> START: erp_resync  (erp_resync.py)
+2026-11-25 18:32:01 | INFO    | ======================================================================
+2026-11-25 18:32:01 | INFO    | ERP RE-SYNC STARTED (correcting late conversions)
+2026-11-25 18:32:01 | INFO    | ======================================================================
+2026-11-25 18:32:02 | INFO    | Loading converted-students ledger from ERP...
+2026-11-25 18:32:10 | INFO    | ERP ledger: 1995 converted phone numbers.
+2026-11-25 18:32:19 | INFO    |   Correcting row 1415: 9236532932 -> 'Converted (Yes)' (Dharmendra Prajapati)
+2026-11-25 18:32:19 | INFO    |   Correcting row 1416: 9236532932 -> 'Converted (Yes)' (Dharmendra Prajapati)
+2026-11-25 18:32:19 | INFO    |   Correcting row 1418: 9236532932 -> 'Converted (Yes)' (Dharmendra Prajapati)
+2026-11-25 18:32:19 | INFO    |   Correcting row 2135: 8303342343 -> 'Converted (Yes)' (Kamlesh Kumar)
+2026-11-25 18:32:19 | INFO    |   Correcting row 2137: 8303342343 -> 'Converted (Yes)' (Kamlesh Kumar)
+2026-11-25 18:32:19 | INFO    |   Correcting row 2252: 8303342343 -> 'Converted (Yes)' (Kamlesh Kumar)
+2026-11-25 18:32:19 | INFO    |   Correcting row 2653: 7309408637 -> 'Converted (Yes)' (RAJESHWAR SHARMA)
+2026-11-25 18:32:19 | INFO    |   Correcting row 3222: 9476614644 -> 'Converted (Yes)' (PHANINDRA BAISHYA)
+2026-11-25 18:32:19 | INFO    |   Correcting row 3659: 9131706637 -> 'Converted (Yes)' (Manu Gupta)
+2026-11-25 18:32:19 | INFO    |   Correcting row 3663: 8959760368 -> 'Converted (Yes)' (Narayan Markam)
+2026-11-25 18:32:19 | INFO    |   Correcting row 3696: 8303342343 -> 'Converted (Yes)' (Kamlesh Kumar)
+2026-11-25 18:32:19 | INFO    |   Correcting row 4413: 8433090992 -> 'Converted (Yes)' (RIPUDMAN KUMAR DUBEY)
+2026-11-25 18:32:19 | INFO    |   Correcting row 4446: 8006941579 -> 'Converted (Yes)' (Mr Balak Ram)
+2026-11-25 18:32:19 | INFO    |   Correcting row 4913: 9424761186 -> 'Converted (Yes)' (Rohani Patel)
+2026-11-25 18:32:19 | INFO    |   Correcting row 5391: 9302673081 -> 'Converted (Yes)' (Mr. Ram Kamal Singh)
+2026-11-25 18:32:19 | INFO    |   Correcting row 5607: 6205760711 -> 'Converted (Yes)' (NIMAI REENA)
+2026-11-25 18:32:19 | INFO    |   Correcting row 5644: 9098239817 -> 'Converted (Yes)' (Mr. Satyendra Singh)
+2026-11-25 18:32:20 | INFO    | 17 Master row(s) corrected to 'Converted (Yes)'.
+2026-11-25 18:32:20 | INFO    | 17 past prediction(s) reset for re-resolution (model will re-learn these with the corrected label on next predictor run).
+2026-11-25 18:32:20 | INFO    | ======================================================================
+2026-11-25 18:32:20 | INFO    | ERP RE-SYNC COMPLETE
+2026-11-25 18:32:20 | INFO    | ======================================================================
+2026-11-25 18:32:21 | <<< END:   erp_resync  [OK] in 0.4 min
+2026-11-25 18:32:21 | >>> START: conversion_predictor  (conversion_predictor.py --predict-pending)
+C:\Users\Riyanshi\AppData\Local\Programs\Python\Python311\Lib\site-packages\google\api_core\_python_version_support.py:254: FutureWarning: You are using a Python version (3.11.9) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+2026-11-25 18:32:49 | INFO    | ======================================================================
+2026-11-25 18:32:49 | INFO    | CONVERSION PREDICTOR RUN STARTED
+2026-11-25 18:32:49 | INFO    | Mode: TRAIN + VALIDATE + PREDICT PENDING CALLS
+2026-11-25 18:32:49 | INFO    | ======================================================================
+2026-11-25 18:32:53 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-11-25 18:32:59 | INFO    | Phase 1: Loading labeled training data...
+2026-11-25 18:33:08 | INFO    | Label safai: 39 call(s) me student PEHLE se joined tha (service call, conversion nahi) -- training se hata diya.
+2026-11-25 18:33:08 | INFO    | Label safai: 144 conversion call ke 15 din baad ERP me aayi -- final ERP label ke roop me Converted rakhi gayi.
+2026-11-25 18:33:08 | INFO    | Loaded 5715 labeled calls for training.
+2026-11-25 18:33:08 | INFO    | Resolving past predictions against newly-known outcomes...
+2026-11-25 18:33:10 | INFO    |   85 prediction(s) newly resolved this run.
+2026-11-25 18:33:17 | INFO    | Prediction tracking written: 4662 resolved, 2328 correct (49.9% real-world accuracy)
+2026-11-25 18:33:17 | INFO    | Categorizing 'student_persona': 5537 unique | 5469 cached | 68 new to do...
+Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+2026-11-25 18:34:03 | INFO    | Categorizing 'core_resistance': 5609 unique | 5540 cached | 69 new to do...
+2026-11-25 18:35:13 | INFO    | Blind signals ready: 4950/5715 labeled calls me signals nikle.
+2026-11-25 18:35:13 | INFO    | Training set: 5715 -> 4950 calls (jinke paas call summary hai; baaki se signals nahi ban sakte).
+2026-11-25 18:35:13 | INFO    | Training and evaluating model...
+2026-11-25 18:35:13 | INFO    | Class distribution: Converted=1328, Not Converted=3622
+2026-11-25 18:35:13 | INFO    | Split: by date: trained on the oldest 80 percent, tested on the newest 20 percent | train 3960, test 990
+2026-11-25 18:35:58 | INFO    | Tuned decision threshold = 0.18 (OOF precision 40.6%, F2 0.642) -- F2-best jahan precision >= 36% (base rate 26% ka 1.4x)
+2026-11-25 18:36:05 | INFO    | Scoring model refit on all 4950 labelled calls (the test above used 3960).
+2026-11-25 18:36:05 | INFO    | Model trained | Accuracy: 59.9% (always-No baseline: 70.1%) | Precision: 40.0% (base rate 29.9%, lift 1.34x) | Recall: 68.2% | AUC: 0.683
+2026-11-25 18:36:05 | INFO    | Confusion Matrix:
+[[391 303]
+ [ 94 202]]
+2026-11-25 18:36:05 | INFO    | Test predictions: 593/990 correct
+2026-11-25 18:36:05 | INFO    | LIVE performance (purani resolved predictions): accuracy 49.9% vs always-No baseline 77.0% | 'Yes' precision 26.1% vs base rate 23.0% (lift 1.13x)
+2026-11-25 18:36:09 | INFO    | Model report written to 'Model_Accuracy_Report'.
+2026-11-25 18:36:13 | INFO    | Test predictions table written: 593/990 correct (59.9%) - see 'Model_Test_Predictions' tab.
+2026-11-25 18:36:13 | INFO    | ======================================================================
+2026-11-25 18:36:13 | INFO    | VALIDATION COMPLETE | Accuracy: 59.9% | Precision: 40.0% | Recall: 68.2%
+2026-11-25 18:36:13 | INFO    | Check the 'Model_Test_Predictions' tab to manually verify predicted vs actual outcomes.
+2026-11-25 18:36:13 | INFO    | Check the 'Model_Accuracy_Report' tab for full metrics.
+2026-11-25 18:36:13 | INFO    | ======================================================================
+2026-11-25 18:36:13 | INFO    | Proceeding to Phase 2 (--predict-pending flag was set)...
+2026-11-25 18:36:13 | INFO    | Phase 2: Loading pending calls (15-day buffer, unknown outcome)...
+2026-11-25 18:36:14 | INFO    | Found 188 pending calls to analyze and predict.
+2026-11-25 18:36:14 | INFO    | Using tuned decision threshold = 0.18 for Yes/No.
+2026-11-25 18:36:20 | INFO    | Journey maps ready: 26 pending calls are follow-ups (same number pe pehle bhi baat hui) -- inhe poori journey ke saath predict karenge.
+2026-11-25 18:36:20 | INFO    |   [1/188] 9359213313. 9730954087 -- cached analysis reuse.
+2026-11-25 18:36:22 | WARNING | createdTime fetch fail for 1nhiFnaouDbaWGKeHPqWZ3AvgkO4ntSQx: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1nhiFnaouDbaWGKeHPqWZ3AvgkO4ntSQx?fields=createdTime&alt=json returned "File not found: 1nhiFnaouDbaWGKeHPqWZ3AvgkO4ntSQx.". Details: "[{'message': 'File not found: 1nhiFnaouDbaWGKeHPqWZ3AvgkO4ntSQx.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:22 | INFO    |   [2/188] 9359213313. 9730954087 -- cached analysis reuse.
+2026-11-25 18:36:23 | WARNING | createdTime fetch fail for 1pklMNXDQJslFiv-wmBfUjFqC3FmjUkLr: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1pklMNXDQJslFiv-wmBfUjFqC3FmjUkLr?fields=createdTime&alt=json returned "File not found: 1pklMNXDQJslFiv-wmBfUjFqC3FmjUkLr.". Details: "[{'message': 'File not found: 1pklMNXDQJslFiv-wmBfUjFqC3FmjUkLr.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:23 | INFO    |   [3/188] 9764291321 -- cached analysis reuse.
+2026-11-25 18:36:24 | WARNING | createdTime fetch fail for 1Hi4jk4OyzOZMWEnDwIIweRYYDns_zI5f: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1Hi4jk4OyzOZMWEnDwIIweRYYDns_zI5f?fields=createdTime&alt=json returned "File not found: 1Hi4jk4OyzOZMWEnDwIIweRYYDns_zI5f.". Details: "[{'message': 'File not found: 1Hi4jk4OyzOZMWEnDwIIweRYYDns_zI5f.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:24 | INFO    |   [4/188] 9168581581 -- cached analysis reuse.
+2026-11-25 18:36:24 | WARNING | createdTime fetch fail for 1chxAWxEgYJXJ----1Agv6nRDZLyR6S_F: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1chxAWxEgYJXJ----1Agv6nRDZLyR6S_F?fields=createdTime&alt=json returned "File not found: 1chxAWxEgYJXJ----1Agv6nRDZLyR6S_F.". Details: "[{'message': 'File not found: 1chxAWxEgYJXJ----1Agv6nRDZLyR6S_F.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:24 | INFO    |   [5/188] 9168581581 -- cached analysis reuse.
+2026-11-25 18:36:24 | WARNING | createdTime fetch fail for 1RIFrlxym9c6Vp-trWdV_kDS-ABYmlL60: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1RIFrlxym9c6Vp-trWdV_kDS-ABYmlL60?fields=createdTime&alt=json returned "File not found: 1RIFrlxym9c6Vp-trWdV_kDS-ABYmlL60.". Details: "[{'message': 'File not found: 1RIFrlxym9c6Vp-trWdV_kDS-ABYmlL60.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:24 | INFO    |   [6/188] 8459099663 8007565169 -- cached analysis reuse.
+2026-11-25 18:36:25 | WARNING | createdTime fetch fail for 16Zx1lbKy90zhqBkvvhFyTAxSGbYhG7uT: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/16Zx1lbKy90zhqBkvvhFyTAxSGbYhG7uT?fields=createdTime&alt=json returned "File not found: 16Zx1lbKy90zhqBkvvhFyTAxSGbYhG7uT.". Details: "[{'message': 'File not found: 16Zx1lbKy90zhqBkvvhFyTAxSGbYhG7uT.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:25 | INFO    |   [7/188] 9111899534 -- cached analysis reuse.
+2026-11-25 18:36:26 | WARNING | createdTime fetch fail for 1WhVlzH8i_lFMYsxv74FcrO9YxwZNNXAG: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1WhVlzH8i_lFMYsxv74FcrO9YxwZNNXAG?fields=createdTime&alt=json returned "File not found: 1WhVlzH8i_lFMYsxv74FcrO9YxwZNNXAG.". Details: "[{'message': 'File not found: 1WhVlzH8i_lFMYsxv74FcrO9YxwZNNXAG.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:26 | INFO    |   [8/188] 7768013692 -- cached analysis reuse.
+2026-11-25 18:36:26 | WARNING | createdTime fetch fail for 1ASsfp2eGZMk59rEcCh9HjBDJAiJDW9tw: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1ASsfp2eGZMk59rEcCh9HjBDJAiJDW9tw?fields=createdTime&alt=json returned "File not found: 1ASsfp2eGZMk59rEcCh9HjBDJAiJDW9tw.". Details: "[{'message': 'File not found: 1ASsfp2eGZMk59rEcCh9HjBDJAiJDW9tw.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:26 | INFO    |   [9/188] 9322373854. 9130820120 marketing  -- cached analysis reuse.
+2026-11-25 18:36:27 | WARNING | createdTime fetch fail for 1XKJ6BXezH9Irkc5l6xqAyKhXlF-icpgt: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1XKJ6BXezH9Irkc5l6xqAyKhXlF-icpgt?fields=createdTime&alt=json returned "File not found: 1XKJ6BXezH9Irkc5l6xqAyKhXlF-icpgt.". Details: "[{'message': 'File not found: 1XKJ6BXezH9Irkc5l6xqAyKhXlF-icpgt.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:27 | INFO    |   [10/188] 8788936148 -- cached analysis reuse.
+2026-11-25 18:36:27 | WARNING | createdTime fetch fail for 1lbu-HLvrJohqeVwXuz9KSUaXGw979wnb: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1lbu-HLvrJohqeVwXuz9KSUaXGw979wnb?fields=createdTime&alt=json returned "File not found: 1lbu-HLvrJohqeVwXuz9KSUaXGw979wnb.". Details: "[{'message': 'File not found: 1lbu-HLvrJohqeVwXuz9KSUaXGw979wnb.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:27 | INFO    |   [11/188] 9175101913 -- cached analysis reuse.
+2026-11-25 18:36:28 | WARNING | createdTime fetch fail for 1dZD5bovZPSKEMxArcD6miFIRA5AQpWr7: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1dZD5bovZPSKEMxArcD6miFIRA5AQpWr7?fields=createdTime&alt=json returned "File not found: 1dZD5bovZPSKEMxArcD6miFIRA5AQpWr7.". Details: "[{'message': 'File not found: 1dZD5bovZPSKEMxArcD6miFIRA5AQpWr7.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:28 | INFO    |   [12/188] 8308046047 -- cached analysis reuse.
+2026-11-25 18:36:28 | WARNING | createdTime fetch fail for 1jahmUBuoeV2FFZ-wTH-fYHqQqjKd8DdC: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1jahmUBuoeV2FFZ-wTH-fYHqQqjKd8DdC?fields=createdTime&alt=json returned "File not found: 1jahmUBuoeV2FFZ-wTH-fYHqQqjKd8DdC.". Details: "[{'message': 'File not found: 1jahmUBuoeV2FFZ-wTH-fYHqQqjKd8DdC.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:29 | INFO    |   [13/188] 7558236750 9172737266 marketing  -- cached analysis reuse.
+2026-11-25 18:36:29 | WARNING | createdTime fetch fail for 1BcwIdyMPI7piUQ8umhVaK2Cc8IuEXQGS: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1BcwIdyMPI7piUQ8umhVaK2Cc8IuEXQGS?fields=createdTime&alt=json returned "File not found: 1BcwIdyMPI7piUQ8umhVaK2Cc8IuEXQGS.". Details: "[{'message': 'File not found: 1BcwIdyMPI7piUQ8umhVaK2Cc8IuEXQGS.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:29 | INFO    |   [14/188] 7020466309 -- cached analysis reuse.
+2026-11-25 18:36:30 | WARNING | createdTime fetch fail for 1fuW-Q5QKhDfiZL1g8rL3wUetVUq6ww5A: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1fuW-Q5QKhDfiZL1g8rL3wUetVUq6ww5A?fields=createdTime&alt=json returned "File not found: 1fuW-Q5QKhDfiZL1g8rL3wUetVUq6ww5A.". Details: "[{'message': 'File not found: 1fuW-Q5QKhDfiZL1g8rL3wUetVUq6ww5A.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:30 | INFO    |   [15/188] 7620845214 -- cached analysis reuse.
+2026-11-25 18:36:30 | WARNING | createdTime fetch fail for 1D8ejEfriUEgPR4mPCkrQ0VYKVY4EAhHP: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1D8ejEfriUEgPR4mPCkrQ0VYKVY4EAhHP?fields=createdTime&alt=json returned "File not found: 1D8ejEfriUEgPR4mPCkrQ0VYKVY4EAhHP.". Details: "[{'message': 'File not found: 1D8ejEfriUEgPR4mPCkrQ0VYKVY4EAhHP.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:30 | INFO    |   [16/188] 7006170635.mp3 -- cached analysis reuse.
+2026-11-25 18:36:31 | WARNING | createdTime fetch fail for 1_XxDWMmprw68x72_rw27NWNd4HlwLpH0: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1_XxDWMmprw68x72_rw27NWNd4HlwLpH0?fields=createdTime&alt=json returned "File not found: 1_XxDWMmprw68x72_rw27NWNd4HlwLpH0.". Details: "[{'message': 'File not found: 1_XxDWMmprw68x72_rw27NWNd4HlwLpH0.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:31 | INFO    |   [17/188] 7006170635.mp3 -- cached analysis reuse.
+2026-11-25 18:36:31 | WARNING | createdTime fetch fail for 1az6I3mFi1_7wN6lw-LZKfmuJt8Gdp_XO: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1az6I3mFi1_7wN6lw-LZKfmuJt8Gdp_XO?fields=createdTime&alt=json returned "File not found: 1az6I3mFi1_7wN6lw-LZKfmuJt8Gdp_XO.". Details: "[{'message': 'File not found: 1az6I3mFi1_7wN6lw-LZKfmuJt8Gdp_XO.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:31 | INFO    |   [18/188] 7051133303(Mukesh).mp3 -- cached analysis reuse.
+2026-11-25 18:36:32 | WARNING | createdTime fetch fail for 1glP6yW1zYQVV4m1DPB2Vkg6U0oa81Lvl: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1glP6yW1zYQVV4m1DPB2Vkg6U0oa81Lvl?fields=createdTime&alt=json returned "File not found: 1glP6yW1zYQVV4m1DPB2Vkg6U0oa81Lvl.". Details: "[{'message': 'File not found: 1glP6yW1zYQVV4m1DPB2Vkg6U0oa81Lvl.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:32 | INFO    |   [19/188] 9621328051 -- cached analysis reuse.
+2026-11-25 18:36:33 | WARNING | createdTime fetch fail for 1IO62NXQKkpg2yCysllI0wr2GGZZLgr0d: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1IO62NXQKkpg2yCysllI0wr2GGZZLgr0d?fields=createdTime&alt=json returned "File not found: 1IO62NXQKkpg2yCysllI0wr2GGZZLgr0d.". Details: "[{'message': 'File not found: 1IO62NXQKkpg2yCysllI0wr2GGZZLgr0d.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:33 | INFO    |   [20/188] 9796439187(Amit).mp3 -- cached analysis reuse.
+2026-11-25 18:36:33 | WARNING | createdTime fetch fail for 13u15kGfzg2FbsTnr7J-Y3LKkO8zOSZmt: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/13u15kGfzg2FbsTnr7J-Y3LKkO8zOSZmt?fields=createdTime&alt=json returned "File not found: 13u15kGfzg2FbsTnr7J-Y3LKkO8zOSZmt.". Details: "[{'message': 'File not found: 13u15kGfzg2FbsTnr7J-Y3LKkO8zOSZmt.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:33 | INFO    |   [21/188] 6006128443(Abhishek).mp3 -- cached analysis reuse.
+2026-11-25 18:36:34 | WARNING | createdTime fetch fail for 1WRf5r6TDqM598LlMmdna9UN27FQd-nM0: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1WRf5r6TDqM598LlMmdna9UN27FQd-nM0?fields=createdTime&alt=json returned "File not found: 1WRf5r6TDqM598LlMmdna9UN27FQd-nM0.". Details: "[{'message': 'File not found: 1WRf5r6TDqM598LlMmdna9UN27FQd-nM0.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:34 | INFO    |   [22/188] 6006358910(Sarika).mp3 -- cached analysis reuse.
+2026-11-25 18:36:34 | WARNING | createdTime fetch fail for 15KKHAmWp7TNMMdY6KeB67DJwm0GIXF0l: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/15KKHAmWp7TNMMdY6KeB67DJwm0GIXF0l?fields=createdTime&alt=json returned "File not found: 15KKHAmWp7TNMMdY6KeB67DJwm0GIXF0l.". Details: "[{'message': 'File not found: 15KKHAmWp7TNMMdY6KeB67DJwm0GIXF0l.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:34 | INFO    |   [23/188] 6005373654(Jatin).mp3 -- cached analysis reuse.
+2026-11-25 18:36:35 | WARNING | createdTime fetch fail for 1qGt2X8I5tigEv30DTuUnZXFCPqGC_0Uu: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1qGt2X8I5tigEv30DTuUnZXFCPqGC_0Uu?fields=createdTime&alt=json returned "File not found: 1qGt2X8I5tigEv30DTuUnZXFCPqGC_0Uu.". Details: "[{'message': 'File not found: 1qGt2X8I5tigEv30DTuUnZXFCPqGC_0Uu.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:35 | INFO    |   [24/188] 7006142216(Harshdev).mp3 -- cached analysis reuse.
+2026-11-25 18:36:36 | WARNING | createdTime fetch fail for 1950rIXQSyz2D18P-At-Uluw7ZN9j4r2V: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1950rIXQSyz2D18P-At-Uluw7ZN9j4r2V?fields=createdTime&alt=json returned "File not found: 1950rIXQSyz2D18P-At-Uluw7ZN9j4r2V.". Details: "[{'message': 'File not found: 1950rIXQSyz2D18P-At-Uluw7ZN9j4r2V.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:36 | INFO    |   [25/188] 8491953132(Kajal).mp3 -- cached analysis reuse.
+2026-11-25 18:36:36 | WARNING | createdTime fetch fail for 14fnRmZqdPicz0_-Qtr9gVlGtN8q64VYU: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/14fnRmZqdPicz0_-Qtr9gVlGtN8q64VYU?fields=createdTime&alt=json returned "File not found: 14fnRmZqdPicz0_-Qtr9gVlGtN8q64VYU.". Details: "[{'message': 'File not found: 14fnRmZqdPicz0_-Qtr9gVlGtN8q64VYU.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:36 | INFO    |   [26/188] 7006145848(Ansh).mp3 -- cached analysis reuse.
+2026-11-25 18:36:37 | WARNING | createdTime fetch fail for 1xuuEaXdea9YT5-J8Sb4-41AJq10806uF: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1xuuEaXdea9YT5-J8Sb4-41AJq10806uF?fields=createdTime&alt=json returned "File not found: 1xuuEaXdea9YT5-J8Sb4-41AJq10806uF.". Details: "[{'message': 'File not found: 1xuuEaXdea9YT5-J8Sb4-41AJq10806uF.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:37 | INFO    |   [27/188] 9596523787(Mohd Gulzar).mp3 -- cached analysis reuse.
+2026-11-25 18:36:37 | WARNING | createdTime fetch fail for 13ZBnokPPKbLBYp4vig10ueaeZOD3WCcE: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/13ZBnokPPKbLBYp4vig10ueaeZOD3WCcE?fields=createdTime&alt=json returned "File not found: 13ZBnokPPKbLBYp4vig10ueaeZOD3WCcE.". Details: "[{'message': 'File not found: 13ZBnokPPKbLBYp4vig10ueaeZOD3WCcE.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:37 | INFO    |   [28/188] record-1787057856897.wav -- cached analysis reuse.
+2026-11-25 18:36:38 | WARNING | createdTime fetch fail for 16KbPdAmg_CWJzpSfxy47C0fUfSHhnpHc: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/16KbPdAmg_CWJzpSfxy47C0fUfSHhnpHc?fields=createdTime&alt=json returned "File not found: 16KbPdAmg_CWJzpSfxy47C0fUfSHhnpHc.". Details: "[{'message': 'File not found: 16KbPdAmg_CWJzpSfxy47C0fUfSHhnpHc.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:38 | INFO    |   [29/188] 7889618064(abhishek).mp3 -- cached analysis reuse.
+2026-11-25 18:36:38 | WARNING | createdTime fetch fail for 1z_0PlN8GauWy-HFUdPT7C8n5Vbf4mGiG: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1z_0PlN8GauWy-HFUdPT7C8n5Vbf4mGiG?fields=createdTime&alt=json returned "File not found: 1z_0PlN8GauWy-HFUdPT7C8n5Vbf4mGiG.". Details: "[{'message': 'File not found: 1z_0PlN8GauWy-HFUdPT7C8n5Vbf4mGiG.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:45 | ERROR   |   Failed to analyze pending call Raj 9954138054.m4a: Drive download failed: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1IE_woMtCNaF9HcvrAIG0dBRjWsTfAyBr?alt=media returned "File not found: 1IE_woMtCNaF9HcvrAIG0dBRjWsTfAyBr.". Details: "[{'message': 'File not found: 1IE_woMtCNaF9HcvrAIG0dBRjWsTfAyBr.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:45 | INFO    |   [31/188] 8271290378 -- cached analysis reuse.
+2026-11-25 18:36:46 | WARNING | createdTime fetch fail for 1--pJ9bWw_TN2xpXzFADGx1adl1hYPg09: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1--pJ9bWw_TN2xpXzFADGx1adl1hYPg09?fields=createdTime&alt=json returned "File not found: 1--pJ9bWw_TN2xpXzFADGx1adl1hYPg09.". Details: "[{'message': 'File not found: 1--pJ9bWw_TN2xpXzFADGx1adl1hYPg09.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:46 | INFO    |   [32/188] 8083080165 -- cached analysis reuse.
+2026-11-25 18:36:46 | WARNING | createdTime fetch fail for 17zoLUdWuU3ORf3-qeHrI6v871THoGI73: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/17zoLUdWuU3ORf3-qeHrI6v871THoGI73?fields=createdTime&alt=json returned "File not found: 17zoLUdWuU3ORf3-qeHrI6v871THoGI73.". Details: "[{'message': 'File not found: 17zoLUdWuU3ORf3-qeHrI6v871THoGI73.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:46 | INFO    |   [33/188] 9142480612 -- cached analysis reuse.
+2026-11-25 18:36:47 | WARNING | createdTime fetch fail for 1b2H8clIiI6AoFFVP2K54n3iarHeFXKTc: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1b2H8clIiI6AoFFVP2K54n3iarHeFXKTc?fields=createdTime&alt=json returned "File not found: 1b2H8clIiI6AoFFVP2K54n3iarHeFXKTc.". Details: "[{'message': 'File not found: 1b2H8clIiI6AoFFVP2K54n3iarHeFXKTc.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:47 | INFO    |   [34/188] 9153131996 -- cached analysis reuse.
+2026-11-25 18:36:48 | WARNING | createdTime fetch fail for 10aZuYVpaOAhOoCNFpg7EEsGG8a91meAk: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/10aZuYVpaOAhOoCNFpg7EEsGG8a91meAk?fields=createdTime&alt=json returned "File not found: 10aZuYVpaOAhOoCNFpg7EEsGG8a91meAk.". Details: "[{'message': 'File not found: 10aZuYVpaOAhOoCNFpg7EEsGG8a91meAk.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:48 | INFO    |   [35/188] 8757541416 -- cached analysis reuse.
+2026-11-25 18:36:49 | WARNING | createdTime fetch fail for 1ptDJwAtHqDHF6iA1iriQbJEI3LLn02gA: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1ptDJwAtHqDHF6iA1iriQbJEI3LLn02gA?fields=createdTime&alt=json returned "File not found: 1ptDJwAtHqDHF6iA1iriQbJEI3LLn02gA.". Details: "[{'message': 'File not found: 1ptDJwAtHqDHF6iA1iriQbJEI3LLn02gA.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:49 | INFO    |   [36/188] 7389764812 -- cached analysis reuse.
+2026-11-25 18:36:49 | WARNING | createdTime fetch fail for 13vVIHGftxLgZwROyEcLXOYEpN6xx4mp9: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/13vVIHGftxLgZwROyEcLXOYEpN6xx4mp9?fields=createdTime&alt=json returned "File not found: 13vVIHGftxLgZwROyEcLXOYEpN6xx4mp9.". Details: "[{'message': 'File not found: 13vVIHGftxLgZwROyEcLXOYEpN6xx4mp9.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:49 | INFO    |   [37/188] 7857078479 -- cached analysis reuse.
+2026-11-25 18:36:50 | WARNING | createdTime fetch fail for 1oQLuPDVfH271-KP7aGAtrh33Gn9UWijI: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1oQLuPDVfH271-KP7aGAtrh33Gn9UWijI?fields=createdTime&alt=json returned "File not found: 1oQLuPDVfH271-KP7aGAtrh33Gn9UWijI.". Details: "[{'message': 'File not found: 1oQLuPDVfH271-KP7aGAtrh33Gn9UWijI.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:50 | INFO    |   [38/188] 7255919519 -- cached analysis reuse.
+2026-11-25 18:36:50 | WARNING | createdTime fetch fail for 1CZuS44RoRUYRlNyesRJq797m1P-Cvcwy: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1CZuS44RoRUYRlNyesRJq797m1P-Cvcwy?fields=createdTime&alt=json returned "File not found: 1CZuS44RoRUYRlNyesRJq797m1P-Cvcwy.". Details: "[{'message': 'File not found: 1CZuS44RoRUYRlNyesRJq797m1P-Cvcwy.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:50 | INFO    |   [39/188] 9798202636 -- cached analysis reuse.
+2026-11-25 18:36:51 | WARNING | createdTime fetch fail for 1CSBlpfazlauoJ-EesW-l3IKJ9-ukXVlT: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1CSBlpfazlauoJ-EesW-l3IKJ9-ukXVlT?fields=createdTime&alt=json returned "File not found: 1CSBlpfazlauoJ-EesW-l3IKJ9-ukXVlT.". Details: "[{'message': 'File not found: 1CSBlpfazlauoJ-EesW-l3IKJ9-ukXVlT.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:51 | INFO    |   [40/188] 8420482168 -- cached analysis reuse.
+2026-11-25 18:36:51 | WARNING | createdTime fetch fail for 1BXE53CckQRYOg78tRSzWGqvNjGPZZeNS: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1BXE53CckQRYOg78tRSzWGqvNjGPZZeNS?fields=createdTime&alt=json returned "File not found: 1BXE53CckQRYOg78tRSzWGqvNjGPZZeNS.". Details: "[{'message': 'File not found: 1BXE53CckQRYOg78tRSzWGqvNjGPZZeNS.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:51 | INFO    |   [41/188] 9960586785 -- cached analysis reuse.
+2026-11-25 18:36:52 | WARNING | createdTime fetch fail for 1ecsPCQx-DflwuSKRy7Su7x3J4Y8k_zgU: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1ecsPCQx-DflwuSKRy7Su7x3J4Y8k_zgU?fields=createdTime&alt=json returned "File not found: 1ecsPCQx-DflwuSKRy7Su7x3J4Y8k_zgU.". Details: "[{'message': 'File not found: 1ecsPCQx-DflwuSKRy7Su7x3J4Y8k_zgU.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:52 | INFO    |   [42/188] 8769632841 -- cached analysis reuse.
+2026-11-25 18:36:53 | WARNING | createdTime fetch fail for 1LWS9_-jEBRMSuuehLF5BityHVYCwXchR: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1LWS9_-jEBRMSuuehLF5BityHVYCwXchR?fields=createdTime&alt=json returned "File not found: 1LWS9_-jEBRMSuuehLF5BityHVYCwXchR.". Details: "[{'message': 'File not found: 1LWS9_-jEBRMSuuehLF5BityHVYCwXchR.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:53 | INFO    |   [43/188] 9905869682 -- cached analysis reuse.
+2026-11-25 18:36:53 | WARNING | createdTime fetch fail for 1vOphgPM4fGMa3AXu7hyaSmBzud0w-e7H: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1vOphgPM4fGMa3AXu7hyaSmBzud0w-e7H?fields=createdTime&alt=json returned "File not found: 1vOphgPM4fGMa3AXu7hyaSmBzud0w-e7H.". Details: "[{'message': 'File not found: 1vOphgPM4fGMa3AXu7hyaSmBzud0w-e7H.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:53 | INFO    |   [44/188] 7361882797 -- cached analysis reuse.
+2026-11-25 18:36:54 | WARNING | createdTime fetch fail for 11Z4m2RZBuZjJpyXxlxCEXywY2T6mB6vP: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/11Z4m2RZBuZjJpyXxlxCEXywY2T6mB6vP?fields=createdTime&alt=json returned "File not found: 11Z4m2RZBuZjJpyXxlxCEXywY2T6mB6vP.". Details: "[{'message': 'File not found: 11Z4m2RZBuZjJpyXxlxCEXywY2T6mB6vP.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:54 | INFO    |   [45/188] 7808452209 -- cached analysis reuse.
+2026-11-25 18:36:54 | WARNING | createdTime fetch fail for 1sOK1GiYQq1VmdW9jrCJLheU1Ru5-bw4n: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1sOK1GiYQq1VmdW9jrCJLheU1Ru5-bw4n?fields=createdTime&alt=json returned "File not found: 1sOK1GiYQq1VmdW9jrCJLheU1Ru5-bw4n.". Details: "[{'message': 'File not found: 1sOK1GiYQq1VmdW9jrCJLheU1Ru5-bw4n.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:54 | INFO    |   [46/188] 9341625835 -- cached analysis reuse.
+2026-11-25 18:36:55 | WARNING | createdTime fetch fail for 1oSwsMSy2fF2R51mK0aG3Dqz0YdFOTrFE: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1oSwsMSy2fF2R51mK0aG3Dqz0YdFOTrFE?fields=createdTime&alt=json returned "File not found: 1oSwsMSy2fF2R51mK0aG3Dqz0YdFOTrFE.". Details: "[{'message': 'File not found: 1oSwsMSy2fF2R51mK0aG3Dqz0YdFOTrFE.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:55 | INFO    |   [47/188] 7294843412 -- cached analysis reuse.
+2026-11-25 18:36:55 | WARNING | createdTime fetch fail for 1tR2CFIvXh_7VuhULpiZfW_OgxOqTGnfX: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1tR2CFIvXh_7VuhULpiZfW_OgxOqTGnfX?fields=createdTime&alt=json returned "File not found: 1tR2CFIvXh_7VuhULpiZfW_OgxOqTGnfX.". Details: "[{'message': 'File not found: 1tR2CFIvXh_7VuhULpiZfW_OgxOqTGnfX.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:55 | INFO    |   [48/188] 9798364007 -- cached analysis reuse.
+2026-11-25 18:36:56 | WARNING | createdTime fetch fail for 1Pam5W5X490zQVAUW3IuLkX2paJA6VqT4: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1Pam5W5X490zQVAUW3IuLkX2paJA6VqT4?fields=createdTime&alt=json returned "File not found: 1Pam5W5X490zQVAUW3IuLkX2paJA6VqT4.". Details: "[{'message': 'File not found: 1Pam5W5X490zQVAUW3IuLkX2paJA6VqT4.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:56 | INFO    |   [49/188] 9905753623 -- cached analysis reuse.
+2026-11-25 18:36:57 | WARNING | createdTime fetch fail for 1ufPL4OW4i5ppq4ZuCy6wADxlVgC5OHkF: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1ufPL4OW4i5ppq4ZuCy6wADxlVgC5OHkF?fields=createdTime&alt=json returned "File not found: 1ufPL4OW4i5ppq4ZuCy6wADxlVgC5OHkF.". Details: "[{'message': 'File not found: 1ufPL4OW4i5ppq4ZuCy6wADxlVgC5OHkF.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:57 | INFO    |   [50/188] 7754920396 -- cached analysis reuse.
+2026-11-25 18:36:57 | WARNING | createdTime fetch fail for 1i9WHrNyvbwRVzn_AuNe7mpTfJUL6UTWQ: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1i9WHrNyvbwRVzn_AuNe7mpTfJUL6UTWQ?fields=createdTime&alt=json returned "File not found: 1i9WHrNyvbwRVzn_AuNe7mpTfJUL6UTWQ.". Details: "[{'message': 'File not found: 1i9WHrNyvbwRVzn_AuNe7mpTfJUL6UTWQ.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:57 | INFO    |   [51/188] 6261402160 -- cached analysis reuse.
+2026-11-25 18:36:58 | WARNING | createdTime fetch fail for 1gHVyybFmiaZeowIMBKVNsJ74u8sqXQ6H: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1gHVyybFmiaZeowIMBKVNsJ74u8sqXQ6H?fields=createdTime&alt=json returned "File not found: 1gHVyybFmiaZeowIMBKVNsJ74u8sqXQ6H.". Details: "[{'message': 'File not found: 1gHVyybFmiaZeowIMBKVNsJ74u8sqXQ6H.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:58 | INFO    |   [52/188] 9771963472 -- cached analysis reuse.
+2026-11-25 18:36:59 | WARNING | createdTime fetch fail for 1Jx8b-IJE_ixrE6tJuMATiSc3L7w39cyb: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1Jx8b-IJE_ixrE6tJuMATiSc3L7w39cyb?fields=createdTime&alt=json returned "File not found: 1Jx8b-IJE_ixrE6tJuMATiSc3L7w39cyb.". Details: "[{'message': 'File not found: 1Jx8b-IJE_ixrE6tJuMATiSc3L7w39cyb.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:59 | INFO    |   [53/188] 7070180298 -- cached analysis reuse.
+2026-11-25 18:36:59 | WARNING | createdTime fetch fail for 1KqKTGayGqcVpMafP-ZAQ1UBI6M3ax_In: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1KqKTGayGqcVpMafP-ZAQ1UBI6M3ax_In?fields=createdTime&alt=json returned "File not found: 1KqKTGayGqcVpMafP-ZAQ1UBI6M3ax_In.". Details: "[{'message': 'File not found: 1KqKTGayGqcVpMafP-ZAQ1UBI6M3ax_In.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:36:59 | INFO    |   [54/188] 6204366087 -- cached analysis reuse.
+2026-11-25 18:37:00 | WARNING | createdTime fetch fail for 1JgpHEai6WRdsuvOXpbi4qNEZ-dGJiBsQ: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1JgpHEai6WRdsuvOXpbi4qNEZ-dGJiBsQ?fields=createdTime&alt=json returned "File not found: 1JgpHEai6WRdsuvOXpbi4qNEZ-dGJiBsQ.". Details: "[{'message': 'File not found: 1JgpHEai6WRdsuvOXpbi4qNEZ-dGJiBsQ.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:37:00 | INFO    |   [55/188] 9822970480 -- cached analysis reuse.
+2026-11-25 18:37:01 | WARNING | createdTime fetch fail for 1SUcmd-fc5sHXoLZYslWrVHqHz8YOWf7e: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1SUcmd-fc5sHXoLZYslWrVHqHz8YOWf7e?fields=createdTime&alt=json returned "File not found: 1SUcmd-fc5sHXoLZYslWrVHqHz8YOWf7e.". Details: "[{'message': 'File not found: 1SUcmd-fc5sHXoLZYslWrVHqHz8YOWf7e.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:37:01 | INFO    |   [56/188] 7489841380 -- cached analysis reuse.
+2026-11-25 18:37:01 | WARNING | createdTime fetch fail for 16nA-Ys0O3v6BjLJBqxrTjH5BE2fwFOvF: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/16nA-Ys0O3v6BjLJBqxrTjH5BE2fwFOvF?fields=createdTime&alt=json returned "File not found: 16nA-Ys0O3v6BjLJBqxrTjH5BE2fwFOvF.". Details: "[{'message': 'File not found: 16nA-Ys0O3v6BjLJBqxrTjH5BE2fwFOvF.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:37:01 | INFO    |   [57/188] 8294344476 -- cached analysis reuse.
+2026-11-25 18:37:02 | WARNING | createdTime fetch fail for 1Lgxo3p0ILFJvLwb3Gfr_XwFlDILEyaxT: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1Lgxo3p0ILFJvLwb3Gfr_XwFlDILEyaxT?fields=createdTime&alt=json returned "File not found: 1Lgxo3p0ILFJvLwb3Gfr_XwFlDILEyaxT.". Details: "[{'message': 'File not found: 1Lgxo3p0ILFJvLwb3Gfr_XwFlDILEyaxT.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:37:02 | INFO    |   [58/188] 9334278734 -- cached analysis reuse.
+2026-11-25 18:37:03 | WARNING | createdTime fetch fail for 1g9fYsRbscMZ5lkRsCNikPQ1oaJKnrhKJ: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files/1g9fYsRbscMZ5lkRsCNikPQ1oaJKnrhKJ?fields=createdTime&alt=json returned "File not found: 1g9fYsRbscMZ5lkRsCNikPQ1oaJKnrhKJ.". Details: "[{'message': 'File not found: 1g9fYsRbscMZ5lkRsCNikPQ1oaJKnrhKJ.', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">
+2026-11-25 18:37:03 | INFO    |   [59/188] 9334099351.m4a -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [60/188] ashwani 8755335434 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [61/188] 8637265850 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [62/188] 9078450730 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [63/188] 7077146979 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [64/188] 7735362872 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [65/188] 7666189114.mp3 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [66/188] 62011163717.m4a -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [67/188] 7606865502.mp3 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [68/188] 8895967323.mp3 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [69/188] 8318571608.mp3 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [70/188] 8400016595.mp3 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [71/188] 8090933380.mp3 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [72/188] 7839833657 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [73/188] 7607078821,8957933526 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [74/188] 7839833657 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [75/188] 8858772242 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [76/188] 7607078821,8957933526 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [77/188] 7067744727 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [78/188] 9201911378 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [79/188] 7447007895 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [80/188] 7223908740 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [81/188] 9584806156  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [82/188] 9098487346 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [83/188] 9302474462 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [84/188] 9182143252 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [85/188] 9040094955 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [86/188] 6303212154 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [87/188] 7588703823 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [88/188] 8858772242 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [89/188] 9541399753 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [90/188] 9492332170 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [91/188] 7086742739 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [92/188] 8876236126 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [93/188] 9101603321 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [94/188] 7529301704 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [95/188] 9770053010.m4a -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [96/188] 9755567802 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [97/188] 8249543513.mp3 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [98/188] 7894338354.mp3 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [99/188] 8926224144.mp3 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [100/188] 8984544119 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [101/188] 8144052884 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [102/188] 8423251560 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [103/188] 7667022437 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [104/188] 9555586758 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [105/188] 8005115600 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [106/188] 9250439777  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [107/188] 8299517312  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [108/188] 7905830127  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [109/188] 8851509642  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [110/188] 8808377916 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [111/188] 7525880997  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [112/188] 8726378490  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [113/188] 8756761328  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [114/188] 9452758440  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [115/188] 6386468506  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [116/188] 9569747743  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [117/188] 9936446181  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [118/188] 8400359830  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [119/188] 8208890137  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [120/188] 6397042067  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [121/188] 8808622120  -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [122/188] 9026309647.aac -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [123/188] 9520453815.aac -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [124/188] 9794353449.aac -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [125/188] 9305108515.aac -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [126/188] 9762568098.aac -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [127/188] 9569892464 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [128/188] 9369378851 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [129/188] 7880219259.mp3 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [130/188] 9644791020_7693809991.mp3 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [131/188] 9759332535 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [132/188] 9368439252 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [133/188] 8533035483 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [134/188] 9634207261 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [135/188] 7060788976 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [136/188] 9389521651 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [137/188] 9520107119 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [138/188] Nandini 8979276678 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [139/188] Anil 7078286082 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [140/188] Mohit 8126106712_1 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [141/188] 8102280422.m4a -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [142/188] 9117497359.m4a -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [143/188] 8102280422.m4a -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [144/188] 9178711964.mp3 -- cached analysis reuse.
+2026-11-25 18:37:03 | INFO    |   [145/188] 8269523995.m4a -- cached analysis reuse.
+2026-11-25 18:37:44 | INFO    |   [146/188] 7999886537 -- NEW call analysed with Gemini.
+2026-11-25 18:37:44 | INFO    |   [147/188] 6266500254 -- cached analysis reuse.
+2026-11-25 18:37:44 | INFO    |   [148/188] 8269523995 -- cached analysis reuse.
+2026-11-25 18:37:44 | INFO    |   [149/188] 9522125508 -- cached analysis reuse.
+2026-11-25 18:37:44 | INFO    |   [150/188] 9329837129.m4a -- cached analysis reuse.
+2026-11-25 18:37:44 | INFO    |   [151/188] 7389282136 -- cached analysis reuse.
+2026-11-25 18:37:44 | INFO    |   [152/188] 7723869674 -- cached analysis reuse.
+2026-11-25 18:37:44 | INFO    |   [153/188] 7898923441 -- cached analysis reuse.
+2026-11-25 18:37:44 | INFO    |   [154/188] 8269523995.m4a -- cached analysis reuse.
+2026-11-25 18:37:44 | INFO    |   [155/188] 9685012540 -- cached analysis reuse.
+2026-11-25 18:37:44 | INFO    |   [156/188] 8332927584 -- cached analysis reuse.
+2026-11-25 18:37:44 | INFO    |   [157/188] 8332927584 -- cached analysis reuse.
+2026-11-25 18:37:44 | INFO    |   [158/188] 8121381869 -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [159/188] 8121381869 -- NEW call analysed with Gemini.
+2026-11-25 18:38:46 | INFO    |   [160/188] 8121381869 -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [161/188] 8473882715 -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [162/188] 8135893881 -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [163/188] 8951865186 -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [164/188] 9335197166 -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [165/188] 8005115600 -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [166/188] 8126306593.aac -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [167/188] 8869071273.aac -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [168/188] 8543827859 -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [169/188] 6397710521.aac -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [170/188] 8858610138.aac -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [171/188] 9264933980.aac -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [172/188] 8189063003.aac -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [173/188] 7081587557.aac -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [174/188] 8953691221.aac -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [175/188] 9263831161 -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [176/188] 9608108490 -- cached analysis reuse.
+2026-11-25 18:38:46 | INFO    |   [177/188] 8298889221 -- cached analysis reuse.
+2026-11-25 18:38:47 | INFO    |   [178/188] 9693286922 -- cached analysis reuse.
+2026-11-25 18:39:38 | INFO    |   [179/188] 8328962470.mp3 -- NEW call analysed with Gemini.
+2026-11-25 18:40:30 | INFO    |   [180/188] 8637275258.mp3 -- NEW call analysed with Gemini.
+2026-11-25 18:41:42 | INFO    |   [181/188] 8144649306.mp3 -- NEW call analysed with Gemini.
+2026-11-25 18:43:00 | INFO    |   [182/188] 8763015844.mp3 -- NEW call analysed with Gemini.
+2026-11-25 18:43:28 | INFO    |   [183/188] 7805047510 -- NEW call analysed with Gemini.
+2026-11-25 18:43:58 | INFO    |   [184/188] 9491831667 -- NEW call analysed with Gemini.
+2026-11-25 18:46:35 | INFO    |   [185/188] 9491831667 -- NEW call analysed with Gemini.
+2026-11-25 18:47:12 | INFO    |   [186/188] 8249767881 -- NEW call analysed with Gemini.
+2026-11-25 18:47:42 | INFO    |   [187/188] 7644840446 -- NEW call analysed with Gemini.
+2026-11-25 18:48:22 | INFO    |   [188/188] 9798176767 -- NEW call analysed with Gemini.
+2026-11-25 18:48:22 | INFO    | Serve-mapping 'persona_bucket': 173 unseen texts | 162 cached | 11 new to map.
+2026-11-25 18:48:44 | INFO    | Serve-mapping 'resistance_bucket': 185 unseen texts | 172 cached | 13 new to map.
+2026-11-25 18:49:05 | INFO    | Skew fix: 173/173 unseen personas + 184/185 unseen resistances existing buckets me map ho gaye (Uncategorized nahi).
+2026-11-25 18:49:05 | INFO    | Pending calls ke blind behavioural signals nikaal rahe hain...
+2026-11-25 18:49:18 | WARNING | Skew audit: 2 feature(s) model se hataye gaye kyunki live data me wo training jaise behave nahi karte:
+2026-11-25 18:49:18 | WARNING |     - persona_bucket
+2026-11-25 18:49:18 | WARNING |     - resistance_bucket
+2026-11-25 18:49:18 | INFO    | Bache hue features pe model dobara train kar rahe hain...
+2026-11-25 18:49:18 | INFO    | Class distribution: Converted=1328, Not Converted=3622
+2026-11-25 18:49:18 | INFO    | Split: by date: trained on the oldest 80 percent, tested on the newest 20 percent | train 3960, test 990
+2026-11-25 18:49:25 | INFO    | Tuned decision threshold = 0.16 (OOF precision 37.3%, F2 0.656) -- F2-best jahan precision >= 36% (base rate 26% ka 1.4x)
+2026-11-25 18:49:26 | INFO    | Scoring model refit on all 4950 labelled calls (the test above used 3960).
+2026-11-25 18:49:26 | INFO    | Model trained | Accuracy: 53.3% (always-No baseline: 70.1%) | Precision: 37.3% (base rate 29.9%, lift 1.25x) | Recall: 82.1% | AUC: 0.685
+2026-11-25 18:49:26 | INFO    | Confusion Matrix:
+[[285 409]
+ [ 53 243]]
+2026-11-25 18:49:26 | INFO    | Test predictions: 528/990 correct
+2026-11-25 18:49:26 | WARNING | MODEL HEALTH: kamzor -- 'Yes' pe zyada bharosa mat karo, priority ranking use karo. (Report tab me detail hai.)
+2026-11-25 18:49:26 | INFO    | Retrain ke baad: AUC 0.685, precision lift 1.25x, threshold 0.16
+2026-11-25 18:49:26 | INFO    | Class distribution: Converted=249, Not Converted=956
+2026-11-25 18:49:26 | INFO    | Split: by date: trained on the oldest 80 percent, tested on the newest 20 percent | train 964, test 241
+2026-11-25 18:49:31 | INFO    | Tuned decision threshold = 0.32 (OOF precision 31.6%, F2 0.078) -- F2-best jahan precision >= 27% (base rate 19% ka 1.4x)
+2026-11-25 18:49:32 | INFO    | Scoring model refit on all 1205 labelled calls (the test above used 964).
+2026-11-25 18:49:32 | INFO    | Model trained | Accuracy: 71.0% (always-No baseline: 73.0%) | Precision: 0.0% (base rate 27.0%, lift 0.00x) | Recall: 0.0% | AUC: 0.572
+2026-11-25 18:49:32 | INFO    | Confusion Matrix:
+[[171   5]
+ [ 65   0]]
+2026-11-25 18:49:32 | INFO    | Test predictions: 171/241 correct
+2026-11-25 18:49:32 | WARNING | MODEL HEALTH: kamzor -- 'Yes' pe zyada bharosa mat karo, priority ranking use karo. (Report tab me detail hai.)
+2026-11-25 18:49:32 | INFO    | Live-results model not better than guessing yet -- keeping the main model.
+2026-11-25 18:49:32 | INFO    | Model reliable enough to show 'Likely To Join': False (1205 real results since the fix)
+2026-11-25 18:49:33 | INFO    | Pending-analysis cache: 175 reused, 12 newly analysed.
+2026-11-25 18:49:39 | INFO    | Model report written to 'Model_Accuracy_Report'.
+2026-11-25 18:49:42 | INFO    | Test predictions table written: 528/990 correct (53.3%) - see 'Model_Test_Predictions' tab.
+2026-11-25 18:49:47 | INFO    | 187 predictions written to 'Conversion_Predictions' tab.
+2026-11-25 18:49:47 | INFO    | ======================================================================
+2026-11-25 18:49:47 | INFO    | CONVERSION PREDICTOR RUN COMPLETE in 17.0 min | 187 predictions generated (Conversion_Predictions in Sheet 1)
+2026-11-25 18:49:47 | INFO    | Predictions sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-11-25 18:49:47 | INFO    | ======================================================================
+2026-11-25 18:49:48 | <<< END:   conversion_predictor  [OK] in 17.5 min
+2026-11-25 18:49:48 | >>> START: counsellor_overview  (counsellor_overview.py)
+2026-11-25 18:49:51 | INFO    | ======================================================================
+2026-11-25 18:49:51 | INFO    | COUNSELLOR OVERVIEW BUILD | results: last 30 days with final results | insights: latest 30 days of calls
+2026-11-25 18:49:51 | INFO    | ======================================================================
+2026-11-25 18:49:57 | INFO    | Master calls: 5754 | calls in the 15-day buffer used for insights: 130
+2026-11-25 18:50:00 | INFO    | Call signals: sab 5845 calls cache se mil gayin (koi naya AI call nahi).
+2026-11-25 18:50:01 | INFO    |   Rule on: objection_left_unaddressed (impact -17.3 per 100 calls)
+2026-11-25 18:50:01 | INFO    |   Rule on: specific_batch_or_course_chosen (impact +15.6 per 100 calls)
+2026-11-25 18:50:01 | INFO    |   Rule on: concrete_next_step_agreed (impact +12.7 per 100 calls)
+2026-11-25 18:50:01 | INFO    |   Rule on: needs_discovery_done (impact +12.1 per 100 calls)
+2026-11-25 18:50:01 | INFO    |   Rule on: one_way_feature_dump (impact -9.7 per 100 calls)
+2026-11-25 18:50:01 | INFO    |   Rule off (not proven in our data): counsellor_owns_next_step, money_step_discussed, urgency_or_offer_used
+2026-11-25 18:50:01 | INFO    | Team average: 28.6 per 100 | commands tracked: {'Slipped': 3, 'No clear change': 15, 'Improved': 2}
+2026-11-25 18:50:06 | INFO    | Counsellor_Overview: 56 counsellors
+2026-11-25 18:50:08 | INFO    | History: 56 snapshot row(s) added to 'Counsellor_Overview_History_v2'.
+2026-11-25 18:50:09 | INFO    | Action_Log: 3 new command(s) logged.
+2026-11-25 18:50:12 | INFO    | Counsellor_Progress: 20 tracked commands.
+2026-11-25 18:50:15 | INFO    | Counsellor_Dashboard: 84 counsellors.
+2026-11-25 18:50:19 | INFO    | Counsellor_Trends: 83 counsellors x 6 periods.
+2026-11-25 18:50:19 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-11-25 18:50:19 | INFO    | ======================================================================
+2026-11-25 18:50:19 | <<< END:   counsellor_overview  [OK] in 0.5 min
+2026-11-25 18:50:19 | >>> START: student_journey  (student_journey.py)
+2026-11-25 18:50:20 | INFO    | ======================================================================
+2026-11-25 18:50:20 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-11-25 18:50:20 | INFO    | ======================================================================
+2026-11-25 18:50:21 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-11-25 18:50:26 | INFO    | Master: 5770 analyzed touches loaded.
+2026-11-25 18:50:27 | INFO    | Predictions: 187 pending touches loaded.
+2026-11-25 18:50:27 | INFO    | 5345 unique students | 487 multi-touch (>=2 recordings).
+Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+2026-11-25 18:50:54 | INFO    | ======================================================================
+2026-11-25 18:50:54 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.6 min | 5345 students written to 'Student_Journey' (Sheet 1) | 2 journeys AI-synthesized this run, rest cached/single-call.
+2026-11-25 18:50:54 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-11-25 18:50:54 | INFO    | ======================================================================
+2026-11-25 18:50:54 | <<< END:   student_journey  [OK] in 0.6 min
+2026-11-25 18:50:54 | >>> START: objection_playbook  (objection_playbook.py)
+2026-11-25 18:50:57 | INFO    | ======================================================================
+2026-11-25 18:50:57 | INFO    | OBJECTION PLAYBOOK BUILD STARTED
+2026-11-25 18:50:57 | INFO    | ======================================================================
+2026-11-25 18:50:57 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-11-25 18:51:03 | INFO    | Top 25 objections kept (each in 3+ calls). Overall: 28.1 admissions per 100 calls.
+Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+2026-11-25 18:51:12 | INFO    |   [2/25] 'Time & Schedule Conflicts' -- tackle techniques generated.
+2026-11-25 18:51:14 | INFO    | ======================================================================
+2026-11-25 18:51:14 | INFO    | OBJECTION PLAYBOOK built: 25 objections -> 'Objection_Playbook' (Sheet 1) in 0.3 min | 1 AI-generated this run, rest cached.
+2026-11-25 18:51:14 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-11-25 18:51:14 | INFO    | ======================================================================
+2026-11-25 18:51:14 | <<< END:   objection_playbook  [OK] in 0.3 min
+2026-11-25 18:51:14 | >>> START: data_health  (data_health.py)
+Traceback (most recent call last):
+  File "C:\Users\Riyanshi\Downloads\Counsellors-AI\data_health.py", line 33, in <module>
+    from counsellor_overview import (
+ImportError: cannot import name 'MIN_SIGNAL_CALLS_FOR_JUDGEMENT' from 'counsellor_overview' (C:\Users\Riyanshi\Downloads\Counsellors-AI\counsellor_overview.py)
+2026-11-25 18:51:16 | !!! data_health exit code 1
+2026-11-25 18:51:16 | !!! data_health last output before failure:
+2026-11-25 18:51:16 |     | Traceback (most recent call last):
+2026-11-25 18:51:16 |     |   File "C:\Users\Riyanshi\Downloads\Counsellors-AI\data_health.py", line 33, in <module>
+2026-11-25 18:51:16 |     |     from counsellor_overview import (
+2026-11-25 18:51:16 |     | ImportError: cannot import name 'MIN_SIGNAL_CALLS_FOR_JUDGEMENT' from 'counsellor_overview' (C:\Users\Riyanshi\Downloads\Counsellors-AI\counsellor_overview.py)
+2026-11-25 18:51:16 | <<< END:   data_health  [FAILED] in 0.0 min
+2026-11-25 18:51:16 | ======================================================================
+2026-11-25 18:51:16 | FULL PIPELINE RUN COMPLETE in 318.8 min
+2026-11-25 18:51:16 |     intelligence_engine............. OK
+2026-11-25 18:51:16 |     erp_resync...................... OK
+2026-11-25 18:51:16 |     conversion_predictor............ OK
+2026-11-25 18:51:16 |     counsellor_overview............. OK
+2026-11-25 18:51:16 |     student_journey................. OK
+2026-11-25 18:51:16 |     objection_playbook.............. OK
+2026-11-25 18:51:16 |     data_health..................... FAILED
+2026-11-25 18:51:16 | ======================================================================
+<<< STEP 1/2  pipeline (run_all.py): FAILED (exit 1)
+
+======================================================================
+>>> STEP 2/2  dashboard (hod_dashboard.py)
+======================================================================
+Wrote C:\Users\Riyanshi\Downloads\Counsellors-AI\parakh.html
+  [GEW] 76 counsellors, 4800 mature calls, 22.5% conversion, 64 awaiting result (2026-05-28 -> 2026-11-23)
+<<< STEP 2/2  dashboard (hod_dashboard.py): OK
+
+======================================================================
+DAILY UPDATE done in 318.8 min  |  pipeline: FAILED  |  dashboard: OK
+Dashboard file: C:\Users\Riyanshi\Downloads\Counsellors-AI\parakh.html
+======================================================================

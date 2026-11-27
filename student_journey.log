@@ -1,0 +1,829 @@
+2026-07-10 13:52:12 | INFO    | ======================================================================
+2026-07-10 13:52:12 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-10 13:52:12 | INFO    | ======================================================================
+2026-07-10 13:52:12 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-10 13:52:15 | INFO    | Master: 845 analyzed touches loaded.
+2026-07-10 13:52:16 | INFO    | Predictions: 228 pending touches loaded.
+2026-07-10 13:52:16 | INFO    | 1035 unique students | 35 multi-touch (>=2 recordings).
+2026-07-10 13:57:40 | WARNING | Journey synthesis failed for 8765166102: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}
+2026-07-10 14:01:11 | INFO    | ======================================================================
+2026-07-10 14:01:11 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 9.0 min | 1035 students written to 'Student_Journey' (Sheet 1) | 34 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-10 14:01:11 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-10 14:01:11 | INFO    | ======================================================================
+2026-07-10 15:31:51 | INFO    | ======================================================================
+2026-07-10 15:31:51 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-10 15:31:51 | INFO    | ======================================================================
+2026-07-10 15:31:52 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-10 15:31:54 | INFO    | Master: 845 analyzed touches loaded.
+2026-07-10 15:31:55 | INFO    | Predictions: 232 pending touches loaded.
+2026-07-10 15:31:55 | INFO    | 1039 unique students | 35 multi-touch (>=2 recordings).
+2026-07-10 15:32:08 | INFO    | ======================================================================
+2026-07-10 15:32:08 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.3 min | 1039 students written to 'Student_Journey' (Sheet 1) | 1 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-10 15:32:08 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-10 15:32:08 | INFO    | ======================================================================
+2026-07-11 11:38:44 | INFO    | ======================================================================
+2026-07-11 11:38:44 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-11 11:38:44 | INFO    | ======================================================================
+2026-07-11 11:38:45 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-11 11:38:47 | INFO    | Master: 858 analyzed touches loaded.
+2026-07-11 11:38:49 | INFO    | Predictions: 239 pending touches loaded.
+2026-07-11 11:38:49 | INFO    | 1059 unique students | 35 multi-touch (>=2 recordings).
+2026-07-11 11:38:52 | INFO    | ======================================================================
+2026-07-11 11:38:52 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.1 min | 1059 students written to 'Student_Journey' (Sheet 1) | 0 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-11 11:38:52 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-11 11:38:52 | INFO    | ======================================================================
+2026-07-13 15:52:00 | INFO    | ======================================================================
+2026-07-13 15:52:00 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-13 15:52:00 | INFO    | ======================================================================
+2026-07-13 15:52:01 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-13 15:52:05 | INFO    | Master: 888 analyzed touches loaded.
+2026-07-13 15:52:06 | INFO    | Predictions: 243 pending touches loaded.
+2026-07-13 15:52:06 | INFO    | 1087 unique students | 41 multi-touch (>=2 recordings).
+2026-07-13 15:59:49 | INFO    | ======================================================================
+2026-07-13 15:59:49 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 7.8 min | 1087 students written to 'Student_Journey' (Sheet 1) | 41 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-13 15:59:49 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-13 15:59:49 | INFO    | ======================================================================
+2026-07-14 15:12:54 | INFO    | ======================================================================
+2026-07-14 15:12:54 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-14 15:12:54 | INFO    | ======================================================================
+2026-07-14 15:12:54 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-14 15:12:58 | INFO    | Master: 903 analyzed touches loaded.
+2026-07-14 15:12:59 | INFO    | Predictions: 242 pending touches loaded.
+2026-07-14 15:12:59 | INFO    | 1097 unique students | 45 multi-touch (>=2 recordings).
+2026-07-14 15:13:37 | INFO    | ======================================================================
+2026-07-14 15:13:37 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.7 min | 1097 students written to 'Student_Journey' (Sheet 1) | 4 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-14 15:13:37 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-14 15:13:37 | INFO    | ======================================================================
+2026-07-15 15:35:19 | INFO    | ======================================================================
+2026-07-15 15:35:19 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-15 15:35:19 | INFO    | ======================================================================
+2026-07-15 15:35:20 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-15 15:35:23 | INFO    | Master: 914 analyzed touches loaded.
+2026-07-15 15:35:24 | INFO    | Predictions: 248 pending touches loaded.
+2026-07-15 15:35:24 | INFO    | 1113 unique students | 44 multi-touch (>=2 recordings).
+2026-07-15 15:43:51 | INFO    | ======================================================================
+2026-07-15 15:43:51 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 8.5 min | 1113 students written to 'Student_Journey' (Sheet 1) | 44 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-15 15:43:51 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-15 15:43:51 | INFO    | ======================================================================
+2026-07-16 10:56:09 | INFO    | ======================================================================
+2026-07-16 10:56:09 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-16 10:56:09 | INFO    | ======================================================================
+2026-07-16 10:56:10 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-16 10:56:12 | INFO    | Master: 915 analyzed touches loaded.
+2026-07-16 10:56:13 | INFO    | Predictions: 255 pending touches loaded.
+2026-07-16 10:56:13 | INFO    | 1117 unique students | 48 multi-touch (>=2 recordings).
+2026-07-16 10:56:50 | INFO    | ======================================================================
+2026-07-16 10:56:50 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.7 min | 1117 students written to 'Student_Journey' (Sheet 1) | 4 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-16 10:56:50 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-16 10:56:50 | INFO    | ======================================================================
+2026-07-17 12:09:03 | INFO    | ======================================================================
+2026-07-17 12:09:03 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-17 12:09:03 | INFO    | ======================================================================
+2026-07-17 12:09:05 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-17 12:09:09 | INFO    | Master: 950 analyzed touches loaded.
+2026-07-17 12:09:10 | INFO    | Predictions: 243 pending touches loaded.
+2026-07-17 12:09:10 | INFO    | 1137 unique students | 50 multi-touch (>=2 recordings).
+2026-07-17 12:09:40 | INFO    | ======================================================================
+2026-07-17 12:09:40 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.6 min | 1137 students written to 'Student_Journey' (Sheet 1) | 3 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-17 12:09:40 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-17 12:09:40 | INFO    | ======================================================================
+2026-07-18 13:14:30 | INFO    | ======================================================================
+2026-07-18 13:14:30 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-18 13:14:30 | INFO    | ======================================================================
+2026-07-18 13:14:31 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-18 13:14:34 | INFO    | Master: 972 analyzed touches loaded.
+2026-07-18 13:14:36 | INFO    | Predictions: 236 pending touches loaded.
+2026-07-18 13:14:36 | INFO    | 1151 unique students | 51 multi-touch (>=2 recordings).
+2026-07-18 13:14:50 | INFO    | ======================================================================
+2026-07-18 13:14:50 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.3 min | 1151 students written to 'Student_Journey' (Sheet 1) | 1 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-18 13:14:50 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-18 13:14:50 | INFO    | ======================================================================
+2026-07-20 11:18:16 | INFO    | ======================================================================
+2026-07-20 11:18:16 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-20 11:18:16 | INFO    | ======================================================================
+2026-07-20 11:18:17 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-20 11:18:20 | INFO    | Master: 1008 analyzed touches loaded.
+2026-07-20 11:18:22 | INFO    | Predictions: 213 pending touches loaded.
+2026-07-20 11:18:22 | INFO    | 1164 unique students | 51 multi-touch (>=2 recordings).
+2026-07-20 11:18:26 | INFO    | ======================================================================
+2026-07-20 11:18:26 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.2 min | 1164 students written to 'Student_Journey' (Sheet 1) | 0 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-20 11:18:26 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-20 11:18:26 | INFO    | ======================================================================
+2026-07-21 13:14:36 | INFO    | ======================================================================
+2026-07-21 13:14:36 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-21 13:14:36 | INFO    | ======================================================================
+2026-07-21 13:14:37 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-21 13:14:42 | INFO    | Master: 1022 analyzed touches loaded.
+2026-07-21 13:14:43 | INFO    | Predictions: 233 pending touches loaded.
+2026-07-21 13:14:43 | INFO    | 1198 unique students | 51 multi-touch (>=2 recordings).
+2026-07-21 13:14:51 | INFO    | ======================================================================
+2026-07-21 13:14:51 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.2 min | 1198 students written to 'Student_Journey' (Sheet 1) | 0 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-21 13:14:51 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-21 13:14:51 | INFO    | ======================================================================
+2026-07-22 12:58:12 | INFO    | ======================================================================
+2026-07-22 12:58:12 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-22 12:58:12 | INFO    | ======================================================================
+2026-07-22 12:58:12 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-22 12:58:16 | INFO    | Master: 1043 analyzed touches loaded.
+2026-07-22 12:58:17 | INFO    | Predictions: 223 pending touches loaded.
+2026-07-22 12:58:17 | INFO    | 1208 unique students | 52 multi-touch (>=2 recordings).
+2026-07-22 12:58:32 | INFO    | ======================================================================
+2026-07-22 12:58:32 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.3 min | 1208 students written to 'Student_Journey' (Sheet 1) | 1 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-22 12:58:32 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-22 12:58:32 | INFO    | ======================================================================
+2026-07-23 12:39:53 | INFO    | ======================================================================
+2026-07-23 12:39:53 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-23 12:39:53 | INFO    | ======================================================================
+2026-07-23 12:39:54 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-23 12:39:57 | INFO    | Master: 1071 analyzed touches loaded.
+2026-07-23 12:39:59 | INFO    | Predictions: 212 pending touches loaded.
+2026-07-23 12:39:59 | INFO    | 1224 unique students | 52 multi-touch (>=2 recordings).
+2026-07-23 12:40:16 | INFO    | ======================================================================
+2026-07-23 12:40:16 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.4 min | 1224 students written to 'Student_Journey' (Sheet 1) | 1 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-23 12:40:16 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-23 12:40:16 | INFO    | ======================================================================
+2026-07-24 12:44:41 | INFO    | ======================================================================
+2026-07-24 12:44:41 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-24 12:44:41 | INFO    | ======================================================================
+2026-07-24 12:44:42 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-24 12:44:45 | INFO    | Master: 1092 analyzed touches loaded.
+2026-07-24 12:44:47 | INFO    | Predictions: 202 pending touches loaded.
+2026-07-24 12:44:47 | INFO    | 1235 unique students | 52 multi-touch (>=2 recordings).
+2026-07-24 12:44:51 | INFO    | ======================================================================
+2026-07-24 12:44:51 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.2 min | 1235 students written to 'Student_Journey' (Sheet 1) | 0 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-24 12:44:51 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-24 12:44:51 | INFO    | ======================================================================
+2026-07-27 13:49:55 | INFO    | ======================================================================
+2026-07-27 13:49:55 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-27 13:49:55 | INFO    | ======================================================================
+2026-07-27 13:49:56 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-27 13:50:00 | INFO    | Master: 1158 analyzed touches loaded.
+2026-07-27 13:50:01 | INFO    | Predictions: 198 pending touches loaded.
+2026-07-27 13:50:01 | INFO    | 1279 unique students | 64 multi-touch (>=2 recordings).
+2026-07-27 13:52:15 | INFO    | ======================================================================
+2026-07-27 13:52:15 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 2.3 min | 1279 students written to 'Student_Journey' (Sheet 1) | 12 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-27 13:52:15 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-27 13:52:15 | INFO    | ======================================================================
+2026-07-28 13:14:40 | INFO    | ======================================================================
+2026-07-28 13:14:40 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-28 13:14:40 | INFO    | ======================================================================
+2026-07-28 13:14:42 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-28 13:14:45 | INFO    | Master: 1168 analyzed touches loaded.
+2026-07-28 13:14:46 | INFO    | Predictions: 246 pending touches loaded.
+2026-07-28 13:14:46 | INFO    | 1330 unique students | 70 multi-touch (>=2 recordings).
+2026-07-28 13:16:05 | INFO    | ======================================================================
+2026-07-28 13:16:05 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.4 min | 1330 students written to 'Student_Journey' (Sheet 1) | 6 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-28 13:16:05 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-28 13:16:05 | INFO    | ======================================================================
+2026-07-29 12:32:17 | INFO    | ======================================================================
+2026-07-29 12:32:17 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-29 12:32:17 | INFO    | ======================================================================
+2026-07-29 12:32:18 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-29 12:32:22 | INFO    | Master: 1186 analyzed touches loaded.
+2026-07-29 12:32:23 | INFO    | Predictions: 275 pending touches loaded.
+2026-07-29 12:32:23 | INFO    | 1370 unique students | 74 multi-touch (>=2 recordings).
+2026-07-29 12:33:11 | INFO    | ======================================================================
+2026-07-29 12:33:11 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.9 min | 1370 students written to 'Student_Journey' (Sheet 1) | 4 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-29 12:33:11 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-29 12:33:11 | INFO    | ======================================================================
+2026-07-31 12:58:30 | INFO    | ======================================================================
+2026-07-31 12:58:30 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-07-31 12:58:30 | INFO    | ======================================================================
+2026-07-31 12:58:31 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-07-31 12:58:34 | INFO    | Master: 1206 analyzed touches loaded.
+2026-07-31 12:58:35 | INFO    | Predictions: 303 pending touches loaded.
+2026-07-31 12:58:35 | INFO    | 1412 unique students | 79 multi-touch (>=2 recordings).
+2026-07-31 12:59:49 | INFO    | ======================================================================
+2026-07-31 12:59:49 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.3 min | 1412 students written to 'Student_Journey' (Sheet 1) | 6 journeys AI-synthesized this run, rest cached/single-call.
+2026-07-31 12:59:49 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-07-31 12:59:49 | INFO    | ======================================================================
+2026-08-03 13:51:06 | INFO    | ======================================================================
+2026-08-03 13:51:06 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-03 13:51:06 | INFO    | ======================================================================
+2026-08-03 13:51:07 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-04 14:16:11 | INFO    | ======================================================================
+2026-08-04 14:16:11 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-04 14:16:11 | INFO    | ======================================================================
+2026-08-04 14:16:11 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-04 14:16:14 | INFO    | Master: 1283 analyzed touches loaded.
+2026-08-04 14:16:15 | INFO    | Predictions: 279 pending touches loaded.
+2026-08-04 14:16:15 | INFO    | 1459 unique students | 84 multi-touch (>=2 recordings).
+2026-08-04 14:17:09 | INFO    | ======================================================================
+2026-08-04 14:17:09 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.0 min | 1459 students written to 'Student_Journey' (Sheet 1) | 5 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-04 14:17:09 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-04 14:17:09 | INFO    | ======================================================================
+2026-08-05 14:47:43 | INFO    | ======================================================================
+2026-08-05 14:47:43 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-05 14:47:43 | INFO    | ======================================================================
+2026-08-05 14:47:44 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-05 14:47:46 | INFO    | Master: 1311 analyzed touches loaded.
+2026-08-05 14:47:48 | INFO    | Predictions: 306 pending touches loaded.
+2026-08-05 14:47:48 | INFO    | 1507 unique students | 89 multi-touch (>=2 recordings).
+2026-08-05 14:48:52 | INFO    | ======================================================================
+2026-08-05 14:48:52 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.1 min | 1507 students written to 'Student_Journey' (Sheet 1) | 6 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-05 14:48:52 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-05 14:48:52 | INFO    | ======================================================================
+2026-08-06 13:02:29 | INFO    | ======================================================================
+2026-08-06 13:02:29 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-06 13:02:29 | INFO    | ======================================================================
+2026-08-06 13:02:30 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-06 13:02:34 | INFO    | Master: 1328 analyzed touches loaded.
+2026-08-06 13:02:36 | INFO    | Predictions: 328 pending touches loaded.
+2026-08-06 13:02:36 | INFO    | 1542 unique students | 93 multi-touch (>=2 recordings).
+2026-08-06 13:03:11 | INFO    | ======================================================================
+2026-08-06 13:03:11 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.7 min | 1542 students written to 'Student_Journey' (Sheet 1) | 4 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-06 13:03:11 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-06 13:03:11 | INFO    | ======================================================================
+2026-08-10 12:00:16 | INFO    | ======================================================================
+2026-08-10 12:00:16 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-10 12:00:16 | INFO    | ======================================================================
+2026-08-10 12:00:16 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-10 12:00:19 | INFO    | Master: 1347 analyzed touches loaded.
+2026-08-10 12:00:20 | INFO    | Predictions: 367 pending touches loaded.
+2026-08-10 12:00:20 | INFO    | 1588 unique students | 103 multi-touch (>=2 recordings).
+2026-08-10 12:02:25 | INFO    | ======================================================================
+2026-08-10 12:02:25 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 2.1 min | 1588 students written to 'Student_Journey' (Sheet 1) | 11 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-10 12:02:25 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-10 12:02:25 | INFO    | ======================================================================
+2026-08-11 13:40:40 | INFO    | ======================================================================
+2026-08-11 13:40:40 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-11 13:40:40 | INFO    | ======================================================================
+2026-08-11 13:40:40 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-11 13:40:43 | INFO    | Master: 1428 analyzed touches loaded.
+2026-08-11 13:40:45 | INFO    | Predictions: 439 pending touches loaded.
+2026-08-11 13:40:45 | INFO    | 1719 unique students | 120 multi-touch (>=2 recordings).
+2026-08-11 13:44:10 | INFO    | ======================================================================
+2026-08-11 13:44:10 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 3.5 min | 1719 students written to 'Student_Journey' (Sheet 1) | 19 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-11 13:44:10 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-11 13:44:10 | INFO    | ======================================================================
+2026-08-12 13:48:09 | INFO    | ======================================================================
+2026-08-12 13:48:09 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-12 13:48:09 | INFO    | ======================================================================
+2026-08-12 13:48:10 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-12 13:48:14 | INFO    | Master: 1494 analyzed touches loaded.
+2026-08-12 13:48:16 | INFO    | Predictions: 417 pending touches loaded.
+2026-08-12 13:48:16 | INFO    | 1760 unique students | 122 multi-touch (>=2 recordings).
+2026-08-12 13:48:50 | INFO    | ======================================================================
+2026-08-12 13:48:50 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.7 min | 1760 students written to 'Student_Journey' (Sheet 1) | 3 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-12 13:48:50 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-12 13:48:50 | INFO    | ======================================================================
+2026-08-13 14:18:08 | INFO    | ======================================================================
+2026-08-13 14:18:08 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-13 14:18:08 | INFO    | ======================================================================
+2026-08-13 14:18:08 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-13 14:18:12 | INFO    | Master: 1516 analyzed touches loaded.
+2026-08-13 14:18:15 | INFO    | Predictions: 467 pending touches loaded.
+2026-08-13 14:18:15 | INFO    | 1827 unique students | 127 multi-touch (>=2 recordings).
+2026-08-13 14:19:02 | INFO    | ======================================================================
+2026-08-13 14:19:02 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.9 min | 1827 students written to 'Student_Journey' (Sheet 1) | 5 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-13 14:19:02 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-13 14:19:02 | INFO    | ======================================================================
+2026-08-14 13:01:59 | INFO    | ======================================================================
+2026-08-14 13:01:59 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-14 13:01:59 | INFO    | ======================================================================
+2026-08-14 13:02:00 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-14 13:02:04 | INFO    | Master: 1542 analyzed touches loaded.
+2026-08-14 13:02:05 | INFO    | Predictions: 519 pending touches loaded.
+2026-08-14 13:02:05 | INFO    | 1892 unique students | 136 multi-touch (>=2 recordings).
+2026-08-14 13:04:09 | INFO    | ======================================================================
+2026-08-14 13:04:09 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 2.2 min | 1892 students written to 'Student_Journey' (Sheet 1) | 12 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-14 13:04:09 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-14 13:04:09 | INFO    | ======================================================================
+2026-08-17 00:48:50 | INFO    | ======================================================================
+2026-08-17 00:48:50 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-17 00:48:50 | INFO    | ======================================================================
+2026-08-17 00:48:51 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-17 00:48:55 | INFO    | Master: 1624 analyzed touches loaded.
+2026-08-17 00:48:56 | INFO    | Predictions: 521 pending touches loaded.
+2026-08-17 00:48:56 | INFO    | 1969 unique students | 142 multi-touch (>=2 recordings).
+2026-08-17 00:49:30 | WARNING | Journey synthesis failed for 8303342343: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}
+2026-08-17 00:50:05 | INFO    | ======================================================================
+2026-08-17 00:50:05 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.3 min | 1969 students written to 'Student_Journey' (Sheet 1) | 6 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-17 00:50:05 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-17 00:50:05 | INFO    | ======================================================================
+2026-08-17 23:57:36 | INFO    | ======================================================================
+2026-08-17 23:57:36 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-17 23:57:36 | INFO    | ======================================================================
+2026-08-17 23:57:37 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-17 23:57:41 | INFO    | Master: 1624 analyzed touches loaded.
+2026-08-17 23:57:42 | INFO    | Predictions: 578 pending touches loaded.
+2026-08-17 23:57:42 | INFO    | 2018 unique students | 147 multi-touch (>=2 recordings).
+2026-08-17 23:59:13 | INFO    | ======================================================================
+2026-08-17 23:59:13 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.6 min | 2018 students written to 'Student_Journey' (Sheet 1) | 8 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-17 23:59:13 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-17 23:59:13 | INFO    | ======================================================================
+2026-08-19 01:48:12 | INFO    | ======================================================================
+2026-08-19 01:48:12 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-19 01:48:12 | INFO    | ======================================================================
+2026-08-19 01:48:12 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-19 01:48:16 | INFO    | Master: 1652 analyzed touches loaded.
+2026-08-19 01:48:18 | INFO    | Predictions: 600 pending touches loaded.
+2026-08-19 01:48:18 | INFO    | 2063 unique students | 149 multi-touch (>=2 recordings).
+2026-08-19 01:49:06 | INFO    | ======================================================================
+2026-08-19 01:49:06 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.9 min | 2063 students written to 'Student_Journey' (Sheet 1) | 3 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-19 01:49:06 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-19 01:49:06 | INFO    | ======================================================================
+2026-08-20 00:18:39 | INFO    | ======================================================================
+2026-08-20 00:18:39 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-20 00:18:39 | INFO    | ======================================================================
+2026-08-20 00:18:40 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-20 00:18:44 | INFO    | Master: 1677 analyzed touches loaded.
+2026-08-20 00:18:46 | INFO    | Predictions: 600 pending touches loaded.
+2026-08-20 00:18:46 | INFO    | 2064 unique students | 149 multi-touch (>=2 recordings).
+2026-08-20 00:18:51 | INFO    | ======================================================================
+2026-08-20 00:18:51 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.2 min | 2064 students written to 'Student_Journey' (Sheet 1) | 0 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-20 00:18:51 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-20 00:18:51 | INFO    | ======================================================================
+2026-08-20 15:13:14 | INFO    | ======================================================================
+2026-08-20 15:13:14 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-20 15:13:14 | INFO    | ======================================================================
+2026-08-20 15:13:15 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-20 15:13:23 | INFO    | Master: 1713 analyzed touches loaded.
+2026-08-20 15:13:25 | INFO    | Predictions: 633 pending touches loaded.
+2026-08-20 15:13:25 | INFO    | 2150 unique students | 155 multi-touch (>=2 recordings).
+2026-08-20 15:15:38 | INFO    | ======================================================================
+2026-08-20 15:15:38 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 2.4 min | 2150 students written to 'Student_Journey' (Sheet 1) | 13 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-20 15:15:38 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-20 15:15:38 | INFO    | ======================================================================
+2026-08-21 15:01:21 | INFO    | ======================================================================
+2026-08-21 15:01:21 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-21 15:01:21 | INFO    | ======================================================================
+2026-08-21 15:01:22 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-21 15:01:26 | INFO    | Master: 1813 analyzed touches loaded.
+2026-08-21 15:01:27 | INFO    | Predictions: 613 pending touches loaded.
+2026-08-21 15:01:27 | INFO    | 2219 unique students | 160 multi-touch (>=2 recordings).
+2026-08-21 15:03:09 | INFO    | ======================================================================
+2026-08-21 15:03:09 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.8 min | 2219 students written to 'Student_Journey' (Sheet 1) | 10 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-21 15:03:09 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-21 15:03:09 | INFO    | ======================================================================
+2026-08-25 15:22:05 | INFO    | ======================================================================
+2026-08-25 15:22:05 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-25 15:22:05 | INFO    | ======================================================================
+2026-08-25 15:22:06 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-25 15:22:23 | INFO    | Master: 1942 analyzed touches loaded.
+2026-08-25 15:22:24 | INFO    | Predictions: 634 pending touches loaded.
+2026-08-25 15:22:24 | INFO    | 2353 unique students | 174 multi-touch (>=2 recordings).
+2026-08-25 15:25:48 | INFO    | ======================================================================
+2026-08-25 15:25:48 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 3.7 min | 2353 students written to 'Student_Journey' (Sheet 1) | 16 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-25 15:25:48 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-25 15:25:48 | INFO    | ======================================================================
+2026-08-26 14:24:09 | INFO    | ======================================================================
+2026-08-26 14:24:09 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-26 14:24:09 | INFO    | ======================================================================
+2026-08-26 14:24:09 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-26 14:24:12 | INFO    | Master: 1979 analyzed touches loaded.
+2026-08-26 14:24:14 | INFO    | Predictions: 662 pending touches loaded.
+2026-08-26 14:24:14 | INFO    | 2407 unique students | 181 multi-touch (>=2 recordings).
+2026-08-26 14:25:47 | INFO    | ======================================================================
+2026-08-26 14:25:47 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.6 min | 2407 students written to 'Student_Journey' (Sheet 1) | 10 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-26 14:25:47 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-26 14:25:47 | INFO    | ======================================================================
+2026-08-31 14:57:45 | INFO    | ======================================================================
+2026-08-31 14:57:45 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-08-31 14:57:45 | INFO    | ======================================================================
+2026-08-31 14:57:46 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-08-31 14:57:52 | INFO    | Master: 2164 analyzed touches loaded.
+2026-08-31 14:57:55 | INFO    | Predictions: 543 pending touches loaded.
+2026-08-31 14:57:55 | INFO    | 2467 unique students | 186 multi-touch (>=2 recordings).
+2026-08-31 14:58:58 | INFO    | ======================================================================
+2026-08-31 14:58:58 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.2 min | 2467 students written to 'Student_Journey' (Sheet 1) | 7 journeys AI-synthesized this run, rest cached/single-call.
+2026-08-31 14:58:58 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-08-31 14:58:58 | INFO    | ======================================================================
+2026-09-01 13:44:44 | INFO    | ======================================================================
+2026-09-01 13:44:44 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-01 13:44:44 | INFO    | ======================================================================
+2026-09-01 13:44:45 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-01 13:44:49 | INFO    | Master: 2208 analyzed touches loaded.
+2026-09-01 13:44:50 | INFO    | Predictions: 503 pending touches loaded.
+2026-09-01 13:44:50 | INFO    | 2471 unique students | 186 multi-touch (>=2 recordings).
+2026-09-01 13:44:57 | INFO    | ======================================================================
+2026-09-01 13:44:57 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.2 min | 2471 students written to 'Student_Journey' (Sheet 1) | 0 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-01 13:44:57 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-01 13:44:57 | INFO    | ======================================================================
+2026-09-02 10:52:06 | INFO    | ======================================================================
+2026-09-02 10:52:06 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-02 10:52:06 | INFO    | ======================================================================
+2026-09-02 10:52:07 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-02 10:52:13 | INFO    | Master: 2235 analyzed touches loaded.
+2026-09-02 10:52:14 | INFO    | Predictions: 503 pending touches loaded.
+2026-09-02 10:52:14 | INFO    | 2471 unique students | 186 multi-touch (>=2 recordings).
+2026-09-02 10:53:17 | INFO    | ======================================================================
+2026-09-02 10:53:17 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.2 min | 2471 students written to 'Student_Journey' (Sheet 1) | 0 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-02 10:53:17 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-02 10:53:17 | INFO    | ======================================================================
+2026-09-02 14:14:06 | INFO    | ======================================================================
+2026-09-02 14:14:06 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-02 14:14:06 | INFO    | ======================================================================
+2026-09-02 14:14:08 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-02 14:14:15 | INFO    | Master: 2256 analyzed touches loaded.
+2026-09-02 14:14:16 | INFO    | Predictions: 503 pending touches loaded.
+2026-09-02 14:14:16 | INFO    | 2471 unique students | 186 multi-touch (>=2 recordings).
+2026-09-02 14:14:22 | INFO    | ======================================================================
+2026-09-02 14:14:22 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.3 min | 2471 students written to 'Student_Journey' (Sheet 1) | 0 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-02 14:14:22 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-02 14:14:22 | INFO    | ======================================================================
+2026-09-03 14:01:33 | INFO    | ======================================================================
+2026-09-03 14:01:33 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-03 14:01:33 | INFO    | ======================================================================
+2026-09-03 14:01:34 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-03 14:01:39 | INFO    | Master: 2327 analyzed touches loaded.
+2026-09-03 14:01:40 | INFO    | Predictions: 503 pending touches loaded.
+2026-09-03 14:01:41 | INFO    | 2474 unique students | 186 multi-touch (>=2 recordings).
+2026-09-03 14:01:49 | INFO    | ======================================================================
+2026-09-03 14:01:49 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.3 min | 2474 students written to 'Student_Journey' (Sheet 1) | 0 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-03 14:01:49 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-03 14:01:49 | INFO    | ======================================================================
+2026-09-03 18:35:27 | INFO    | ======================================================================
+2026-09-03 18:35:27 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-03 18:35:27 | INFO    | ======================================================================
+2026-09-03 18:35:28 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-03 18:35:32 | INFO    | Master: 2327 analyzed touches loaded.
+2026-09-03 18:35:34 | INFO    | Predictions: 484 pending touches loaded.
+2026-09-03 18:35:34 | INFO    | 2563 unique students | 192 multi-touch (>=2 recordings).
+2026-09-03 18:36:38 | INFO    | ======================================================================
+2026-09-03 18:36:38 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.2 min | 2563 students written to 'Student_Journey' (Sheet 1) | 6 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-03 18:36:38 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-03 18:36:38 | INFO    | ======================================================================
+2026-09-04 14:37:16 | INFO    | ======================================================================
+2026-09-04 14:37:16 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-04 14:37:16 | INFO    | ======================================================================
+2026-09-04 14:37:16 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-04 14:37:21 | INFO    | Master: 2398 analyzed touches loaded.
+2026-09-04 14:37:23 | INFO    | Predictions: 452 pending touches loaded.
+2026-09-04 14:37:23 | INFO    | 2599 unique students | 195 multi-touch (>=2 recordings).
+2026-09-04 14:38:01 | INFO    | ======================================================================
+2026-09-04 14:38:01 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.8 min | 2599 students written to 'Student_Journey' (Sheet 1) | 3 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-04 14:38:01 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-04 14:38:01 | INFO    | ======================================================================
+2026-09-05 14:04:11 | INFO    | ======================================================================
+2026-09-05 14:04:11 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-05 14:04:11 | INFO    | ======================================================================
+2026-09-05 14:04:12 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-05 14:04:16 | INFO    | Master: 2436 analyzed touches loaded.
+2026-09-05 14:04:17 | INFO    | Predictions: 413 pending touches loaded.
+2026-09-05 14:04:17 | INFO    | 2599 unique students | 196 multi-touch (>=2 recordings).
+2026-09-05 14:05:02 | INFO    | ======================================================================
+2026-09-05 14:05:02 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.8 min | 2599 students written to 'Student_Journey' (Sheet 1) | 5 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-05 14:05:02 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-05 14:05:02 | INFO    | ======================================================================
+2026-09-05 22:51:22 | INFO    | ======================================================================
+2026-09-05 22:51:22 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-05 22:51:22 | INFO    | ======================================================================
+2026-09-05 22:51:23 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-05 22:51:29 | INFO    | Master: 2448 analyzed touches loaded.
+2026-09-05 22:51:30 | INFO    | Predictions: 413 pending touches loaded.
+2026-09-05 22:51:30 | INFO    | 2599 unique students | 196 multi-touch (>=2 recordings).
+2026-09-05 22:51:41 | INFO    | ======================================================================
+2026-09-05 22:51:41 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.3 min | 2599 students written to 'Student_Journey' (Sheet 1) | 0 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-05 22:51:41 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-05 22:51:41 | INFO    | ======================================================================
+2026-09-07 10:18:29 | INFO    | ======================================================================
+2026-09-07 10:18:29 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-07 10:18:29 | INFO    | ======================================================================
+2026-09-07 10:18:32 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-08 16:23:42 | INFO    | ======================================================================
+2026-09-08 16:23:42 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-08 16:23:42 | INFO    | ======================================================================
+2026-09-08 16:23:43 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-08 16:23:47 | INFO    | Master: 2557 analyzed touches loaded.
+2026-09-08 16:23:49 | INFO    | Predictions: 413 pending touches loaded.
+2026-09-08 16:23:49 | INFO    | 2712 unique students | 202 multi-touch (>=2 recordings).
+2026-09-08 16:25:30 | INFO    | ======================================================================
+2026-09-08 16:25:30 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.8 min | 2712 students written to 'Student_Journey' (Sheet 1) | 8 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-08 16:25:30 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-08 16:25:30 | INFO    | ======================================================================
+2026-09-09 13:47:23 | INFO    | ======================================================================
+2026-09-09 13:47:23 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-09 13:47:23 | INFO    | ======================================================================
+2026-09-09 13:47:24 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-09 13:47:32 | INFO    | Master: 2633 analyzed touches loaded.
+2026-09-09 13:47:36 | INFO    | Predictions: 385 pending touches loaded.
+2026-09-09 13:47:36 | INFO    | 2756 unique students | 204 multi-touch (>=2 recordings).
+2026-09-09 13:48:13 | INFO    | ======================================================================
+2026-09-09 13:48:13 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.8 min | 2756 students written to 'Student_Journey' (Sheet 1) | 3 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-09 13:48:13 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-09 13:48:13 | INFO    | ======================================================================
+2026-09-09 17:40:35 | INFO    | ======================================================================
+2026-09-09 17:40:35 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-09 17:40:35 | INFO    | ======================================================================
+2026-09-09 17:40:35 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-09 17:40:40 | INFO    | Master: 2644 analyzed touches loaded.
+2026-09-09 17:40:41 | INFO    | Predictions: 392 pending touches loaded.
+2026-09-09 17:40:41 | INFO    | 2769 unique students | 205 multi-touch (>=2 recordings).
+2026-09-09 17:40:59 | INFO    | ======================================================================
+2026-09-09 17:40:59 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.4 min | 2769 students written to 'Student_Journey' (Sheet 1) | 1 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-09 17:40:59 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-09 17:40:59 | INFO    | ======================================================================
+2026-09-09 17:41:40 | INFO    | ======================================================================
+2026-09-09 17:41:40 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-09 17:41:40 | INFO    | ======================================================================
+2026-09-09 17:41:41 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-09 17:41:45 | INFO    | Master: 2644 analyzed touches loaded.
+2026-09-09 17:41:47 | INFO    | Predictions: 392 pending touches loaded.
+2026-09-09 17:41:47 | INFO    | 2769 unique students | 205 multi-touch (>=2 recordings).
+2026-09-09 17:41:56 | INFO    | ======================================================================
+2026-09-09 17:41:56 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.3 min | 2769 students written to 'Student_Journey' (Sheet 1) | 0 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-09 17:41:56 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-09 17:41:56 | INFO    | ======================================================================
+2026-09-10 14:06:18 | INFO    | ======================================================================
+2026-09-10 14:06:18 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-10 14:06:18 | INFO    | ======================================================================
+2026-09-10 14:06:19 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-10 14:06:32 | INFO    | Master: 2672 analyzed touches loaded.
+2026-09-10 14:06:33 | INFO    | Predictions: 416 pending touches loaded.
+2026-09-10 14:06:33 | INFO    | 2815 unique students | 210 multi-touch (>=2 recordings).
+2026-09-10 14:07:28 | INFO    | ======================================================================
+2026-09-10 14:07:28 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.2 min | 2815 students written to 'Student_Journey' (Sheet 1) | 6 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-10 14:07:28 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-10 14:07:28 | INFO    | ======================================================================
+2026-09-11 13:53:41 | INFO    | ======================================================================
+2026-09-11 13:53:41 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-11 13:53:41 | INFO    | ======================================================================
+2026-09-11 13:53:41 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-11 13:53:46 | INFO    | Master: 2691 analyzed touches loaded.
+2026-09-11 13:53:48 | INFO    | Predictions: 436 pending touches loaded.
+2026-09-11 13:53:48 | INFO    | 2852 unique students | 211 multi-touch (>=2 recordings).
+2026-09-11 13:54:13 | INFO    | ======================================================================
+2026-09-11 13:54:13 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.5 min | 2852 students written to 'Student_Journey' (Sheet 1) | 2 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-11 13:54:13 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-11 13:54:13 | INFO    | ======================================================================
+2026-09-14 10:21:08 | INFO    | ======================================================================
+2026-09-14 10:21:08 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-14 10:21:08 | INFO    | ======================================================================
+2026-09-14 10:21:09 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-14 10:21:13 | INFO    | Master: 2696 analyzed touches loaded.
+2026-09-14 10:21:14 | INFO    | Predictions: 449 pending touches loaded.
+2026-09-14 10:21:14 | INFO    | 2868 unique students | 213 multi-touch (>=2 recordings).
+2026-09-14 10:21:39 | INFO    | ======================================================================
+2026-09-14 10:21:39 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.5 min | 2868 students written to 'Student_Journey' (Sheet 1) | 2 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-14 10:21:39 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-14 10:21:39 | INFO    | ======================================================================
+2026-09-14 15:15:07 | INFO    | ======================================================================
+2026-09-14 15:15:07 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-14 15:15:07 | INFO    | ======================================================================
+2026-09-14 15:15:08 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-14 15:15:11 | INFO    | Master: 2751 analyzed touches loaded.
+2026-09-14 15:15:12 | INFO    | Predictions: 480 pending touches loaded.
+2026-09-14 15:15:12 | INFO    | 2945 unique students | 222 multi-touch (>=2 recordings).
+2026-09-14 15:16:47 | INFO    | ======================================================================
+2026-09-14 15:16:47 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.7 min | 2945 students written to 'Student_Journey' (Sheet 1) | 9 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-14 15:16:47 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-14 15:16:47 | INFO    | ======================================================================
+2026-09-15 13:44:37 | INFO    | ======================================================================
+2026-09-15 13:44:37 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-15 13:44:37 | INFO    | ======================================================================
+2026-09-15 13:44:38 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-15 13:44:43 | INFO    | Master: 2751 analyzed touches loaded.
+2026-09-15 13:44:44 | INFO    | Predictions: 517 pending touches loaded.
+2026-09-15 13:44:44 | INFO    | 2975 unique students | 228 multi-touch (>=2 recordings).
+2026-09-15 13:46:24 | INFO    | ======================================================================
+2026-09-15 13:46:24 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.8 min | 2975 students written to 'Student_Journey' (Sheet 1) | 7 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-15 13:46:24 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-15 13:46:24 | INFO    | ======================================================================
+2026-09-16 14:47:06 | INFO    | ======================================================================
+2026-09-16 14:47:06 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-16 14:47:06 | INFO    | ======================================================================
+2026-09-16 14:47:06 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-16 14:47:11 | INFO    | Master: 2774 analyzed touches loaded.
+2026-09-16 14:47:13 | INFO    | Predictions: 588 pending touches loaded.
+2026-09-16 14:47:13 | INFO    | 3061 unique students | 235 multi-touch (>=2 recordings).
+2026-09-16 14:48:36 | INFO    | ======================================================================
+2026-09-16 14:48:36 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.5 min | 3061 students written to 'Student_Journey' (Sheet 1) | 8 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-16 14:48:36 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-16 14:48:36 | INFO    | ======================================================================
+2026-09-18 14:25:38 | INFO    | ======================================================================
+2026-09-18 14:25:38 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-18 14:25:38 | INFO    | ======================================================================
+2026-09-18 14:25:39 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-18 14:25:43 | INFO    | Master: 2905 analyzed touches loaded.
+2026-09-18 14:25:45 | INFO    | Predictions: 588 pending touches loaded.
+2026-09-18 14:25:45 | INFO    | 3068 unique students | 236 multi-touch (>=2 recordings).
+2026-09-18 14:26:12 | INFO    | ======================================================================
+2026-09-18 14:26:12 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.6 min | 3068 students written to 'Student_Journey' (Sheet 1) | 1 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-18 14:26:12 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-18 14:26:12 | INFO    | ======================================================================
+2026-09-19 15:44:01 | INFO    | ======================================================================
+2026-09-19 15:44:01 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-19 15:44:01 | INFO    | ======================================================================
+2026-09-19 15:44:02 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-19 15:44:06 | INFO    | Master: 2924 analyzed touches loaded.
+2026-09-19 15:44:08 | INFO    | Predictions: 588 pending touches loaded.
+2026-09-19 15:44:08 | INFO    | 3070 unique students | 236 multi-touch (>=2 recordings).
+2026-09-19 15:44:14 | INFO    | ======================================================================
+2026-09-19 15:44:14 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.2 min | 3070 students written to 'Student_Journey' (Sheet 1) | 0 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-19 15:44:14 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-19 15:44:14 | INFO    | ======================================================================
+2026-09-22 11:40:18 | INFO    | ======================================================================
+2026-09-22 11:40:18 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-22 11:40:18 | INFO    | ======================================================================
+2026-09-22 11:40:18 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-22 11:40:22 | INFO    | Master: 2985 analyzed touches loaded.
+2026-09-22 11:40:24 | INFO    | Predictions: 799 pending touches loaded.
+2026-09-22 11:40:24 | INFO    | 3410 unique students | 293 multi-touch (>=2 recordings).
+2026-09-22 11:50:21 | INFO    | ======================================================================
+2026-09-22 11:50:21 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 10.1 min | 3410 students written to 'Student_Journey' (Sheet 1) | 66 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-22 11:50:21 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-22 11:50:21 | INFO    | ======================================================================
+2026-09-23 16:29:47 | INFO    | ======================================================================
+2026-09-23 16:29:47 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-23 16:29:47 | INFO    | ======================================================================
+2026-09-23 16:29:47 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-23 16:29:52 | INFO    | Master: 3057 analyzed touches loaded.
+2026-09-23 16:29:54 | INFO    | Predictions: 799 pending touches loaded.
+2026-09-23 16:29:54 | INFO    | 3470 unique students | 299 multi-touch (>=2 recordings).
+2026-09-23 16:33:03 | INFO    | ======================================================================
+2026-09-23 16:33:03 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 3.3 min | 3470 students written to 'Student_Journey' (Sheet 1) | 17 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-23 16:33:03 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-23 16:33:03 | INFO    | ======================================================================
+2026-09-30 18:26:29 | INFO    | ======================================================================
+2026-09-30 18:26:29 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-09-30 18:26:29 | INFO    | ======================================================================
+2026-09-30 18:26:29 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-09-30 18:26:34 | INFO    | Master: 3472 analyzed touches loaded.
+2026-09-30 18:26:35 | INFO    | Predictions: 799 pending touches loaded.
+2026-09-30 18:26:35 | INFO    | 3832 unique students | 338 multi-touch (>=2 recordings).
+2026-09-30 18:35:09 | INFO    | ======================================================================
+2026-09-30 18:35:09 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 8.7 min | 3832 students written to 'Student_Journey' (Sheet 1) | 48 journeys AI-synthesized this run, rest cached/single-call.
+2026-09-30 18:35:09 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-09-30 18:35:09 | INFO    | ======================================================================
+2026-10-03 12:07:05 | INFO    | ======================================================================
+2026-10-03 12:07:05 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-10-03 12:07:05 | INFO    | ======================================================================
+2026-10-03 12:07:05 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-03 12:07:10 | INFO    | Master: 3472 analyzed touches loaded.
+2026-10-03 12:07:12 | INFO    | Predictions: 799 pending touches loaded.
+2026-10-03 12:07:12 | INFO    | 3833 unique students | 337 multi-touch (>=2 recordings).
+2026-10-03 12:07:27 | INFO    | ======================================================================
+2026-10-03 12:07:27 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.4 min | 3833 students written to 'Student_Journey' (Sheet 1) | 0 journeys AI-synthesized this run, rest cached/single-call.
+2026-10-03 12:07:27 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-03 12:07:27 | INFO    | ======================================================================
+2026-10-06 10:44:43 | INFO    | ======================================================================
+2026-10-06 10:44:43 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-10-06 10:44:43 | INFO    | ======================================================================
+2026-10-06 10:44:43 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-06 10:44:48 | INFO    | Master: 3770 analyzed touches loaded.
+2026-10-06 10:44:49 | INFO    | Predictions: 504 pending touches loaded.
+2026-10-06 10:44:49 | INFO    | 3835 unique students | 336 multi-touch (>=2 recordings).
+2026-10-06 10:45:58 | INFO    | ======================================================================
+2026-10-06 10:45:58 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.3 min | 3835 students written to 'Student_Journey' (Sheet 1) | 6 journeys AI-synthesized this run, rest cached/single-call.
+2026-10-06 10:45:58 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-06 10:45:58 | INFO    | ======================================================================
+2026-10-07 15:06:15 | INFO    | ======================================================================
+2026-10-07 15:06:15 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-10-07 15:06:15 | INFO    | ======================================================================
+2026-10-07 15:06:16 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-07 15:06:31 | INFO    | Master: 4051 analyzed touches loaded.
+2026-10-07 15:06:35 | INFO    | Predictions: 539 pending touches loaded.
+2026-10-07 15:06:35 | INFO    | 4120 unique students | 361 multi-touch (>=2 recordings).
+2026-10-07 15:12:09 | INFO    | ======================================================================
+2026-10-07 15:12:09 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 5.9 min | 4120 students written to 'Student_Journey' (Sheet 1) | 32 journeys AI-synthesized this run, rest cached/single-call.
+2026-10-07 15:12:09 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-07 15:12:09 | INFO    | ======================================================================
+2026-10-08 16:11:13 | INFO    | ======================================================================
+2026-10-08 16:11:13 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-10-08 16:11:13 | INFO    | ======================================================================
+2026-10-08 16:11:13 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-08 16:11:18 | INFO    | Master: 4178 analyzed touches loaded.
+2026-10-08 16:11:19 | INFO    | Predictions: 485 pending touches loaded.
+2026-10-08 16:11:19 | INFO    | 4187 unique students | 366 multi-touch (>=2 recordings).
+2026-10-08 16:11:49 | WARNING | Journey synthesis failed for 9151435973: Invalid control character at: line 5 column 127 (char 1032)
+2026-10-08 16:12:26 | INFO    | ======================================================================
+2026-10-08 16:12:26 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.2 min | 4187 students written to 'Student_Journey' (Sheet 1) | 4 journeys AI-synthesized this run, rest cached/single-call.
+2026-10-08 16:12:26 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-08 16:12:26 | INFO    | ======================================================================
+2026-10-09 13:20:30 | INFO    | ======================================================================
+2026-10-09 13:20:30 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-10-09 13:20:30 | INFO    | ======================================================================
+2026-10-09 13:20:30 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-09 13:20:36 | INFO    | Master: 4192 analyzed touches loaded.
+2026-10-09 13:20:37 | INFO    | Predictions: 480 pending touches loaded.
+2026-10-09 13:20:37 | INFO    | 4198 unique students | 364 multi-touch (>=2 recordings).
+2026-10-09 13:21:10 | INFO    | ======================================================================
+2026-10-09 13:21:10 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.7 min | 4198 students written to 'Student_Journey' (Sheet 1) | 2 journeys AI-synthesized this run, rest cached/single-call.
+2026-10-09 13:21:10 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-09 13:21:10 | INFO    | ======================================================================
+2026-10-12 16:41:32 | INFO    | ======================================================================
+2026-10-12 16:41:32 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-10-12 16:41:32 | INFO    | ======================================================================
+2026-10-12 16:41:33 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-13 17:56:01 | INFO    | ======================================================================
+2026-10-13 17:56:01 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-10-13 17:56:01 | INFO    | ======================================================================
+2026-10-13 17:56:01 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-13 17:56:09 | INFO    | Master: 4467 analyzed touches loaded.
+2026-10-13 17:56:11 | INFO    | Predictions: 493 pending touches loaded.
+2026-10-13 17:56:11 | INFO    | 4458 unique students | 389 multi-touch (>=2 recordings).
+2026-10-13 18:03:39 | INFO    | ======================================================================
+2026-10-13 18:03:39 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 7.6 min | 4458 students written to 'Student_Journey' (Sheet 1) | 31 journeys AI-synthesized this run, rest cached/single-call.
+2026-10-13 18:03:39 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-13 18:03:39 | INFO    | ======================================================================
+2026-10-14 13:42:34 | INFO    | ======================================================================
+2026-10-14 13:42:34 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-10-14 13:42:34 | INFO    | ======================================================================
+2026-10-14 13:42:34 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-14 13:42:40 | INFO    | Master: 4481 analyzed touches loaded.
+2026-10-14 13:42:41 | INFO    | Predictions: 505 pending touches loaded.
+2026-10-14 13:42:41 | INFO    | 4483 unique students | 392 multi-touch (>=2 recordings).
+2026-10-14 13:44:15 | INFO    | ======================================================================
+2026-10-14 13:44:15 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.7 min | 4483 students written to 'Student_Journey' (Sheet 1) | 5 journeys AI-synthesized this run, rest cached/single-call.
+2026-10-14 13:44:15 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-14 13:44:15 | INFO    | ======================================================================
+2026-10-16 17:36:06 | INFO    | ======================================================================
+2026-10-16 17:36:06 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-10-16 17:36:06 | INFO    | ======================================================================
+2026-10-16 17:36:06 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-16 17:36:11 | INFO    | Master: 4552 analyzed touches loaded.
+2026-10-16 17:36:13 | INFO    | Predictions: 624 pending touches loaded.
+2026-10-16 17:36:13 | INFO    | 4648 unique students | 412 multi-touch (>=2 recordings).
+2026-10-16 17:39:54 | INFO    | ======================================================================
+2026-10-16 17:39:54 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 3.8 min | 4648 students written to 'Student_Journey' (Sheet 1) | 23 journeys AI-synthesized this run, rest cached/single-call.
+2026-10-16 17:39:54 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-16 17:39:54 | INFO    | ======================================================================
+2026-10-19 17:23:22 | INFO    | ======================================================================
+2026-10-19 17:23:22 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-10-19 17:23:22 | INFO    | ======================================================================
+2026-10-19 17:23:23 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-19 17:23:30 | INFO    | Master: 4597 analyzed touches loaded.
+2026-10-19 17:23:32 | INFO    | Predictions: 673 pending touches loaded.
+2026-10-19 17:23:32 | INFO    | 4733 unique students | 421 multi-touch (>=2 recordings).
+2026-10-19 17:24:55 | INFO    | ======================================================================
+2026-10-19 17:24:55 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.5 min | 4733 students written to 'Student_Journey' (Sheet 1) | 9 journeys AI-synthesized this run, rest cached/single-call.
+2026-10-19 17:24:55 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-19 17:24:55 | INFO    | ======================================================================
+2026-10-21 17:15:13 | INFO    | ======================================================================
+2026-10-21 17:15:13 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-10-21 17:15:13 | INFO    | ======================================================================
+2026-10-21 17:15:14 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-21 17:15:18 | INFO    | Master: 4635 analyzed touches loaded.
+2026-10-21 17:15:20 | INFO    | Predictions: 653 pending touches loaded.
+2026-10-21 17:15:20 | INFO    | 4748 unique students | 423 multi-touch (>=2 recordings).
+2026-10-21 17:16:49 | INFO    | ======================================================================
+2026-10-21 17:16:49 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.6 min | 4748 students written to 'Student_Journey' (Sheet 1) | 3 journeys AI-synthesized this run, rest cached/single-call.
+2026-10-21 17:16:49 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-21 17:16:49 | INFO    | ======================================================================
+2026-10-22 17:24:07 | INFO    | ======================================================================
+2026-10-22 17:24:07 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-10-22 17:24:07 | INFO    | ======================================================================
+2026-10-22 17:24:07 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-22 17:24:13 | INFO    | Master: 4679 analyzed touches loaded.
+2026-10-22 17:24:15 | INFO    | Predictions: 678 pending touches loaded.
+2026-10-22 17:24:15 | INFO    | 4812 unique students | 428 multi-touch (>=2 recordings).
+2026-10-22 17:25:12 | INFO    | ======================================================================
+2026-10-22 17:25:12 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.1 min | 4812 students written to 'Student_Journey' (Sheet 1) | 5 journeys AI-synthesized this run, rest cached/single-call.
+2026-10-22 17:25:12 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-22 17:25:12 | INFO    | ======================================================================
+2026-10-23 16:31:00 | INFO    | ======================================================================
+2026-10-23 16:31:00 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-10-23 16:31:00 | INFO    | ======================================================================
+2026-10-23 16:31:01 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-10-23 16:31:06 | INFO    | Master: 4738 analyzed touches loaded.
+2026-10-23 16:31:08 | INFO    | Predictions: 685 pending touches loaded.
+2026-10-23 16:31:08 | INFO    | 4874 unique students | 432 multi-touch (>=2 recordings).
+2026-10-23 16:32:10 | INFO    | ======================================================================
+2026-10-23 16:32:10 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.2 min | 4874 students written to 'Student_Journey' (Sheet 1) | 5 journeys AI-synthesized this run, rest cached/single-call.
+2026-10-23 16:32:10 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-10-23 16:32:10 | INFO    | ======================================================================
+2026-11-02 19:02:53 | INFO    | ======================================================================
+2026-11-02 19:02:53 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-11-02 19:02:53 | INFO    | ======================================================================
+2026-11-02 19:02:54 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-11-02 19:02:59 | INFO    | Master: 5287 analyzed touches loaded.
+2026-11-02 19:03:01 | INFO    | Predictions: 361 pending touches loaded.
+2026-11-02 19:03:01 | INFO    | 5073 unique students | 456 multi-touch (>=2 recordings).
+2026-11-02 19:06:20 | INFO    | ======================================================================
+2026-11-02 19:06:20 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 3.4 min | 5073 students written to 'Student_Journey' (Sheet 1) | 26 journeys AI-synthesized this run, rest cached/single-call.
+2026-11-02 19:06:20 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-11-02 19:06:20 | INFO    | ======================================================================
+2026-11-16 17:25:09 | INFO    | ======================================================================
+2026-11-16 17:25:09 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-11-16 17:25:09 | INFO    | ======================================================================
+2026-11-16 17:25:09 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-11-16 17:25:15 | INFO    | Master: 5613 analyzed touches loaded.
+2026-11-16 17:25:16 | INFO    | Predictions: 269 pending touches loaded.
+2026-11-16 17:25:16 | INFO    | 5280 unique students | 479 multi-touch (>=2 recordings).
+2026-11-16 17:30:01 | INFO    | ======================================================================
+2026-11-16 17:30:01 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 4.9 min | 5280 students written to 'Student_Journey' (Sheet 1) | 27 journeys AI-synthesized this run, rest cached/single-call.
+2026-11-16 17:30:01 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-11-16 17:30:01 | INFO    | ======================================================================
+2026-11-19 17:36:07 | INFO    | ======================================================================
+2026-11-19 17:36:07 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-11-19 17:36:07 | INFO    | ======================================================================
+2026-11-19 17:36:08 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-11-19 17:36:13 | INFO    | Master: 5699 analyzed touches loaded.
+2026-11-19 17:36:14 | INFO    | Predictions: 243 pending touches loaded.
+2026-11-19 17:36:14 | INFO    | 5332 unique students | 486 multi-touch (>=2 recordings).
+2026-11-19 17:37:29 | INFO    | ======================================================================
+2026-11-19 17:37:29 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 1.4 min | 5332 students written to 'Student_Journey' (Sheet 1) | 7 journeys AI-synthesized this run, rest cached/single-call.
+2026-11-19 17:37:29 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-11-19 17:37:29 | INFO    | ======================================================================
+2026-11-25 18:50:20 | INFO    | ======================================================================
+2026-11-25 18:50:20 | INFO    | STUDENT JOURNEY BUILD STARTED
+2026-11-25 18:50:20 | INFO    | ======================================================================
+2026-11-25 18:50:21 | INFO    | Services initialized (Sheets, Vertex AI).
+2026-11-25 18:50:26 | INFO    | Master: 5770 analyzed touches loaded.
+2026-11-25 18:50:27 | INFO    | Predictions: 187 pending touches loaded.
+2026-11-25 18:50:27 | INFO    | 5345 unique students | 487 multi-touch (>=2 recordings).
+2026-11-25 18:50:54 | INFO    | ======================================================================
+2026-11-25 18:50:54 | INFO    | STUDENT JOURNEY BUILD COMPLETE in 0.6 min | 5345 students written to 'Student_Journey' (Sheet 1) | 2 journeys AI-synthesized this run, rest cached/single-call.
+2026-11-25 18:50:54 | INFO    | Sheet: https://docs.google.com/spreadsheets/d/1VjL_JyjdxkN0m-ZMOybP_GhcAoZODqJOGY5RVQtIKEg
+2026-11-25 18:50:54 | INFO    | ======================================================================
